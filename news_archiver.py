@@ -676,6 +676,10 @@ def summarize_articles(articles: list[dict]) -> list[dict]:
         f"[{i+1}] ({a['region']} / {a['source']}) {a['title']}"
         for i, a in enumerate(articles)
     )
+    # 날짜를 안 주면 원문에 연도가 없는 기사("this holiday")에 Haiku가 학습 시점 연도를 붙인다
+    # (2026-11-30: "2024년 홀리데이 쇼핑 트렌드", "2024년 블랙프라이데이").
+    kst = datetime.timezone(datetime.timedelta(hours=9))
+    today_str = datetime.datetime.now(kst).strftime("%Y년 %m월 %d일")
 
     prompt = f"""당신은 이커머스/유통 업계 전문 분석가입니다. '커머스의 모든 것'을 다루는 브런치 칼럼니스트처럼 깊이 있는 시각으로 작성하세요.
 아래 기사 목록의 각 기사에 대해 다음을 작성하세요.
@@ -734,6 +738,8 @@ def summarize_articles(articles: list[dict]) -> list[dict]:
   4. 기업명은 그대로 유지합니다. (Amazon, Walmart, Target 등)
   5. 숫자나 규모는 반드시 유지합니다.
   예시: "Target reduces prices on 3K products" → "Target, 3,000개 상품 가격 인하로 고객 유치 전략 강화"
+- 오늘은 {today_str}입니다. 기사는 모두 최근 며칠 안에 나온 것입니다.
+- 원문 제목에 없는 연도는 제목·요약·시사점에 쓰지 마세요. "this holiday", "this BFCM"처럼 연도 없이 쓴 기사는 연도 없이 "올해 홀리데이 시즌", "이번 블랙프라이데이"로 옮깁니다.
 - 이모지, **, ### 등 특수기호 사용 금지
 - 모든 출력은 한국어로 작성
 
