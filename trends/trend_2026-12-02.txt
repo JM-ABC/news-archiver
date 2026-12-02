@@ -1,0 +1,264 @@
+커머스 뉴스 트렌드 | 2026-12-02
+---
+
+🔑 오늘의 핵심 트렌드
+
+▶ AI 쇼핑 에이전트의 플랫폼 접근 통제가 본격화하고 있습니다.
+
+피클 같은 AI 에이전트가 급속 성장하면서 쿠팡 등 주요 플랫폼이 이용약관 개정을 통해 무단 접속을 명시적으로 금지하고 있습니다. 플랫폼이 자신의 데이터 소유권을 보호하려는 방어 전략으로, AI 쇼핑 기술의 대중화와 플랫폼 간 데이터 접근 권한을 둘러싼 산업 갈등이 심화되고 있습니다.
+▶ 패션·리테일 플랫폼의 웰니스·라이프스타일 카테고리 진출이 가속화되고 있습니다.
+
+무신사는 인디 뷰티 인큐베이션으로, W컨셉은 웰니스 전문관 론칭으로 기존 패션·뷰티 범주를 벗어나 건강·수면·멘탈 카테고리로 확장하고 있습니다. 패션 플랫폼이 단순 상품 판매를 넘어 라이프스타일 솔루션 플랫폼으로 포지셔닝을 전환하면서 플랫폼 간 카테고리 중복 경쟁이 심화되는 양상입니다.
+▶ 소셜·라이브커머스 플랫폼이 명절 시즌 성장의 핵심 채널로 자리잡고 있습니다.
+
+에이블리의 사상 최대 매출 달성과 국내외 TikTok Shop의 블랙프라이데이 성과는 라이브커머스·소셜커머스가 계절 수요 집중 시기에 주요 판매 채널로 기능하고 있음을 보여줍니다. 명절 시즌 매출 주도권이 전통 이커머스에서 소셜·라이브 기반 채널로 이동하는 구조 변화가 가시화되고 있습니다.
+▶ 배송 비용 효율화를 위한 플랫폼의 기술·모델 다원화가 진행 중입니다.
+
+배달의민족이 로봇 배달의 단일 모델 의존을 벗어나 다양한 협력 모델을 모색하고, 미국 소매업체가 BOPIS 집중 추진으로 배송비 절감을 꾀하는 등 플랫폼이 라스트마일 비용 구조 재설계에 나서고 있습니다. 명절 시즌 배송 비용 압박 속에서 로봇 자동화, 오프라인 픽업 활성화 등 다층적 효율화 전략이 확산되고 있습니다.
+▶ AI 기술 제품에 대한 소비자 수요가 명절 시즌 쇼핑 주도권을 재편하고 있습니다.
+
+미국 블랙프라이데이·사이버 먼데이에서 AI·스마트 디바이스 카테고리의 판매액이 급증하며 명절 시즌 주력 상품 구성이 기술 제품 중심으로 편성되고 있습니다. 플랫폼과 소매업체의 카테고리 기획 전략이 소비자의 AI 제품 수요 본격화에 반응하면서 고마진 기술 제품군 확대가 경쟁 포인트로 부상하고 있습니다.
+
+---
+🇰🇷 국내 뉴스
+---
+
+[ 플랫폼 ]
+
+① '피클' 이용자 한 달 새 39배 폭증…쿠팡도 접속 막았다
+   출처: KR-쿠팡
+
+   - AI 쇼핑 에이전트 '피클'의 월간활성사용자(MAU)가 한 달 사이 39배 증가하며 급성장하고 있습니다.
+   - 쿠팡을 비롯한 주요 이커머스 플랫폼이 피클의 무단 접속을 차단하는 조치를 취했습니다.
+
+   👉 AI 에이전트 기반 쇼핑의 대중화가 플랫폼의 직접 유입을 우회하는 새로운 채널 경험으로 등장하면서, 기존 플랫폼의 사용자 접점 통제권이 흔들리는 양상입니다. 쿠팡·네이버쇼핑 등 대형 플랫폼도 이에 대응하기 위해 접속 차단뿐 아니라 자체 AI 쇼핑 기능 강화로 경쟁을 심화할 가능성이 높습니다.
+
+   원문: https://news.google.com/rss/articles/CBMiWkFVX3lxTE1EblB0ZkIwUkl0bXVtOUcwVFZfSFFIX2xPSGZsM3FKcnFsdldsaVVnZWM0TEgweUVtYTRlZE5uRERWemNuMlZJdFVfQ2tlX24yRS1nNmtad3dhQQ?oc=5
+---
+
+② 쿠팡, 'AI 에이전트' 무단 접속 금지…'피클' 의식했나
+   출처: KR-쿠팡
+
+   - 쿠팡이 이용약관을 개정해 자동화된 AI 에이전트의 무단 접속을 명시적으로 금지하는 조항을 신설했습니다.
+   - 이는 피클 같은 AI 쇼핑 에이전트가 쿠팡 데이터에 무분별하게 접근하는 것을 사전에 차단하려는 방어 전략으로 해석됩니다.
+
+   👉 플랫폼이 AI 에이전트에 대한 약관 차단이라는 소극적 방어에 나서면서, 향후 이들 기술과의 공존 모델에 대한 업계 표준화 논의가 필연화될 가능성이 높습니다. 데이터 가치를 둘러싼 플랫폼과 AI 에이전트 간 긴장이 본격화되는 신호로 볼 수 있습니다.
+
+   원문: https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JZUFST0lWUXFaNmg3ZjlUeGdIN0w5RHQ4MW43OEptaXY0ckdnTXBuUUl4X20weVpveVpSMXpRREc2eHdPZlo3Y1RHR1ZheUd5a3VUZkd3?oc=5
+---
+
+③ 컬리, 크리스마스까지 '홀리데이마켓'…최대 74% 할인
+   출처: KR-컬리
+
+   - 컬리가 크리스마스 시즌을 겨냥한 '홀리데이마켓' 프로모션을 전개하며 최대 74% 할인 상품을 선보입니다.
+   - 신선식품·생활용품 중심의 대폭 할인으로 명절·연말 수요 집중 전략을 펼치고 있습니다.
+
+   👉 컬리의 적극적 프로모션은 연말 신선식품 카테고리에서 쿠팡 프레시와의 가격 경쟁을 심화시키는 신호입니다. 마진율 압박이 심화되는 만큼 컬리의 수익성 개선 전략과 충돌할 가능성이 존재합니다.
+
+   원문: https://news.google.com/rss/articles/CBMiakFVX3lxTE4ybEw0MU1EaTYxZnZVbXN1Znc3a2lEOTEwNGFuYWItdkg3eG10Q1hScWxwLXRaMDNKMUZES3ZWMWtIX1lwd1I4Unh2WjJPdnlTLTFXUk9CeFU4MURVN0RvZTN0enlrUm5Gc3c?oc=5
+---
+
+④ 무신사 뷰티, 외국인·해외 거래액 월평균 3배 늘어
+   출처: KR-무신사
+
+   - 무신사 뷰티의 외국인 및 해외 구매자 거래액이 월평균 3배 증가하며 글로벌 성장을 가속화하고 있습니다.
+   - K뷰티 수출 채널로서의 무신사 뷰티의 위상이 빠르게 높아지는 중입니다.
+
+   👉 무신사 뷰티의 글로벌 거래액 급증은 올리브영 중심의 오프라인 뷰티 유통 구조에 온라인 국제 거래 채널을 추가하면서 K뷰티 판매 채널의 다변화를 가속화합니다. 국내 화장품 브랜드의 직구·해외 직배송 전략 비중이 점차 높아질 것으로 예상됩니다.
+
+   원문: https://news.google.com/rss/articles/CBMicEFVX3lxTE05eHlnSjQyV2NCQ2Ztd2pFVVRNdnFOQmZmVXhaajJ6WTgya0dkQzBRNTdvRjFtd1U2TC03VUEtYVg3cmlKRTEzdDM0QkZYTHBDTktIR2IxSVVjUXR3S0ZnVGtUeGdGRGd5UXJsdGxKMjU?oc=5
+---
+
+⑤ 인디 뷰티 띄우고 K패션 키우고…무신사, 글로벌 인큐베이터로
+   출처: KR-무신사
+
+   - 무신사가 인디 뷰티 브랜드 육성과 K패션 글로벌 진출을 지원하는 인큐베이터 역할을 강화하고 있습니다.
+   - 단순 판매 채널에서 벗어나 브랜드 성장 플랫폼으로의 포지셔닝 변화를 추진하는 중입니다.
+
+   👉 무신사의 인큐베이팅 기능 확대는 29CM·W컨셉 등 온라인 패션 플랫폼의 큐레이션 가치와 직접 경쟁하면서 브랜드 소싱 채널의 경쟁을 심화시킵니다. 초기 브랜드가 쿠팡·네이버쇼핑 대신 무신사를 거점으로 삼는 D2C 전략을 가속화할 가능성이 높습니다.
+
+   원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JY08zdDA5OUhPMWJ2dWNMV0pWd2kxLTJBWW9YdF9vUFN2T3hPbTZsSVZuX2VKOTZ0ZEpOaC1MQjBhQ0JCYjBQOEVTS1dtUk9nX01Ma3lCZVlWSmNERUl3atIBeEFVX3lxTE0yc01Od1RFSFZablVoZUcxcVp4YnQ0UF80Tl9NV1lHMi1qa2R5eHpKODFVN19vWlUxdDZZNVh0bkJvaUNSR2tqb01ERmJoZmJIVVEwTGlNVUVzVk9URy1nR0ZQUlZBcmI3OURhOFZWYXB4eVZBMnd3TQ?oc=5
+---
+
+⑥ 에이블리, 매출 3697억원 '사상 최대'…손실 줄이며 수익성 개선
+   출처: KR-에이블리
+
+   - 소셜커머스 플랫폼 에이블리가 사상 최대 매출인 3697억원을 기록하며 동시에 손실을 축소해 수익성 개선을 달성했습니다.
+   - 라이브커머스 중심의 성장 모델이 본격 궤도에 오르고 있습니다.
+
+   👉 에이블리의 매출·손실 개선 성과는 쿠팡 중심의 종합마켓 플랫폼이 포화되면서 라이브커머스·SNS 커머스 채널로의 거래액 분산이 가속화되고 있음을 시사합니다. 패션·뷰티 카테고리 판매자들의 에이블리 집중도는 지속적으로 상승할 전망입니다.
+
+   원문: https://news.google.com/rss/articles/CBMiY0FVX3lxTE9mMlNvN0NmX3pXNTk0enJpZ2t4OHhacjlJRjVlbjM0UDJPSlV0TUxjUWlLSWtwZUNMWmpIbUd0SHJZVWN5U1F0YVRyUDEtM3p6NjRUdGREZmdPNkRnUFdJMXpvdw?oc=5
+---
+
+⑦ W컨셉, 수면·멘탈 아우르는 웰니스 전문관 'W웰니스랩' 론칭
+   출처: KR-W컨셉
+
+   - 온라인 패션 플랫폼 W컨셉이 웰니스 카테고리 진출을 위해 'W웰니스랩' 전문관을 론칭했습니다.
+   - 기존 패션·뷰티에서 건강·라이프스타일 카테고리로의 카테고리 확장을 추진 중입니다.
+
+   👉 W컨셉의 웰니스 카테고리 진출은 무신사·29CM 등 패션 플랫폼의 카테고리 다각화 경쟁을 심화시키면서, 올리브영·이마트 등 대형 유통사의 웰니스 카테고리 경쟁 양상을 변화시킵니다. 온라인 패션 플랫폼의 LTV(라이프타임 밸류) 극대화 전략이 본격화되는 신호입니다.
+
+   원문: https://news.google.com/rss/articles/CBMiTkFVX3lxTFBZaHhJcE1BVWlrQ0x1MGNXUG5MWEEtS0VFVEtnbTU0WXJ5SEFnVEhGZFFKMEdrVUNXakZWN2dTZzlibEQtaDBzS0Nfbmh2UQ?oc=5
+---
+
+⑧ 올리브영 성장 둔화에 증권가 목표가 인하
+   출처: KR-올리브영
+
+   - 올리브영의 성장 모멘텀 약화로 증권사들이 모기업 CJ의 목표가를 하향 조정합니다.
+   - 오프라인 뷰티 유통 중심 사업 모델이 온라인 채널 확대 추세 속에서 성장성 평가 하락에 직면하고 있습니다.
+
+   👉 올리브영의 성장 율 둔화는 오프라인 프리미엄 뷰티 채널의 포화 신호로, 쿠팡·네이버쇼핑 등 온라인 뷰티 플랫폼의 카테고리 침투가 가속화되는 가운데 채널 간 판도 재편 압박이 심화되고 있습니다.
+
+   원문: https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEVHdnYmZsaWZSRDI0bW41TmFNcDVOUFYwd2x6RU1qdnpxMjlSdTgxeTZOdlJxYTFGeWtDYkpzZ1pBT3l5YlFmdGNuQUo3MmdvaGJIRjk3TWUydw?oc=5
+---
+
+⑨ 신세계푸드, 이마트 성탄 케이크 제품군 7종으로 확대
+   출처: KR-이마트
+
+   - 신세계푸드가 이마트의 크리스마스 시즌 케이크 라인업을 기존 대비 확대하여 운영합니다.
+   - 성수기 시즈널 카테고리 강화를 통해 이마트의 프리미엄 베이커리 판매 확대 전략을 추진 중입니다.
+
+   👉 대형마트의 프리미엄 카테고리 강화는 쿠팡 프레시·컬리 등 신선식품 플랫폼과의 경쟁 속에서 차별화 포지셔닝을 추구하는 움직임으로, 오프라인 유통의 고부가가치 아이템 중심 재편이 가속화됨을 시사합니다.
+
+   원문: https://news.google.com/rss/articles/CBMihgFBVV95cUxOLXpKdmRGSkdsZWpsOXY0alJIbkFsTzJpMmFRLUJKOWFIcG0ydGUzSmRfaEIzaHhzbzhydmVKeWhmeG9zTl9ldHd5N05zWUNzOHBfcHNxbUt3bGVxZ1JVcEV3QnBNN1pzNFB1eG9NeE9ZQVJPa0E0Ty14MkNlZlZRcVdwNjlKd9IBmgFBVV95cUxQdHBlc3U2V2k1U0tMdVJnd0JySXJxVy1Td1NfdkZrOFBoLTE1WWRjZ2VEQzdvUXJUNWVHUDJTN0V3WmhoYzJFdmN2S0p1ZktqblptZnBTcUxuQ2wyU2dlV0ozbmdoV09yajRfSk81Znd5elh2OFRWT0hXRlUtZE96TFFORF9GX0VNQWJrVUt1d2l6dE5UQzlnU1FR?oc=5
+---
+
+[ 배송/물류 ]
+
+⑩ 꼭 '딜리'만 달릴 필요는 없다…배민이 그리는 로봇 배달의 미래
+   출처: KR-배민
+
+   - 배달의민족이 로봇 배달 기술에 대해 '딜리'(자체 로봇)만이 아닌 다양한 협력 모델을 모색하고 있습니다.
+   - 배달 로봇의 플랫폼화 전략으로 배송 비용 효율화를 추진 중입니다.
+
+   👉 배민의 로봇 배달 기술 개방형 협력 모델은 쿠팡이츠·콩 등 경쟁사와의 로봇 배송 경쟁을 고도화하면서, 배달료 인상 압박을 받고 있는 프랜차이즈 가맹점주들에게 단기적 비용 절감 효과를 제공할 수 있습니다. 다만 수익성 경쟁으로 번질 가능성도 존재합니다.
+
+   원문: https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CRl9LNndsNWtocC1jWENwSzhvVC1YTWRTT2RQSWVaQkZvaTUtejFzZS10azFkLUFwOVo5cUIyWVowMms2bU9GSGdfblJsQTVRZTZ0dE0tcHpJWmIwR3kwSld4S3I?oc=5
+---
+
+[ 기타 ]
+
+⑪ AI가 대신 장 보는 시대, 내 스마트스토어는 보일까…질문 5개로 직접 재 봤습니다
+   출처: KR-네이버쇼핑
+
+   - 네이버 프리미엄 콘텐츠에서 AI 쇼핑 활성화 시대 스마트스토어의 가시성 문제를 검토하는 분석 기사를 발행했습니다.
+   - 소상공인 판매자들이 AI 기반 추천 시스템에서 자신의 상품이 노출되는지 불확실성을 겪고 있음을 조명합니다.
+
+   👉 AI 추천 알고리즘이 주도적 역할을 하는 쇼핑 환경에서 중소 판매자의 상품 발견성(discoverability) 편차가 커지면서, 플랫폼 내 SEO·상품정보 최적화의 중요성이 급증하고 있습니다. 이는 스마트스토어 운영 교육과 컨설팅 서비스 수요 확대로 이어질 가능성이 높습니다.
+
+   원문: https://news.google.com/rss/articles/CBMilAFBVV95cUxNNGpCM04xc3gtX0NUT3paSFBwQmEzY1VQR09QRnpucE9fLUw2dEppbmZVbUtxc2E1WGhSQS1CS0RjTWZySDdKNi1PdmhGWnNhRUZpaGNXU1BUQlczX1dEcTQzN0M4cHFYVVFleWxNSDJ2N1VfSThfcWRDN2E5b1B6REhodjZ0ZWFodXpkREw3STJZNGVP?oc=5
+---
+
+⑫ 배민 로봇 '딜리', 월 7,000km 주행하며 자율배송 성숙 단계 진입
+   출처: KR-배민
+
+   - 배달의민족의 자율배송 로봇 '딜리'가 월 7,000km를 주행하며 인간 개입 없이 99.2% 자율주행률을 달성했습니다.
+   - 라스트마일 배송 자동화 기술이 상용화 수준으로 진화하면서 배민의 배송 효율 개선과 비용 절감 경쟁력이 강화되고 있습니다.
+
+   👉 배민의 로봇배송 고도화는 쿠팡 로켓배송 중심의 초단시간 배송 시장에서 운영 비용 경쟁력을 획기적으로 개선시키는 기반이 되며, 궁극적으로 배송료 인하·배송 범위 확대를 통한 플랫폼 경쟁력 강화로 이어질 가능성이 높습니다.
+
+   원문: https://news.google.com/rss/articles/CBMihgFBVV95cUxOdUxXbVhEU242WlhKZlpYRVc4ekQxdFA0N3Ftd2IxSkRPajBweU56R0Z4blp3eV91NVNweDBPaDEyd1dRTDJMR2F4R2gzUzZaSnpBUkdfcUpEU0w1TWVMSUVKSW13b0RvU3ZxQ1p2dTdkVlRYWjZ4QjNHTExQWGVQMW1ZRkQ4QdIBmgFBVV95cUxNZ2NVVkpFZUc2Ry1vWncwWXRIRXMyQlNYS2loSFhlenYxWXltVDJDWTI3bWxrd05FLWhUZ0hkNTJDcWRNcF9tbmFLaDNUN3JUeW9MaTJuTEZXMHJUVVZVcnBibmEwTWM0amxOdmdMRVJ3RUJVSmNNMDdISDBqb0tUelJXenV6bVQ2RS12WmxZNEEtMTFXT2RJM3Bn?oc=5
+---
+
+---
+🌎 글로벌 뉴스
+---
+
+[ 플랫폼 ]
+
+⑬ TikTok Shop, 블랙프라이데이 위켄드에 성과 거두다
+   출처: GL-TikTokShop
+
+   - TikTok Shop이 올해 블랙프라이데이 주말 기간 동안 주요 경쟁사 대비 강한 성장세를 기록했습니다.
+   - 소셜 커머스 플랫폼으로서의 입지를 명절 시즌에서 강화하고 있습니다.
+
+   👉 TikTok Shop의 블랙프라이데이 성과는 Amazon·Walmart 중심의 미국 전자상거래 판도에 소셜 커머스 채널이 새로운 거래액 집중처로 부상하고 있음을 시사합니다. 미국 시장에서 세대 간 쇼핑 채널 선호도 분화가 가속화되면서 플랫폼별 타겟층 편성 전략이 차별화될 것으로 예상됩니다.
+
+   원문: https://news.google.com/rss/articles/CBMikwFBVV95cUxQemVwaEV4TFZ2dGhyUnlBcDEydHdVcDJCWHlTeEJfY2gtM1dSTFB1YTZ5SUNHMzlqZElEUXVpdEljWVJmb1pFbG9hZFNfRmZ1TzdmMklQdUxqMTJNemphWW81Vng0YTJOSkdYN2Q1NzB5OTBZa1dMTXlNaGdaR002NW03OGJXcF9hQlVwMzlDcUpyY2c?oc=5
+---
+
+[ 배송/물류 ]
+
+⑭ 소매업체, 홀리데이 마진율 보호 위해 BOPIS 집중 추진
+   출처: EN-ModernRetail
+
+   - 미국 소매업체가 BOPIS(온라인 주문 오프라인 픽업) 모델을 집중 추진해 배송비 절감으로 마진율을 보호하려는 움직임이 가속화하고 있습니다.
+   - 명절 시즌 배송 비용 부담 완화 전략으로 BOPIS 활성화가 주목받고 있습니다.
+
+   👉 미국 소매업체의 BOPIS 집중 투자는 오미니채널 전략에서 오프라인 매장의 물류 거점화를 강화하는 신호이며, 이는 쿠팡 프레시의 편의점 거점 모델과 유사한 전략 방향을 시사합니다. 한국 대형마트·편의점 체인의 오픈마켓 적시배송 거점 활용도 가속화될 가능성이 높습니다.
+
+   원문: https://www.modernretail.co/operations/retailers-are-counting-on-bopis-to-save-their-holiday-margins/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss
+---
+
+[ 마케팅 ]
+
+⑮ 사이버 먼데이, 전자제품 중심 소비로 고매출 달성
+   출처: EN-RetailDive
+
+   - 올해 사이버 먼데이에서 전자제품·기술 제품 카테고리의 판매가 주도적 역할을 했습니다.
+   - 미국 온라인 쇼핑의 명절 시즌 카테고리 편성이 AI·기술 제품에 집중되는 추세를 보여줍니다.
+
+   👉 사이버 먼데이의 전자제품 중심 성장은 미국 소비자의 AI·기술 제품 수요 증가를 반영하면서, Amazon·Best Buy 등의 전자제품 카테고리 프로모션 집중도를 높입니다. 한국 판매자의 미국 이커머스 진출 전략에서도 AI·스마트 디바이스 카테고리의 비중 확대가 필수화되는 신호입니다.
+
+   원문: https://www.retaildive.com/news/cyber-monday-sales-growth-electronics-purchases-shoppers/875993/
+---
+
+⑯ 블랙프라이데이 쇼퍼, AI·기술 제품에 큰 지출
+   출처: EN-PYMNTS
+
+   - 올해 블랙프라이데이 기간 미국 소비자가 AI 기술 제품 및 스마트 디바이스에 대한 지출을 크게 늘렸습니다.
+   - AI 제품에 대한 소비자 수요의 본격화를 보여주는 사례입니다.
+
+   👉 블랙프라이데이의 AI·기술 제품 성장은 미국 가전 판매 채널 내 AI 기능 탑재 제품의 가격대별 포지셔닝 경쟁을 심화시킵니다. Amazon·Best Buy의 AI 제품 프로모션 경쟁 고도화가 예상되며, 한국 전자제품 브랜드(삼성·LG 등)의 미국 판매 채널 전략도 AI 기능 중심으로 재편될 가능성이 높습니다.
+
+   원문: https://www.pymnts.com/news/retail/2026/black-friday-shoppers-spend-heavily-on-ai-and-tech/
+---
+
+⑰ 블랙프라이데이 이커머스 매출 130억 달러 돌파…AI 쇼핑 가속화
+   출처: GL-Shopify
+
+   - 올해 블랙프라이데이 미국 이커머스 판매액이 130억 달러를 넘으며 사상 최대를 기록했으며, AI 기반 쇼핑의 역할이 급속도로 확대되었습니다.
+   - AI 추천·AI 가격 비교 등 AI 쇼핑 기능이 명절 시즌 매출 성장의 주요 동인으로 작용하고 있습니다.
+
+   👉 미국 블랙프라이데이의 AI 쇼핑 주도 성장은 한국의 쿠팡·네이버쇼핑·카카오톡쇼핑 등 플랫폼의 AI 추천 고도화 필요성을 더욱 강조합니다. 특히 AI 에이전트 기반 쇼핑의 확산 속도가 미국과 한국에서 동시다발적으로 가속화되면서, 플랫폼 간 AI 기술 경쟁도 본격화될 것으로 예상됩니다.
+
+   원문: https://news.google.com/rss/articles/CBMifEFVX3lxTFBYMDBCa181aUVqWUx3SEZ3S0t1QjJmVVRObjU5b0xsUEU1Tk9vVTBmakFUZ1Y4SGloX1piWFBwOUdRRGZCTHhrVjZBa0JxSGpROWJwQmwtdzFud0NpbWx0SVlDb2FiRW93b1FSSmRtaHZhSnVPbUsxenVxM0LSAYIBQVVfeXFMT3BzSEUyTDY3QVYtT21pcDkzcER5WHVKb1JLdVJ4RXZueDZhUWZSOGdmUVQzcXI5LVVyUXpoYXNBZlI3dk9wd01BMnZxZlFWdFZwT0UwOWlqMWxVVUhVamRLcmgzUjdteDhYWm5SSFdKSWgwMElPN3lZUjVQaV9ZUlhTQQ?oc=5
+---
+
+[ 기타 ]
+
+⑱ Shein, 중국산 목화를 미국산으로 표시 판매…FTC 적발
+   출처: GL-Temu/Shein
+
+   - 미국 FTC가 Shein이 중국산 목화 제품을 미국산으로 거짓 표시해 판매한 사실을 적발했습니다.
+   - 초저가 패션 플랫폼의 원산지 표시 위반 문제가 적발된 것입니다.
+
+   👉 Shein의 원산지 허위 표시 처벌은 미국 시장에서의 규제 강화 신호이며, Temu 등 중국 커머스 플랫폼의 미국 진출 경쟁도 규제 이슈로 비화될 가능성을 높입니다. 한국 플랫폼에도 국제 거래 품질 관리의 중요성을 강조합니다.
+
+   원문: https://news.google.com/rss/articles/CBMirgFBVV95cUxOMzZiWHBRMlp6dFhRY1pLa0JkRGEzcVlVc005dG0yY3V1eDhONGtSUzkwUng3RjhEV1RIcFFnRVpXSHhMT2tNX0R6Rm1WWUxHV2FEa2xSdzhiOG5FbmhVdk1XWTh5ODdmQnpDUHpfRG9JUW8ydlFQTEh0TEtiZHBfX0dVQUVXeE9ldHFVaXctS1lLU3o2b2h3OUdYWmxBeWd4bkZnY01XOWl0N3VQR2c?oc=5
+---
+
+⑲ 수영복 브랜드 Summersalt, 사업 종료
+   출처: EN-RetailDive
+
+   - D2C 모델 수영복 브랜드 Summersalt가 사업을 종료하기로 결정했습니다.
+   - 직접 판매 모델을 추진하던 D2C 패션 브랜드의 경영 부실 사례입니다.
+
+   👉 Summersalt의 종료는 미국 D2C 패션 브랜드의 수익성 악화 추세를 보여주며, 직매 채널의 마케팅 비용 상승·고객 확보 어려움이 누적된 결과입니다. 이는 한국 패션 브랜드의 쿠팡·무신사 같은 플랫폼 의존도가 높은 이유를 역설적으로 설명하는 사례이며, D2C 순수성보다 채널 다각화 전략의 현실성을 시사합니다.
+
+   원문: https://www.retaildive.com/news/dtc-swimwear-brand-summersalt-shuts-down/875998/
+---
+
+⑳ 다문화 식품 소매업체 성장 중, 경쟁사는 여전히 '에스닉 코너'에 머물러
+   출처: EN-GroceryDive
+
+   - 다문화 소비자층을 중심으로 전문 식품 소매업체가 성장하고 있는 반면, 대형 유통사는 여전히 한정적인 에스닉 푸드 섹션만 운영 중입니다.
+   - 미국 소매 시장에서 주류 채널 대비 전문화된 다문화 소매 채널의 존재감이 높아지고 있습니다.
+
+   👉 미국 그로서리 시장의 세분화 심화로, 소수민족 커뮤니티 중심의 니치 채널이 대형마트의 한정적 상품 구성을 대체하면서 채널 다양화 추세가 가속화되고 있습니다.
+
+   원문: https://www.grocerydive.com/news/multicultural-international-grocery-growth-specialty-expansion/875927/
+---
+
+생성: 2026-12-02 00:46:00
