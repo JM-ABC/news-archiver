@@ -1,0 +1,260 @@
+커머스 뉴스 트렌드 | 2026-12-04
+---
+
+🔑 오늘의 핵심 트렌드
+
+▶ 국내 이커머스 시장의 양극화 심화로 플랫폼 경쟁 구도가 재편되고 있습니다.
+
+쿠팡이 11월 쇼핑대전에서 6.3조 원의 역대 최대 거래액을 기록하며 압도적 1위를 수성한 반면, 네이버 스마트스토어의 성장률은 전년 대비 절반 수준으로 급락했습니다. 대형 플랫폼과 중소 플랫폼 간 성장률 격차가 확대되면서 오픈마켓 시장의 집중화 추세가 가속화되고 있습니다.
+▶ AI 기반 쇼핑 보조 서비스가 플랫폼의 신규 고객 접점 채널로 본격 활용되기 시작했습니다.
+
+OpenAI의 닷츠, Meta의 뮤즈, 네이버의 AI 쇼핑광고 등 대화형 AI 및 자동 최적화 솔루션이 국내외 주요 플랫폼에 통합되면서 기존 검색·브라우징 중심의 쇼핑 경험을 AI 기반 추천 및 개인화로 전환하고 있습니다. 이러한 기술 도입은 광고 전환율 125% 증가, 플랫폼 매출 164% 증가 등 단기 성과를 기록하며 업계 표준화 추세로 확산되고 있습니다.
+▶ 연말 성수기에 '자기선물' 및 개인 보상 소비가 채널 성장의 핵심 동력으로 작용하고 있습니다.
+
+카카오톡 선물하기에서 거래액의 약 20%가 셀프 선물로 발생하는 등 개인 보상 구매 심리가 강화되고 있으며, 하나로마트·컬리·카카오톡 선물하기 등 다양한 채널이 이를 직접 마케팅 타겟으로 설정하고 있습니다. 개인 소비 증대 심리를 활용한 단기 매출 극대화 전략이 연말 시즌의 주요 플랫폼 성장 드라이버가 되고 있습니다.
+▶ 소비자의 채널 간 비교 쇼핑 행태 고착화로 단일 플랫폼 충성도가 약화되고 있습니다.
+
+해외 시장에서 Amazon과 Walmart를 순회하며 가격·상품을 비교하는 쇼핑 행태가 고착화되면서 플랫폼 간 경쟁이 가격과 상품 다양성 중심으로 심화되고 있습니다. 이러한 추세는 Walmart의 식료품 점유율 확대 공략과 같이 카테고리별 경쟁 집중화로 이어지고 있습니다.
+▶ 국내외 플랫폼이 오프라인 경험 마케팅과 IP 협업으로 차별화를 추진하고 있습니다.
+
+W컨셉의 도쿄 팝업스토어, 이마트24의 닌텐도 IP 팝업 등 온·오프라인 경험 연계 전략이 확대되면서 단순 상품 판매를 넘어 목적지화된 쇼핑 채널 구축이 진행되고 있습니다. 대형 플랫폼과 중소 채널 모두 차별화된 고객 접점 창출을 통해 경쟁 심화에 대응하고 있습니다.
+
+---
+🇰🇷 국내 뉴스
+---
+
+[ 플랫폼 ]
+
+① 역대 최대 판 커진 11월 '쇼핑대전'…쿠팡, 6.3조로 1위 수성
+   출처: KR-쿠팡
+
+   - 쿠팡이 11월 쇼핑대전에서 6.3조 원의 거래액을 기록하며 역대 최대 규모의 판매고를 달성했습니다.
+   - 전체 플랫폼 시장이 전년 대비 20% 이상 성장하는 가운데 쿠팡의 압도적 1위 지위가 재확인되었습니다.
+
+   👉 쿠팡이 로켓배송과 소비자 신뢰도를 기반으로 시장의 절대강자 위치를 더욱 공고히 하고 있으며, 네이버·G마켓·11번가 등 경쟁사는 성장률 격차 확대로 인한 시장 점유율 하락 압박을 받고 있습니다.
+
+   원문: https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxUzlJdW11R0ptVlpoOFRtc3drMTk1MHJRYTA1Yng1QnRnbW1fY0VXaURoRGg2NkVQMDRRcGFPWFlaUWJ0WjJpVnZCZko3OXB4cnNRN3RkdnJhVEHSAWBBVV95cUxOV2FDaWdlVHY1dndfa0EteDc2OEtYVURyVUZEYldFLXphT2c0bjdMMTNTT1hNOXlwVk9rVUNaOFliUVpGaDJDLV9LUHJlQnlENmppenVBUHF3WVhqY0kzVTM?oc=5
+---
+
+② 네이버 스마트스토어 성장률 반토막…쿠팡에 또 밀렸다
+   출처: KR-네이버쇼핑
+
+   - 네이버 스마트스토어의 성장률이 전년 대비 절반 수준으로 급락했습니다.
+   - 쿠팡의 GMV 성장세가 네이버를 압도하면서 국내 오픈마켓 시장의 양극화가 심화되고 있습니다.
+
+   👉 네이버의 커머스 플랫폼이 쿠팡과의 성장 격차 확대로 광고·수수료 등 플랫폼 수익성까지 위협받을 가능성이 높으며, 중소 셀러의 채널 다변화 압박이 증가하고 있습니다.
+
+   원문: https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lNHlQYjk5TEdqRkdiODNZcXZDd3BKYjZidUo0aFBoSHd2Zm12aElGR2ZGUV9TZDhLZWNaQ29Cd3pmaEJ4cGJqcGFaV1FNNjhIY21hTUdzX0RKc2lxY0ZLT1Q5VDJJdw?oc=5
+---
+
+③ 컬리, 연말 선물·홈파티 수요 공략…2500여 상품 최대 74% 할인
+   출처: KR-컬리
+
+   - 컬리가 연말 선물과 홈파티 수요 공략을 위해 2,500여 개 상품을 최대 74% 할인 판매합니다.
+   - 계절 특수 수요 시기에 프리미엄 신선식품·주류·디저트 카테고리의 단기 매출 극대화 전략을 펼치고 있습니다.
+
+   👉 컬리는 성수기 프로모션으로 고객 유입을 도모하고 있으나, 마진율 압박 속에서 쿠팡 프레시의 가성비 경쟁에 대한 대응 한계를 드러내고 있습니다.
+
+   원문: https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4bm52R295TUllUmF1QmZMWWdYaU1DNGVaaG9udHM3QVhRNXk2MFRkWHBoclNTejFxWFB5UEt2anI5aExyam9EV00wcFBnSVBXRzJ2QlFxVFBkTm1hbTU4?oc=5
+---
+
+④ 카톡 선물하기 거래액 5분의 1이 셀프 선물...카카오, 연말 수요 집중 공략
+   출처: KR-카카오쇼핑
+
+   - 카카오톡 선물하기 서비스에서 거래액의 약 20%가 본인이 구매한 후 자신에게 선물하는 '셀프 선물' 형태로 발생합니다.
+   - 카카오는 이를 적극 활용하여 연말 쇼핑 수요를 포착하고 있으며, 개인 보상 구매 성향의 증가를 반영한 전략입니다.
+
+   👉 셀프 선물이 전체 거래의 상당 비중을 차지하면서 카카오톡의 선물하기가 단순 사회적 선물 기능을 넘어 개인 구매 의사 결정 플랫폼으로 기능하고 있으며, 이는 쿠팡·네이버쇼핑의 연말 프로모션 고객층까지 세분화되는 경향을 보여줍니다.
+
+   원문: https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhbW5NVHRyS2ltMFplUGJCTXhmS2U0M2dKUmItbDVKOFJRSlFLN3dlLWNlV2xnNFN3dERtXy00c1U5SGNHcnFkZkQxZDUwbUNEZDZTaGdZM0luTW1xOV9IU1J3?oc=5
+---
+
+⑤ 이마트24, 성수·마곡 점포에서 닌텐도 '피크민' 팝업 운영
+   출처: KR-이마트
+
+   - 이마트24가 성수·마곡 지점에서 닌텐도 '피크민' IP를 활용한 팝업스토어를 운영하며 편의점 채널의 콘텐츠 차별화를 추진합니다.
+   - 게임사 IP와의 협업을 통해 MZ세대 고객층을 유인하고 편의점의 단순 상품 판매 기능을 넘어 경험 중심의 목적지화를 모색하는 전략입니다.
+
+   👉 편의점이 카테고리 확장을 통한 고객 체류 시간 증가와 브랜드 접점 다양화를 추구하면서, GS25·CU 같은 경쟁 채널 간 차별화 경쟁이 심화될 가능성이 커집니다.
+
+   원문: https://news.google.com/rss/articles/CBMiakFVX3lxTFBHb1dSNEZ6ZWE0OTJiTUpCRHdFczd1RVpRU0ZvbE1HM3lCWjVJYW1kQ2FPWThkUVJMUlhEaTBRdjhjMS1YUGYwcThmNExwTVBUMHRFUjJyRTZJSVUtMUtQM005TnJ6WWlyUlHSAW9BVV95cUxPa3JkdlhGTVI4WDByLUg1S1ZmQVhlTHp1VWRaVnctWWtqNXhKRGpBY1Rwd1k3QzNVU1gzU2YzVExuNFplZ2UwWnVDUVdfMlFPZVRCQlhBM3BlblJ0VmRYN2J2NEtFaW84eUljVWtIRFE?oc=5
+---
+
+[ 마케팅 ]
+
+⑥ 하나로마트, 쿠팡이츠 장보기 최대 7000원 할인…14일까지
+   출처: KR-쿠팡
+
+   - 하나로마트가 쿠팡이츠 장보기 채널에서 최대 7,000원 할인 프로모션을 진행하고 있습니다.
+   - 연말 성수기를 앞두고 신선식품 카테고리 고객 확보를 위한 공격적인 마케팅 전략을 펼치고 있습니다.
+
+   👉 대형마트 체인이 쿠팡과의 협력을 통해 온라인 채널 접근성을 높이면서, 로컬 푸드 커머스 경쟁 구도에서 플랫폼 종속성이 심화되는 추세를 보여줍니다.
+
+   원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LV1p5TEQ0b1FIYVZKWmNFdlgwWllxNWlnTUo3c0VRSEN4SG9Ed2FsaFg2R2o1d3RHUkxBWDZycEVkNm5hUmU5bDNFc3h3bTdVaEVzV05TZjE0aU1pRFdwUA?oc=5
+---
+
+⑦ 네이버 AI 쇼핑광고 집행군, 광고 전환 매출 125%↑
+   출처: KR-네이버쇼핑
+
+   - 네이버의 AI 기반 쇼핑광고 자동 최적화 솔루션이 광고 전환 매출을 125% 증가시키는 성과를 기록했습니다.
+   - AI 기술을 활용한 타겟팅 정교화로 광고 ROI 개선을 통해 플랫폼 경쟁력을 강화하고 있습니다.
+
+   👉 네이버가 GMV 성장률 부진을 광고 수익 최적화로 보완하려는 전략을 추진하고 있으며, 쿠팡의 광고사업 확대와의 직접 경쟁이 가속화될 전망입니다.
+
+   원문: https://news.google.com/rss/articles/CBMiVEFVX3lxTE42NWJEaXpEQzV1WDAtaTA1TUZQYUVGV3dxMWRZMnY5bWNTUGVZLWtZMF9wNlBCaTRtREVlbFFleGpjc0R5OXhKTldHS3AtVVZMMUl0WA?oc=5
+---
+
+⑧ 카카오톡 선물하기, '나에게 선물' 캠페인 진행
+   출처: KR-카카오쇼핑
+
+   - 카카오톡 선물하기가 연말 시즌을 겨냥한 '나에게 선물' 자기선물 캠페인을 전개합니다.
+   - 개인 소비 증대 심리를 활용해 선물하기 채널 활용도를 높이는 마케팅 전략입니다.
+
+   👉 카카오쇼핑이 선물 카테고리의 계절 수요를 자기선물로 확대하며 거래액 증대를 도모하는 한편, 카카오톡의 메신저 기반 커머스 통합 전략이 단기 매출 성과로 이어지는 방식의 한계를 보여줍니다.
+
+   원문: https://news.google.com/rss/articles/CBMiVkFVX3lxTE5adFhiYzZHVWUxbDlqN1JMUXlJQk5OZ0FVcU9DUmN1S2tzaWtDaVVvTkJDZm83aGdXZC16MXNTS3oySmkwRDVJMVhFS3M5bUtoT1NHQkNB?oc=5
+---
+
+⑨ 에이블리, 디스플레이 광고 신규 지면 도입...최근 3개월 매출 164% 증가
+   출처: KR-에이블리
+
+   - 에이블리가 디스플레이 광고 신규 지면을 추가하며 최근 3개월간 플랫폼 매출을 164% 증가시켰습니다.
+   - 광고 수익 창출과 셀러 수익성 개선을 동시에 도모하는 플랫폼 수익화 전략이 단기 효과를 보이고 있습니다.
+
+   👉 에이블리는 광고 수익 다변화로 성장의 돌파구를 찾고 있으나, 쿠팡·무신사·컬리 등 메가 플랫폼의 광고 집중도 심화 속에서 중소 플랫폼의 광고 집행 경쟁력 격차는 여전히 큰 상황입니다.
+
+   원문: https://news.google.com/rss/articles/CBMifEFVX3lxTFBfMkNYNFRNMGlzbXQxWm1DU3NBdV81SXNlUklTRlhFeHpIVG9OYzRrbWV5UExOcm5oUXJUa3ZjX1ppYVNMd3dONkVReUFYeUtrU1IxMi1sbUhjZDQtMlZOb0NCU1FuV1JPZHkybzBCbEtZSi1MVElCazJWOGY?oc=5
+---
+
+⑩ 신세계 W컨셉, 日 시부야 팝업 흥행…K패션 88개 브랜드 '오픈런'
+   출처: KR-W컨셉
+
+   - 신세계의 프리미엄 패션 플랫폼 W컨셉이 도쿄 시부야에서 한국 패션 브랜드 88개를 선보이는 팝업 스토어를 성황리에 운영하고 있습니다.
+   - K패션의 국제 수요 성장을 배경으로 오프라인 경험 마케팅을 통한 글로벌 브랜드 인지도 확대 전략을 추진하고 있습니다.
+
+   👉 국내 대형 패션 플랫폼이 아시아 오프라인 채널 진출을 가속화하면서 D2C 브랜드들의 해외 진출 채널 다변화가 가속되고 있으며, 온라인-오프라인 통합 판매 모델의 중요성이 증대되고 있습니다.
+
+   원문: https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0Y3Ntd053V2g3WFdYZXFFVklBVVZab2hRY3dpVlFfSXMwYmJtMXlrOGhaUEJUTXRadXlqNzZja1ZXZ2k5Y1A4UlFlcWlXLWdIbXhKV1F1b1dHLXJIWUFabXVrVQ?oc=5
+---
+
+⑪ OpenAI, AI 비서 '닷츠' 한국 플랫폼과 협력...올리브영·무신사 쇼핑 기능 통합
+   출처: KR-올리브영
+
+   - OpenAI가 AI 비서 닷츠(Dots)의 접근성을 확대하면서 올리브영, 무신사 등 국내 주요 이커머스 플랫폼과 쇼핑 기능 협력을 추진합니다.
+   - 대화형 AI를 통한 상품 검색·구매 경험을 제공하며, 뷰티·패션 카테고리의 신규 고객 유입 채널을 확보하는 전략입니다.
+
+   👉 AI 어시스턴트 기반 쇼핑이 검색·결제 단계의 마찰을 낮추면서 올리브영의 모바일 커머스 의존도를 심화시키고, 네이버쇼핑·쿠팡 등 기존 검색 기반 플랫폼의 초입 트래픽 경쟁을 심화합니다.
+
+   원문: https://news.google.com/rss/articles/CBMigwFBVV95cUxOMTRCWGRqZTNCTE5FcUhwTGt5MTF4RnREdk0yUlVwWEx5YWVhaDhZRFVZejZMYVJPN2NTRHNJdFZMb3RPNzROcjlBZlVSOWFrdDdzRVNnM0F2d25xVkVvTXVQMHlaVEhRZHBncXR6UmQ5NUlfOUtPMENRMGFGVDI4alQtaw?oc=5
+---
+
+[ 기타 ]
+
+⑫ 오픈AI '닷츠', 올영·무신사·컬리와 연동…플러스 요금제로 문턱 낮춰
+   출처: KR-컬리
+
+   - OpenAI의 AI 에이전트 '닷츠'가 올리브영·무신사·컬리 등 국내 주요 플랫폼과 연동되며 활용 범위를 확대하고 있습니다.
+   - 플러스 요금제로 접근성을 낮춰 AI 기반 쇼핑 보조 서비스의 대중화를 추진하고 있습니다.
+
+   👉 AI 에이전트가 플랫폼 간 구매 경험을 통합하면서 채널 선택의 중립성을 높이고 있으며, 플랫폼별 고객 충성도 약화와 가격 비교 용이성 증대로 인한 가격 경쟁 심화 압력이 커질 전망입니다.
+
+   원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE00NG5sMS1OVjN6T3dPUlkyZDRvOENVTnFZS2ZnU3hjdWZqb3ZxZVJmM29sT210N2FYU1hsenVZSV9RV2F4MDd2WENjS2J4LVBXX1hOdE9HclNldjlvVE13Vw?oc=5
+---
+
+---
+🌎 글로벌 뉴스
+---
+
+[ 플랫폼 ]
+
+⑬ Walmart, 인도 전자상거래 회사 이끌 전 블랙록 아시아 담당자 영입
+   출처: GL-Walmart
+
+   - Walmart가 전 BlackRock 아시아 담당자를 인도 전자상거래 사업 리더로 임명했습니다.
+   - 고급 인력 영입을 통해 Flipkart 중심의 인도 이커머스 사업 경쟁력 강화를 추진하고 있습니다.
+
+   👉 Walmart가 인도 시장에서 Amazon·Flipkart와의 경쟁 심화 속에 경영진 보강으로 전략 재정비를 시도하고 있으며, 아시아 거대 시장에서의 플랫폼 주도권 확보가 글로벌 커머스 대형사의 중핵 전략이 되고 있습니다.
+
+   원문: https://news.google.com/rss/articles/CBMihgFBVV95cUxQNVBsSE00X0xjVWhqYjJrSDNnUmpPX0hTZEdHb0YyUVBGZjZtWWdlRDM0dUN4ZWNEUGtUMmhtcF9PN1JoOTNNNkw1QUV2U3ZGMkZ3TlVRS044OWVWNGJVSjk0aUtfOUQ1UVRSRFU3ZkFNZjNNNkQ0YXlQWV92Q1VQaXUya0pMQdIBiwFBVV95cUxPeF80LWxfVkFIYlhIR2ptZ3RUVzEzQjJJakZBQjdPcXhLVmdMYndBSW84SExIbmFJam1GWWRQSmpCLWs2d0xQd1pQVW1MY3NrMWdRTV9kRHBWSmFGVkFiVkM2VkhtZEpnVExoZHBHR1NleEFSVUNUS2wyOE9ZR0d5RWxDMkhTQ3NwbHpF?oc=5
+---
+
+⑭ Macy's Inc.의 Bloomingdale's와 Bluemercury, 고소득층 고객 성장으로 견인
+   출처: EN-ModernRetail
+
+   - Macy's Inc.의 프리미엄 계열사인 Bloomingdale's와 Bluemercury가 고소득층 고객 성장을 중심으로 판매액을 확대하고 있습니다.
+   - 대중시장 Macy's 부진 속에서 프리미엄 세그먼트 성장이 그룹 실적을 견인하는 양극화 현상이 심화되고 있습니다.
+
+   👉 Macy's Inc.의 프리미엄 계열사 호조는 미국 소비자의 소비 양극화가 소매 채널 분화로 이어지고 있음을 보여주며, 대중 세그먼트 플랫폼의 마진율 개선 압력이 증대되고 있습니다.
+
+   원문: https://www.modernretail.co/operations/bloomingdales-and-bluemercury-lead-the-way-at-macys-inc-as-higher-income-consumers-drive-sales-growth/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss
+---
+
+[ 마케팅 ]
+
+⑮ Walmart, 소비자 식료품비 지출의 더 큰 몫 차지하려는 전략
+   출처: EN-GroceryDive
+
+   - Walmart가 소비자의 식료품 카테고리 지출에서 점유율 확대를 추진하고 있습니다.
+   - 가격 경쟁력과 상품 다양성을 활용해 Instacart·Amazon Fresh 등 디지털 경쟁자에 대한 공격적 대응을 펼치고 있습니다.
+
+   👉 Walmart가 식료품이라는 고빈도 카테고리에서의 시장 점유율 확대로 고객 생애가치를 높이려는 전략이 미국 그로서리 커머스 시장의 주도권 경쟁을 심화시키고 있습니다.
+
+   원문: https://www.grocerydive.com/news/walmart-john-furner-grocery-shopping-restaurant-delivery/876055/
+---
+
+⑯ 블랙프라이데이 쇼퍼, Amazon과 Walmart 거쳐 계속 쇼핑
+   출처: EN-PYMNTS
+
+   - 이번 블랙프라이데이 시즌에 소비자들이 Amazon과 Walmart를 순회하며 쇼핑을 계속하고 있습니다.
+   - 채널 간 가격·상품 비교 쇼핑 행태가 고착화되면서 단일 플랫폼 충성도 약화 추세가 명확합니다.
+
+   👉 미국 소비자의 플랫폼 간 비교 구매 심화로 성수기에도 각 플랫폼의 고객 집중도가 분산되고 있으며, AI 쇼핑 보조 도구 활성화로 이러한 추세가 더욱 가속될 전망입니다.
+
+   원문: https://www.pymnts.com/news/retail/2026/amazon-and-walmarts-black-friday-paradox-80percent-reach-no-exclusivity/
+---
+
+⑰ Destination XL, Meta의 AI 쇼핑 플랫폼 'Muse'에 참여
+   출처: EN-RetailDive
+
+   - Destination XL이 Meta의 AI 에이전트 쇼핑 플랫폼 'Muse'에 입점하며 AI 기반 쇼핑 채널 다변화를 추진합니다.
+   - 소셜 미디어 기반의 새로운 AI 쇼핑 인터페이스로 고객 접점 확대를 도모하고 있습니다.
+
+   👉 메타 플랫폼의 AI 쇼핑 에이전트가 소매상의 판매 채널을 재편하면서 플랫폼 중립적 상품 추천 경쟁이 심화되고 있으며, 소셜 커머스 기반의 새로운 고객 경험 모델이 기존 마켓플레이스 우위를 위협하고 있습니다.
+
+   원문: https://www.retaildive.com/news/destination-xl-joins-metas-muse-ai-shopping/875782/
+---
+
+⑱ 창업자들이 연말 시즌 고객 이메일에 직접 나서는 이유
+   출처: EN-ModernRetail
+
+   - D2C 브랜드 창업자들이 연말 시즌에 고객 이메일을 직접 작성·발송하는 마케팅 전략을 활용하고 있습니다.
+   - 개인화된 커뮤니케이션을 통해 고객 신뢰도 강화와 반복 구매 유도를 추진하고 있습니다.
+
+   👉 D2C 브랜드가 대형 플랫폼의 광고·추천 알고리즘 의존성을 줄이고 직접 고객 관계 구축에 의존하는 추세가 강화되고 있으며, 성수기 매출 확보 전략이 플랫폼에서 고객 직접 접촉으로 재편되고 있습니다.
+
+   원문: https://www.modernretail.co/marketing/founders-personal-emails-customer-inboxes-holiday-promos/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss
+---
+
+⑲ Lidl US, 홀리데이 시즌 고객 유입 확대를 위해 지역 마켓 활동 강화
+   출처: EN-GroceryDive
+
+   - Lidl US가 연말 시즌 고객 유입 확대를 위해 지역 마켓 활동을 강화하고 있습니다.
+   - 소규모 지역사회 접근을 통한 오프라인 채널 고객 확보 전략을 펼치고 있습니다.
+
+   👉 Lidl이 성수기 고객 확보를 오프라인 지역 마케팅에 집중하고 있는 것은 온라인 채널 경쟁 심화 속에서 오프라인 접근성을 차별화 전략으로 활용하려는 의도를 보여줍니다.
+
+   원문: https://www.grocerydive.com/news/lidl-us-holiday-markets-grocery/876245/
+---
+
+⑳ Victoria's Secret, 국제 사업 성장에 재초점
+   출처: EN-RetailDive
+
+   - Victoria's Secret이 국제 시장 성장을 경영 전략의 중점으로 설정하고 있습니다.
+   - 미국 시장의 경쟁 포화에 대응하여 글로벌 확장을 통한 성장 동력 확보를 추진하고 있습니다.
+
+   👉 Victoria's Secret의 국제 성장 재설정은 미국 패션 소매의 성수기 성장 한계를 반영하며, 글로벌 대형 소매·브랜드의 신흥시장 진출 가속화 추세를 보여줍니다.
+
+   원문: https://www.retaildive.com/news/victorias-secret-international-growth-q3-earnings/876279/
+---
+
+생성: 2026-12-04 02:09:48
