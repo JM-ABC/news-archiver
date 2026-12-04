@@ -41,6 +41,14 @@ jobs:
             echo "오늘($TODAY) 리포트가 이미 있음 — 이메일 중복 발송을 막기 위해 건너뜀"
             echo "SKIP=true" >> $GITHUB_ENV
           fi
+          # 밀린 예약 실행 차단 (2026-12-03: 수 04:13 예약분이 목 00:34에 시작돼 목요일에 발송됨). 수동 실행은 막지 않는다
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            read -r DOW HOUR <<< "$(TZ=Asia/Seoul date +'%u %-H')"   # 1=월 … 7=일
+            if [[ "$DOW" != [135] ]] || [ "$HOUR" -ge 12 ]; then
+              echo "::warning::밀린 예약 실행 — 한국시간 월·수·금 낮 12시 전이 아니라 건너뜀 (요일 $DOW, ${HOUR}시)"
+              echo "SKIP=true" >> $GITHUB_ENV
+            fi
+          fi
 
       - name: Python 설정
         if: env.SKIP != 'true'
