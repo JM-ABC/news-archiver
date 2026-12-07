@@ -1,0 +1,284 @@
+커머스 뉴스 트렌드 | 2026-12-07
+---
+
+🔑 오늘의 핵심 트렌드
+
+▶ 국내 이커머스 플랫폼 경쟁 구도의 급속한 재편이 진행 중입니다.
+
+신규 모바일 앱이 한 달 만에 57만 명의 사용자를 확보하며 쿠팡과 네이버쇼핑의 시장 점유율을 위협하고 있습니다. 대형 플랫폼의 사용자 증가율을 압도하는 성장 속도로 시장 진입 장벽이 낮아지고 있음을 의미합니다.
+▶ 플랫폼의 개인화·AI 기술 고도화가 고객 전환율 제고의 핵심 경쟁 수단이 되고 있습니다.
+
+컬리가 AI 기반 추천 알고리즘을 홈 화면부터 장바구니 단계까지 확대 적용하며 전 고객 여정의 맞춤화를 강화하고 있습니다. 카테고리 큐레이션과 구매 전환 단계에서 개인화 기능이 고도화되면서 재방문율과 객단가 상승을 견인하는 차별화 전략으로 작용하고 있습니다.
+▶ 온라인 플랫폼의 오프라인 채널 확대가 본격화되고 있습니다.
+
+무신사 스탠다드와 무신사 킥스가 관광지와 프리미엄 상권에서 높은 매출을 기록하며 패션 플랫폼의 오프라인 경험 공간 확대 가능성을 입증하고 있습니다. 온라인-오프라인 경계 해소를 통해 고객 접점을 다층화하는 전략이 확산되고 있습니다.
+▶ 소셜 커머스가 선물 경제와 개인 간 거래 중심의 새로운 쇼핑 행태를 활성화하고 있습니다.
+
+카카오 톡쇼핑이 연말 선물 시즌을 타겟으로 카톡 선물하기 기능을 강화하고, 아카라치도 같은 채널을 통해 신상품을 선공개하며 SNS 기반 선물 시장 공략에 나서고 있습니다. 개인 간 직접 선물이라는 거래 형태가 새로운 커머스 채널로 부상하면서 플랫폼 생태계의 소비 행태가 다변화되고 있습니다.
+▶ 국내외 플랫폼의 판매자 수수료 정책이 시장 경쟁 구도를 재편하고 있습니다.
+
+인도 시장에서 Meesho의 영세 판매자 무수수료 정책이 고수수료 모델의 Amazon·Flipkart에 맞서 급성장을 견인하고 있습니다. 마진율 압박이 심한 판매자 기반을 무료로 확보하는 전략이 플랫폼 성장의 핵심 경쟁 수단으로 작용하면서 수수료 체계의 다원화가 가속화되고 있습니다.
+
+---
+🇰🇷 국내 뉴스
+---
+
+[ 플랫폼 ]
+
+① 한 달 만에 57만 명 몰린 '앱' 뭐길래…네이버·쿠팡 '날벼락'
+   출처: KR-쿠팡
+
+   - 새로운 모바일 앱이 출시 후 한 달 만에 57만 명의 사용자를 끌어모으며 쿠팡과 네이버쇼핑의 주요 경쟁사로 부상하고 있습니다.
+   - 기존 대형 이커머스 플랫폼의 사용자 증가율을 압도하는 성장 속도로, 시장 점유율 재편의 신호를 보내고 있습니다.
+
+   👉 쿠팡의 시장 독점화 구도가 신규 플랫폼의 급성장으로 균열이 생기고 있으며, 사용자 선택의 다양화가 가속화되면서 플랫폼별 차별화 전략의 중요성이 더욱 부각됩니다.
+
+   원문: https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6RjhGczg3UmJ4bTlqc2tLdGJHR3hwekMtN3cyUEo0eC1LdGRCSUtIRHBsWmRNMXBmM3VDeTBEVGpfVzFPT1ZSQ0lhWnh5dlZLRWhSMm9IdmV5QQ?oc=5
+---
+
+② 쿠팡 적발 1년, 과징금 산정 기준의 불균형 심화…매출액 3% 적용의 역설
+   출처: KR-쿠팡
+
+   - 쿠팡에 부과된 과징금이 동일 위반 사항에 비해 10배 차이를 보이면서 규제 기준의 일관성 문제가 드러났습니다.
+   - 대규모 플랫폼의 매출액 3% 계산 방식이 중소 경쟁사와의 형평성 논란을 야기하고 있습니다.
+
+   👉 규제 당국의 과징금 산정 기준이 명확하지 않으면서 대형 플랫폼과 중소 플레이어 간 규제 적용의 예측 가능성이 떨어지고 있으며, 이는 향후 플랫폼 간 경쟁 환경의 공정성 논쟁으로 확대될 가능성이 높습니다.
+
+   원문: https://news.google.com/rss/articles/CBMicEFVX3lxTFBodHNNZUJJdDN6bU5LVVZKRFUxYUlNc1ZxdVNLRDZxODlRV1JlbEtrLURCemxYOTg2RFNoeFBMMjBTcGI0UDd5UnJfUkpPcGlRR3lWSlpGcjBESGNlZEpUMF9JbzhwWEd0c25lTVM1QjY?oc=5
+---
+
+③ 컬리, 홈 화면부터 장바구니까지 개인화…AI로 맞춤 큐레이션 강화
+   출처: KR-컬리
+
+   - 컬리가 AI 기반 추천 알고리즘을 홈 화면 및 장바구니 단계까지 확대 적용하며 사용자 맞춤화 경험을 고도화하고 있습니다.
+   - 카테고리 큐레이션부터 구매 전환까지 전 고객 여정에서 개인화 기능을 강화해 재방문율 및 객단가 상승을 노릴 수 있습니다.
+
+   👉 MZ세대 사용자의 선호도가 높은 큐레이션 기반 쇼핑으로의 전환이 가속화되는 가운데, 컬리의 AI 투자가 신선식품 커머스에서 차별화 경쟁력으로 작동할 가능성이 높습니다.
+
+   원문: https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MNDBianl0MS1Ea05DdG53d0JpRlBFeVVuUFdwWkFFZ1o5anJVNEhmZXZEMFlYT2JFTkpvQ0QxdWRCbHdnOUJfVk82MFczUQ?oc=5
+---
+
+④ 무신사 스탠다드, 제주서 통했다…오픈 11일 만에 매출 10억 돌파
+   출처: KR-무신사
+
+   - 무신사 스탠다드 제주점이 오픈 11일 만에 10억 원의 매출을 기록하며 오프라인 채널의 성장성을 입증했습니다.
+   - 관광지 상권에서의 높은 객단가와 집객력으로 패션 플랫폼의 오프라인 확대 가능성을 보여줍니다.
+
+   👉 무신사의 오프라인 매장 고도화 전략이 관광 거점 상권 공략으로 확산되면서 온오프라인 채널 통합의 경제성이 검증되고 있으며, 이는 경쟁사인 지그재그, 에이블리의 오프라인 진출 압박으로 작용할 가능성이 있습니다.
+
+   원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aTHNTUTZvZlowUWZrVF9xUk9xajF2d0pHV2RWQS1YY2tQbXdVdUdKaVFyQzI1MjkyYWJuQnFiMWg4OC01TGRXTUNFSjVwVFFkOHdzdFlwSUhaMTBUZ2w3aNIBeEFVX3lxTE0xMFNLRm9EamdsMnJDSHZjTGxJamJKc0tJQ3BHYUVmV1EyRWZtOUFZZWVnQzRvWklYbUh1QkJPczl0OUJ5eWFxVENvTlZxbTdaUjJxeHJ6aGhhVFpkYURjVTRRX1ZpYU5pQnBuZE5KV25QUFdjVkgwcA?oc=5
+---
+
+⑤ 무신사, '무신사 킥스 파르나스몰점' 오픈…오피스·관광 상권 공략 본격화
+   출처: KR-무신사
+
+   - 무신사가 강남 파르나스몰에 무신사 킥스(신발/스니커 전문) 매장을 신규 오픈하며 프리미엄 상권 진출을 단행했습니다.
+   - 오피스 집객층과 관광객을 타겟한 입지 선정으로 하이엔드 패션 아이템의 오프라인 경험 공간 확보에 나섰습니다.
+
+   👉 무신사의 오프라인 채널 세분화(스탠다드, 킥스 등 브랜드별 콘셉트)가 고도화되면서 멀티채널 유통 구조로의 진화가 가속화되고 있으며, 이는 기존 백화점 중심 프리미엄 신발 유통의 경쟁 구도를 재편할 가능성을 내포하고 있습니다.
+
+   원문: https://news.google.com/rss/articles/CBMic0FVX3lxTE9aRjdSUVlVaml0emU2enBYNDAyNmt3VlZ0MFYtRUdwdGgzTm5SdTRaMEx5dlU5bzBtYkw1TExYMTk2TFc2eXRhWWNfVjZEaWFpMC0xNXlJcGhBQ1NTTmtTQ3hxdFQ1SGNySTF3dHk0Ujl0VVk?oc=5
+---
+
+⑥ 올리브영·다이소, 블랙프라이데이 특수에 결제액 동반 성장
+   출처: KR-올리브영
+
+   - 올리브영과 다이소가 올해 블랙프라이데이 시즌 동안 결제액 기준 전년 대비 동반 성장을 기록했습니다.
+   - 뷰티 및 생활용품 카테고리의 가격 프로모션 경쟁이 고도화되면서 오프라인 시즌 세일의 영향력이 여전히 강함을 보여줍니다.
+
+   👉 올리브영은 뷰티 카테고리 주도권을 유지하는 한편, 다이소와의 카테고리 확대 경쟁이 심화되고 있으며, 쿠팡 로켓배송의 신선 카테고리 집중이 심화되면서 플랫폼별 카테고리 분화가 뚜렷해지고 있습니다.
+
+   원문: https://news.google.com/rss/articles/CBMiY0FVX3lxTE9OTzhGc0lFLVdWY1hLYzNCZmdFTThEV0pJTHdhVWV0WUphcDdnTWNUSTZTcndDTFMySDNaOUFJRHFlQUk1bGlDRlV6Nkw2dUNHaWVTYUpITlBUbU5TTFA5anpKcw?oc=5
+---
+
+⑦ 이마트, 980원 단백질 드링크로 PB 경쟁력 강화
+   출처: KR-이마트
+
+   - 이마트가 자체 브랜드 단백질 드링크를 980원대 저가로 출시해 가성비 경쟁을 강화합니다.
+   - 간편식·건강식 카테고리의 PB 상품 확대 전략으로, 가격 민감도가 높은 고객층을 직접 타겟하는 움직임입니다.
+
+   👉 이마트가 PB 상품의 가격 경쟁력으로 채널 차별화를 시도하고 있으며, 쿠팡·편의점 중심의 저가 간편식 시장에 대형마트가 직접 진입하는 신호입니다.
+
+   원문: https://news.google.com/rss/articles/CBMijgFBVV95cUxPUXpKT0p4c0VyZ0ZxRWdqcDB3bDIzaDVEZjRrUThuZTg3anMwSjNUSXc5Q2pLMFVzcE5JS05PS2RRWFJnUzBzeXgtVmNLUUpQNjVWWHBkazRmSmtFYU5DSmh3TXQ1elA3QjdsTEtQRHQ4VXpqZlE3NE0xdXB1VnlpU1RKMFhoaG9PWG5mdXJ3?oc=5
+---
+
+⑧ 홈플러스, 최소 운영 체제 돌입으로 점포당 인원 5명 이하로 감축
+   출처: KR-홈플러스
+
+   - 홈플러스가 점포당 5명 이하의 초소형 운영 인력 체제로 전환하며 구조 조정을 단행합니다.
+   - 이는 오프라인 대형마트 채널의 채산성 악화가 임계점에 도달했음을 시사하는 신호입니다.
+
+   👉 홈플러스의 급진적 비용 구조 개편은 온라인 채널로의 고객 이동이 되돌릴 수 없는 수준임을 반영하며, 대형마트 종사자 감소에 따른 고용 충격과 서비스 품질 저하 우려로 이어집니다.
+
+   원문: https://news.google.com/rss/articles/CBMigAFBVV95cUxObWJURVBPenk2S1NWYU1KWkV5OEZ3ZGZ2WWsxbVZFUWNwbWNDaG02S2RoSFNIdHlGZzc1bEdUVVYtYl9UUWRrTTJfVFhhR0dVSVVadkdiM1dwa2dmb3ZMQ3dDTzVFNjZJMWgwbWJfaklmVVpvX0pCbUJSZTJKMjVSbA?oc=5
+---
+
+[ 마케팅 ]
+
+⑨ 카톡 선물하기 연말 제안…'카카오 톡쇼핑+'의 선물 시장 공략
+   출처: KR-카카오쇼핑
+
+   - 카카오 톡쇼핑이 연말 선물 시즌을 타겟으로 카톡 선물하기 기능과 연동한 프로모션을 강화하고 있습니다.
+   - SNS 기반 소셜 커머스의 선물 경제 활성화 전략으로, 개인 간 거래 중심의 새로운 쇼핑 행태를 유도하고 있습니다.
+
+   👉 카카오톡 사용자 기반의 소셜 그래프를 활용한 선물 시장 공략이 가속화되면서 쿠팡·네이버의 대형 마케팅 채널과는 차별된 소비자 접근 경로가 형성되고 있으며, 연말 특수 수요의 채널 분산 현상을 초래할 수 있습니다.
+
+   원문: https://news.google.com/rss/articles/CBMiTkFVX3lxTE5udkdXY3Z1S1NwV0d0Mmg1MGhPS2RONU82bVN0bWFvSkxQUnNZZno0a2JtWTk3QjdocnptWExtUF9xNGpCR1cybHJVNnN4Zw?oc=5
+---
+
+⑩ 배달의민족, 광고 콘텐츠로 금상 수상…'영수증 광고' 마케팅 효과 입증
+   출처: KR-배민
+
+   - 배달의민족이 거래 직후 영수증에 삽입한 맞춤형 광고로 국제 광고제 수상을 기록했습니다.
+   - 거래 완료 후 고도의 구매 의도를 가진 사용자에게 즉시 도달하는 광고 포맷의 효율성이 인정되었습니다.
+
+   👉 배달 플랫폼의 광고 비즈니스 고도화가 본격화되면서 거래 후 타이밍의 광고 집행이 새로운 광고주 비용 흡수 채널로 부상하고 있으며, 이는 배민의 플랫폼 가치화 전략을 보여주는 사례입니다.
+
+   원문: https://news.google.com/rss/articles/CBMiTkFVX3lxTFBoc2VfZVdJMzBJNVNkNUttanpENmN4eG0zOV9Pd1ozaGp0RmNsVmRDN3ltQjFJMlpMZ3E2b0QwUld5a1dwdEh5M051YVpsdw?oc=5
+---
+
+⑪ 아카라치, 카카오톡 선물하기에 미니 카메라 3종 선공개
+   출처: KR-카카오쇼핑
+
+   - 아카라치가 카카오톡 선물하기 채널을 통해 인기 캐릭터 미니 카메라를 먼저 선보입니다.
+   - 소셜 커머스 기능을 활용한 초기 판매 집중 전략입니다.
+
+   👉 👉 SKIP
+
+   원문: https://news.google.com/rss/articles/CBMibEFVX3lxTE16Tnc1LWZmUDZaVGEwXzJLMXNTTkFaeV81ZHd4WUtieFZBMnUwMGtHa0NvV2NBMmhVek5OREVralExc1hwNFpkZXZQdkVJVHd1NEdpZTdZc3BvYl9vUmtVWTNxR1IwOTY2SkhhMQ?oc=5
+---
+
+⑫ 배민, 야구 이벤트 '더 제너레이션 매치' 공식 후원으로 스포츠 마케팅 확대
+   출처: KR-배민
+
+   - 배달의민족이 야구 이벤트를 공식 후원하며 관중 대상 할인 혜택을 제공합니다.
+   - 오프라인 스포츠 행사를 활용한 브랜드 노출 및 사용자 유입 전략입니다.
+
+   👉 👉 SKIP
+
+   원문: https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MWGc3YWJIby1ORkJYdEZPT0ZZVDJBZkloalNjbHlVVVdjbnJXVlFzYm5hTVp1MmZnODZjdFhaSi1JWUc2OWx3UG1WSVAxNjU1UGh2M3FB?oc=5
+---
+
+---
+🌎 글로벌 뉴스
+---
+
+[ 플랫폼 ]
+
+⑬ TikTok Shop의 가장 큰 카테고리가 가장 빠르게 성장하지 않는 현상…채널 성숙도 편차
+   출처: GL-TikTokShop
+
+   - TikTok Shop에서 거래액 규모가 큰 카테고리와 성장률이 높은 카테고리가 불일치하는 현상이 나타나고 있습니다.
+   - 주류 카테고리는 포화되고 있지만, 신흥 카테고리의 성장 모멘텀이 강함을 의미합니다.
+
+   👉 숏폼 비디오 기반 라이브커머스 플랫폼의 카테고리별 성숙도 차이가 벌어지면서, 플랫폼이 고성장 세그먼트로의 전략적 재편을 추진할 가능성이 높습니다. 이는 아마존·쇼피의 카테고리 다각화 전략과 대조되는 TikTok Shop의 선택과 집중 전략을 시사합니다.
+
+   원문: https://news.google.com/rss/articles/CBMilgFBVV95cUxNem9pc3NYQXNCQ3g1MklsQTdvQkdKNGE4LWRJV0VDU0sxdk5KUkUwbWRaUlFFMXpsejVDaFdlR2FwaHhxYlAtU0htSXBiWUJwWHNrU1Z3QnBEcTYweWpYUDdCVmJjbHFzcG4xV3JKV0YzRDJWblB6ZlNfNHIyck1peDF6eTh5M1pZcGtPM242a0RmREdmUEE?oc=5
+---
+
+⑭ Amazon과 Flipkart가 커미션 기반 인도 이커머스 시장을 주도한 반면, Meesho는 수수료 무료 모델로 급성장
+   출처: GL-Flipkart
+
+   - 인도 이커머스 시장에서 Amazon과 Flipkart의 고수수료 모델에 맞서 Meesho의 영세 판매자 무수수료 정책이 급성장을 견인하고 있습니다.
+   - 마진율 압박이 심한 판매자 기반을 무료로 확보하는 플랫폼 전략의 효과가 입증되고 있습니다.
+
+   👉 Meesho의 소셜 커머스 무수수료 모델이 인도의 소상공인 판매자를 흡수하면서 Amazon·Flipkart의 판매자 풀 이탈 위험을 증가시키고 있으며, 이는 한국의 쿠팡·G마켓의 판매자 수수료 정책과 플랫폼 생태계 경쟁 심화 현상과 유사한 맥락입니다.
+
+   원문: https://news.google.com/rss/articles/CBMi-gFBVV95cUxPVmZ4eWE2VE5SRnlyZ0ZJTEhXT2lUMFhMeW42TGJDQmJNbkxMWFBUZ0VBTC00c2JqTXBKV3VwLUY4TURnd3dvcHB3ejJQby1jSW5LVmgtZDR1eGlfeFd3d1pxaGJkV0lDN05sVGh1NEU4TjR5eHJDZVdJMmNzSXU3dTI2NDZXbmpadHJzc291dnJWRGxic2Q4ZmI2VzFhc0dJRVROS1RSNGEtbGhYOC1RRWlROGtxRHVJSDlyMEZ6ODhhcVdqdzQxWGJ5NHNrRU5GMVN1QVZ4SkQyWGFPUGdEZHdMbWZKeGpaWmg1aExEZWR4cW00WFhPd09n?oc=5
+---
+
+[ 배송/물류 ]
+
+⑮ DoorDash, 11월 중 AI 자동화 기반 사이버 공격 적발
+   출처: EN-GroceryDive
+
+   - DoorDash가 11월 중 자동화된 AI 도구를 활용한 사이버 공격을 감지하고 적발했습니다.
+   - 배달 플랫폼을 대상으로 한 고도화된 보안 위협이 증가하고 있음을 시사합니다.
+
+   👉 배달 플랫폼의 개인정보·거래 데이터 보안 위협이 심화되면서, 플랫폼별 보안 투자 확충과 규제 감시가 강화될 가능성이 높습니다. 이는 배달의민족·쿠팡이츠 등 국내 배달 플랫폼의 보안 리스크 관리 중요도를 상승시킵니다.
+
+   원문: https://www.grocerydive.com/news/doordash-uncovered-cyberattack-november-ai-tools/876443/
+---
+
+[ 마케팅 ]
+
+⑯ 테무의 'Land Rover' 할인 상품이 여전히 넘쳐나…위조 의혹 지속
+   출처: GL-Temu/Shein
+
+   - 테무 플랫폼에 고가 럭셔리 상품(Land Rover)의 의심스러운 저가 상품이 대량 판매되고 있으며, 위조품 유통 의혹이 계속되고 있습니다.
+   - 초저가 모델의 상품 신뢰도 저하가 소비자 신뢰 위험으로 작용하고 있습니다.
+
+   👉 테무의 급성장 모델이 위조품 유통과 상품 진위 검증 미흡에 의존한다는 인식이 고착화되면서 선진국 시장 진출 시 규제 리스크와 브랜드 신뢰도 훼손 위험이 증대되고 있으며, 이는 쉐인의 지식재산권 분쟁과 유사한 경로를 보여줍니다.
+
+   원문: https://news.google.com/rss/articles/CBMiyAFBVV95cUxONTBvLWVJdHh5anhfT2o1Q3lkZUVFMXVkVVpkOUlEcFNlcGpmVWNyVjN1VVltNHlEdDYzS1Z0ZUlLTV9SU0llN1N5OHJtM2ZZWG1RV1QxYkoyOFlDTU9fR2FHNjgxMGZQZ3c1T2dzUmIwUTNubnlGWGcza3RERVlLV2hrUllmajQ4M2pMeEdrUGlBOHI3VVFPX1J4Ymd4QnVEbExUTWlrdmtqSDZ2TUtHMHVVcFpBUjZTRkROWnIzZ3NGbjhlY2FUNA?oc=5
+---
+
+⑰ Ulta, NFL과 다년간 파트너십 체결…스포츠 마케팅 확대
+   출처: EN-RetailDive
+
+   - 뷰티 소매업체 Ulta가 미식축구 리그 NFL과의 멀티년 협력 계약을 체결했습니다.
+   - 스포츠 팬 기반의 고객층 확대와 라이프스타일 브랜드 포지셔닝 강화 전략으로 볼 수 있습니다.
+
+   👉 뷰티 플랫폼의 대중 스포츠와 연계한 고객 접근이 심화되면서, 올리브영·무신사 등 국내 뷰티·패션 플랫폼의 스포츠 마케팅 활성화 필요성이 더욱 부각되고 있습니다.
+
+   원문: https://www.retaildive.com/news/ulta-raises-guidance-adjusts-store-hours-holidays/876435/
+---
+
+⑱ 소매업체, 연말 카운트다운을 쇼핑 활성화 도구로 활용
+   출처: EN-PYMNTS
+
+   - 주요 소매업체들이 연말 카운트다운 기능을 활용해 소비자의 구매 욕구를 자극하는 마케팅 전략을 강화하고 있습니다.
+   - 시간 제한 프로모션과 긴급성 메시지를 결합한 행동 경제학 기반 전략으로 전환율 제고를 추진하고 있습니다.
+
+   👉 연말 연초 시즌 소매의 긴급성 마케팅이 고도화되면서 플랫폼별 타이머 기능·플래시 세일 등의 UI/UX 경쟁이 심화될 가능성이 높으며, 쿠팡·네이버·G마켓 등 국내 플랫폼의 시간 제한 프로모션 고도화 압박이 증대될 것으로 예상됩니다.
+
+   원문: https://www.pymnts.com/news/retail/2026/retailers-turn-christmas-countdowns-into-holiday-spending/
+---
+
+⑲ 추수감사절 판매 부진…할인 중심 전략이 식품 유통사 수익성을 압박하다
+   출처: EN-GroceryDive
+
+   - 올해 추수감사절 시즌에 대형 식품 유통사들의 판매가 부진을 기록했습니다.
+   - 가격 인하 중심 전략으로 고객 모객에 나섰으나 수익성 개선으로 이어지지 못했습니다.
+
+   👉 미국 식품 유통 채널이 가격 경쟁의 악순환 속에서 마진율 압박을 견디기 힘든 상황이며, 이는 Amazon Fresh·Instacart 같은 온라인 채널의 성장 여건을 더욱 유리하게 만듭니다.
+
+   원문: https://www.grocerydive.com/news/the-friday-checkout-thanksgiving-foot-traffic-grocery-supermarkets/876347/
+---
+
+[ 기타 ]
+
+⑳ 올해 홀리데이 시즌 신규 가입 고객 확보에 집중하는 D2C 브랜드들
+   출처: EN-ModernRetail
+
+   - A-Frame Brands, Ritual 등 주요 D2C 브랜드가 올해 홀리데이 시즌을 신규 고객 확보의 핵심 기간으로 설정하고 집중 투자하고 있습니다.
+   - 계절성 소비 피크를 선점하기 위한 고객 획득 비용(CAC) 집행이 급증하고 있습니다.
+
+   👉 D2C 브랜드의 커스터 라이프타임 밸류 추구 전략이 홀리데이 시즌의 신규 고객 대량 확보로 단기 전환되면서, 플랫폼 광고비 상승압박이 가중되고 있으며, 이는 Amazon·Shopify 광고 비즈니스 성장과 맞물려 있습니다.
+
+   원문: https://www.modernretail.co/marketing/modern-retail-research-a-frame-brands-ritual-and-other-brands-prioritize-new-customer-acquisition-this-holiday-season/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss
+---
+
+㉑ 2027년, Torrid의 해가 올까?…플러스 사이즈 패션의 성장성
+   출처: EN-RetailDive
+
+   - 플러스 사이즈 패션 전문 소매업체 Torrid의 2027년 성장 전망에 대한 업계 관심이 높아지고 있습니다.
+   - 여성 소비 시장의 다양성 수용과 플러스 사이즈 의류 수요 확대 추세가 Torrid의 재성장 기회로 평가되고 있습니다.
+
+   👉 플러스 사이즈 패션의 주류화가 가속화되면서 무신사·에이블리 등 국내 패션 플랫폼도 사이즈 다양화 카테고리 확대를 추진할 필요성이 증대되고 있으며, 이는 여성 소비자 포용성 마케팅의 비즈니스 가치 창출 사례를 보여줍니다.
+
+   원문: https://www.retaildive.com/news/torrid-q3-earnings-sales-growth-2027/876413/
+---
+
+㉒ Rhone, 첫 사장 임명…의류 업계 관세 이슈 심화
+   출처: EN-RetailDive
+
+   - 의류 브랜드 Rhone이 첫 사장을 임명하며 조직 체계를 정비합니다.
+   - 동시에 의류 업계 전반이 신규 관세 부담에 직면하고 있습니다.
+
+   👉 미국 의류 커머스 업계가 관세 압박 속에서 경영진 교체·조직 재편을 추진 중이며, 이는 소비자 가격 인상 압력으로 전이될 가능성이 높습니다.
+
+   원문: https://www.retaildive.com/news/rhone-tom-ford-fashion-exec-first-president-apparel-retailers-tariff-woes/876375/
+---
+
+생성: 2026-12-07 01:11:45
