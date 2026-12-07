@@ -128,7 +128,7 @@ trends/
 ## 기술 스택
 
 - **Python 3.12**
-- **Claude API** (claude-haiku-4-5) — 요약 및 트렌드 분석
+- **Claude API** (claude-sonnet-5-5) — 요약 및 트렌드 분석
 - **feedparser** — RSS 수집
 - **notion-client** — Notion 업로드
 - **resend** — 이메일 발송

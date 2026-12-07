@@ -12,6 +12,7 @@
 import os
 import sys
 import re
+import html as _html
 import socket
 import datetime
 from collections import defaultdict
@@ -21,6 +22,7 @@ from urllib.parse import urlparse
 sys.stdout.reconfigure(encoding="utf-8")
 
 import feedparser
+import google_news
 import anthropic
 import resend
 from notion_client import Client
@@ -587,7 +589,49 @@ def prioritize_and_limit(articles: list[dict], taken: list[dict] | None = None) 
     return result
 
 
+# ── Claude 호출 ──────────────────────────────────────────────────────────────
+# summarize_articles()와 generate_insights()가 같이 쓴다.
+CLAUDE_MODEL = "claude-sonnet-5-5"
+
+
+def _response_text(response) -> str:
+    """텍스트 블록만 이어 붙인다. 최신 모델은 thinking 블록이 먼저 올 수 있다."""
+    return "".join(b.text for b in response.content if getattr(b, "type", "") == "text")
+
+
 # ── 뉴스 수집 ────────────────────────────────────────────────────────────────
+EXCERPT_MAX_CHARS = 300
+
+
+def _rss_excerpt(entry, feed_url: str) -> str:
+    """RSS 본문(description) 앞부분을 평문으로 돌려준다.
+
+    제목만 넘기면 Haiku가 요약 불렛을 추측으로 채운다 (2026-12-07: 질문형 제목
+    "Did focusing on price take air out of grocers' Thanksgiving sales?"를
+    "판매 부진·수익성 압박"으로 단정, 본문은 매장 방문 감소 얘기였다).
+    구글 뉴스 RSS의 description은 제목+매체명 링크뿐이라 쓰지 않는다.
+    """
+    if "news.google.com" in feed_url:
+        return ""
+    raw = entry.get("summary") or entry.get("description") or ""
+    text = re.sub(r"<[^>]+>", " ", raw)
+    text = _html.unescape(text)
+    text = re.sub(r"\s+", " ", text).strip()
+    if not text:
+        return ""
+    title = re.sub(r"\s+", " ", entry.get("title", "")).strip()
+    # 본문이 제목 반복뿐이면 정보가 없다
+    if title and text.startswith(title) and len(text) < len(title) + 40:
+        return ""
+    if len(text) > EXCERPT_MAX_CHARS:
+        cut = text[:EXCERPT_MAX_CHARS]
+        # 단어 중간에서 자르지 않는다
+        if " " in cut[-30:]:
+            cut = cut[: cut.rfind(" ")]
+        text = cut + "…"
+    return text
+
+
 def fetch_articles() -> list[dict]:
     cutoff = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=4)
     articles, seen_urls, skipped_old = [], set(), 0
@@ -639,6 +683,7 @@ def fetch_articles() -> list[dict]:
                 seen_urls.add(url)
                 articles.append({
                     "title":       entry.get("title", "(제목 없음)"),
+                    "excerpt":     _rss_excerpt(entry, feed_info["url"]),
                     "title_ko":    "",
                     "url":         url,
                     "source":      feed_info["label"],
@@ -667,13 +712,38 @@ def fetch_articles() -> list[dict]:
 
 
 # ── Claude 요약 + 분류 ────────────────────────────────────────────────────────
+def fill_page_excerpts(articles: list[dict]) -> None:
+    """RSS 발췌가 없는 기사(구글 뉴스)는 원래 기사 페이지의 요약문을 가져와 채운다.
+
+    고른 기사(최대 22개 + 빈자리 채우기분)에만 한다. 구글 주소 변환이 막히거나(429)
+    페이지를 못 읽으면 지금처럼 제목만으로 요약한다.
+    """
+    targets = [a for a in articles if not a.get("excerpt")]
+    if not targets:
+        return
+    filled = 0
+    for a in targets:
+        real = google_news.resolve_url(a["url"])
+        if real == a["url"] and "news.google.com" in real:
+            continue
+        text = google_news.fetch_page_description(real, a["title"])
+        if text:
+            if len(text) > EXCERPT_MAX_CHARS:
+                text = text[:EXCERPT_MAX_CHARS] + "…"
+            a["excerpt"] = text
+            filled += 1
+    print(f"  [본문] 기사 페이지 요약문 {filled}/{len(targets)}개 확보")
+
+
 def summarize_articles(articles: list[dict]) -> list[dict]:
     if not CLAUDE_API_KEY:
         raise ValueError("CLAUDE_API_KEY 없음")
-    client = anthropic.Anthropic(api_key=CLAUDE_API_KEY, timeout=120.0)
+    client = anthropic.Anthropic(api_key=CLAUDE_API_KEY, timeout=600.0)  # Sonnet+thinking, 22개 요약은 2분을 넘을 수 있다
+    fill_page_excerpts(articles)
 
     titles_block = "\n".join(
         f"[{i+1}] ({a['region']} / {a['source']}) {a['title']}"
+        + (f"\n    본문 발췌: {a['excerpt']}" if a.get("excerpt") else "")
         for i, a in enumerate(articles)
     )
     # 날짜를 안 주면 원문에 연도가 없는 기사("this holiday")에 Haiku가 학습 시점 연도를 붙인다
@@ -737,7 +807,21 @@ def summarize_articles(articles: list[dict]) -> list[dict]:
   3. 불필요한 수식어는 제거합니다.
   4. 기업명은 그대로 유지합니다. (Amazon, Walmart, Target 등)
   5. 숫자나 규모는 반드시 유지합니다.
+  6. 원제목이 질문이면 한국어 제목도 질문으로 씁니다. 단정문으로 바꾸지 마세요.
+     예시: "Will 2027 be Torrid's year?" → "Torrid, 2027년 반등할까"
+  7. 영어 문장 구조를 그대로 옮기지 말고 한국어 기사 제목처럼 자연스럽게 씁니다.
+     업계 용어는 소리 나는 대로 옮기지 말고 통용 표기를 씁니다 (customer lifetime value → 고객 생애가치(LTV), multiyear → 다년간).
   예시: "Target reduces prices on 3K products" → "Target, 3,000개 상품 가격 인하로 고객 유치 전략 강화"
+- 사실 범위: 요약 불렛에는 제목과 "본문 발췌"에 있는 사실만 씁니다. 발췌가 없는 기사는 제목에 있는 사실만 씁니다.
+  원문에 없는 수치·원인·반응("업계 관심이 높아지고 있습니다" 등)을 지어내지 마세요. 쓸 사실이 하나뿐이면 불렛을 하나만 써도 됩니다.
+  누가 무엇을 했는지(주어) 원문과 같게 옮깁니다.
+- 출처 설명 금지: 요약·시사점에 "제목만 보면", "제목상", "제목은 ~ 제기합니다", "기사는", "본문에 따르면" 같은 말을 쓰지 마세요.
+  독자는 원문 없이 이 문장만 읽습니다. 매체 이름을 밝히는 것은 괜찮습니다 ("~라고 Bloomberg가 보도했습니다").
+- 쓸 사실이 하나뿐이면 불렛을 하나만 씁니다. 같은 사실을 다른 말로 되풀이하는 두 번째 불렛을 만들지 마세요. 예: "cyberattack that employed AI tools" → AI 도구를 쓴 쪽은 공격자입니다.
+- 국내 비교: 해외 기사 시사점에 국내 기업을 넣는 것은 같은 사업 구조·같은 이슈로 직접 연결될 때만 합니다.
+  연결이 약하면 해외 시장 안에서의 의미만 씁니다. 모든 기사에 "국내 플랫폼의 ○○ 압박이 커질 것" 식 문장을 붙이지 마세요.
+  "쿠팡도 ○○하는 추세입니다"처럼 국내 기업의 현재 행동을 사실로 단정하지 마세요. 원문에 없는 내용입니다.
+- 시사점은 해석이지만, 그 바탕이 되는 사실(기업의 업종·사업 분야·수치)은 원문에 있는 것만 씁니다.
 - 오늘은 {today_str}입니다. 기사는 모두 최근 며칠 안에 나온 것입니다.
 - 원문 제목에 없는 연도는 제목·요약·시사점에 쓰지 마세요. "this holiday", "this BFCM"처럼 연도 없이 쓴 기사는 연도 없이 "올해 홀리데이 시즌", "이번 블랙프라이데이"로 옮깁니다.
 - 이모지, **, ### 등 특수기호 사용 금지
@@ -759,14 +843,14 @@ def summarize_articles(articles: list[dict]) -> list[dict]:
 
     print("  [요약] Claude API 호출 중...")
     response = client.messages.create(
-        model="claude-haiku-4-5-20251001",
-        max_tokens=8192,
+        model=CLAUDE_MODEL,
+        max_tokens=16000,  # 최신 모델은 thinking도 이 한도 안에서 쓴다
         messages=[{"role": "user", "content": prompt}],
     )
     if not response.content:
         print("  [경고] Claude 응답이 비어있음 — 요약 건너뜀")
         return articles
-    raw = response.content[0].text
+    raw = _response_text(response)
 
     blocks = re.split(r"\[(\d+)\]", raw)
     for i in range(1, len(blocks), 2):
@@ -886,7 +970,7 @@ def filter_translated_hr(articles: list[dict]) -> list[dict]:
 def generate_insights(articles: list[dict]) -> list[str]:
     if not CLAUDE_API_KEY:
         return []
-    client = anthropic.Anthropic(api_key=CLAUDE_API_KEY, timeout=120.0)
+    client = anthropic.Anthropic(api_key=CLAUDE_API_KEY, timeout=600.0)  # Sonnet+thinking, 22개 요약은 2분을 넘을 수 있다
 
     # 제목만 넘기면 Haiku가 기사에 없는 내용을 지어낸다 (2026-11-16: 국내 매장을
     # 해외 진출 사례로, 없는 "명품" 카테고리 추가). 요약 불렛을 같이 넘긴다.
@@ -968,11 +1052,11 @@ def generate_insights(articles: list[dict]) -> list[str]:
     for attempt in range(1, 3):
         print(f"  [인사이트] 핵심 트렌드 도출 중... ({attempt}/2)")
         response = client.messages.create(
-            model="claude-haiku-4-5-20251001",
-            max_tokens=1500,
+            model=CLAUDE_MODEL,
+            max_tokens=16000,  # 최신 모델은 thinking도 이 한도 안에서 쓴다
             messages=[{"role": "user", "content": prompt}],
         )
-        raw = response.content[0].text.strip() if response.content else ""
+        raw = _response_text(response).strip()
         trends = _parse_trends(raw)
         if trends:
             return trends

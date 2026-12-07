@@ -4,7 +4,7 @@ import unittest
 from unittest import mock
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-import kakao_notify as k
+import google_news as k
 
 G = "https://news.google.com/rss/articles/" + "A" * 150 + "?oc=5"
 
