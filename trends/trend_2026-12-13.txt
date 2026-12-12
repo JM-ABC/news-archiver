@@ -1,0 +1,273 @@
+커머스 뉴스 트렌드 | 2026-12-13
+---
+
+🔑 오늘의 핵심 트렌드
+
+▶ 올리브영과 무신사를 중심으로 오프라인 뷰티 거점 경쟁이 상권 단위로 확대되고 있습니다.
+
+홍대에서 올리브영과 무신사 뷰티가 나란히 매장을 열었고, 올리브영은 제주에 쇼핑·체험·휴식을 결합한 매장을 내며 지역 주민과 관광객 수요를 함께 겨냥하고 있습니다. 성수동에서는 무신사가 성수역 역명권을 확보하는 등 상권 단위의 존재감 경쟁도 이어지고 있습니다. 뷰티 매장이 단순 판매 공간에서 체험과 브랜드 노출을 담당하는 거점으로 바뀌면서, 온라인 기반 플랫폼의 오프라인 진입이 기존 뷰티 유통 강자와의 직접 경쟁으로 이어지고 있습니다.
+▶ 네이버가 낮은 멤버십 가격과 물류 투자를 앞세워 쿠팡 중심의 멤버십 배송 경쟁에 대응하고 있습니다.
+
+네이버플러스 멤버십은 월 4,900원으로 쿠팡보다 2,990원 저렴하고, 네이버는 2030년까지 약 1조 원을 물류 인프라에 투자할 계획입니다. 다만 N배송 무료배송은 1만 원 이상 구매 조건이 붙고, 할인 적용 시 대상에서 제외되거나 새벽배송이 유료 회원 전용으로 바뀌는 제약이 있습니다. 이 사례는 멤버십 경쟁의 핵심이 가격이 아니라 배송 혜택의 실질 범위와 물류 역량으로 옮겨가고 있음을 보여줍니다.
+▶ 보안 대응 역량이 기업 체급에 따라 갈리면서 중소 이커머스의 보안 취약성이 부각되고 있습니다.
+
+쿠팡 정보유출 1년을 짚은 MTN 보도는 중소 이커머스가 보안 위협 앞에서 속수무책인 상황이라고 진단했습니다. 보안 투자 여력이 플랫폼 규모에 따라 달라지는 만큼, 보안이 대형과 중소 플랫폼 사이의 새로운 경쟁력 격차 요인으로 떠오르고 있습니다.
+▶ 글로벌 시장에서 TikTok Shop이 크리에이터 중심 판매 채널로 대형 브랜드와 유통사를 끌어들이고 있습니다.
+
+TikTok Shop은 블랙프라이데이 캠페인 기간 크리에이터를 통해 10억 달러의 매출을 만들었고, 올해 Sephora, Birkenstock, Stanley 1913 등 여러 브랜드와 유통사가 입점했습니다. Ulta Beauty가 TikTok Shop을 단순 유통 채널로 대하는 것을 멈추자 오히려 의미가 커졌다는 분석도 나오고 있습니다. 소셜 플랫폼이 콘텐츠 발견과 구매를 결합한 판매 채널로 자리 잡으면서, 브랜드들이 이를 단순 판매처가 아닌 마케팅 전략의 일부로 다루는 경향이 나타나고 있습니다.
+
+---
+🇰🇷 국내 뉴스
+---
+
+[ 플랫폼 ]
+
+① 보안도 '체급' 싸움…중소 이커머스는 '속수무책' [쿠팡 정보유출 일 년] ②
+   출처: KR-쿠팡
+
+   - MTN 머니투데이방송이 쿠팡 정보유출 1년을 짚는 연재 두 번째 편에서 보안 대응 역량이 기업 '체급'에 따라 갈린다고 진단했습니다. 중소 이커머스는 보안 위협 앞에서 속수무책인 상황이라는 내용입니다.
+
+   👉 쿠팡 같은 대형 플랫폼에서도 정보유출이 발생한 만큼, 보안 투자 여력이 부족한 중소 이커머스에는 개인정보 보호 역량이 곧 고객 신뢰와 입점 경쟁력을 좌우하는 변수가 됩니다. 보안 투자 규모가 플랫폼 간 격차를 키우는 새로운 요인으로 부상하고 있습니다.
+
+   원문: https://news.google.com/rss/articles/CBMiXEFVX3lxTE12OXF1YXFrZjVXN2JUTnlTUC0xcUhkUWczM2hzazZfR3oxdDdIUW5CVU1SbWx4WmVXUml1SVpsY2ZKUGlGTFA3TVM4aDhCOUlnRm84YmQ2cnVRV2Rr?oc=5
+---
+
+② [오늘의 딜 PICK] [영상] 쿠팡보다 저렴한 네이버 멤버십, 무료배송의 함정
+   출처: KR-쿠팡
+
+   - 네이버플러스 멤버십 월 이용료는 4,900원으로 쿠팡보다 2,990원 저렴합니다. 다만 N배송 상품은 1만 원 이상 구매해야 무료배송이 가능하고, 할인이 적용되면 대상에서 제외되거나 새벽배송이 유료 회원 전용으로 바뀌는 제약이 있습니다.
+   - 네이버는 2030년까지 약 1조 원을 물류 인프라에 투자할 계획입니다.
+
+   👉 네이버는 낮은 멤버십 요금으로 가입자를 끌어들이고 물류 투자로 배송 경험의 격차를 좁히는 전략입니다. 무료배송 조건과 새벽배송 적용 범위가 실제 체감 혜택을 가르는 만큼, 쿠팡 와우 멤버십과의 경쟁은 요금보다 배송 조건의 단순함과 신뢰도에서 갈릴 가능성이 큽니다.
+
+   원문: https://news.google.com/rss/articles/CBMiT0FVX3lxTE1UbHBrOU5IWUs5U1BVT0lfT193MGpJbUxGamRiay1RY0JtOGRHVmNacnNtTmp6dkhpZElVaVVsWS1YelpKV2tpSWo4My0xbG8?oc=5
+---
+
+③ 아오키, 네이버 공식 스마트스토어서 ‘홀리데이 +세일’
+   출처: KR-네이버쇼핑
+
+   - 도우정보(대표 조기수)는 모바일 액세서리 브랜드 아오키(AUKEY)가 연말을 맞아 네이버 공식 스마트스토어에서 '홀리데이 +세일'을 진행한다고 12월 9일 밝혔습니다.
+
+   👉 모바일 액세서리처럼 가격 비교가 활발한 카테고리에서는 브랜드가 네이버 공식 스토어를 직접 운영하며 연말 프로모션 수요를 가져가는 방식이 자리 잡고 있습니다. 네이버쇼핑이 브랜드 직영 판매의 핵심 채널로 쓰이고 있음을 보여주는 사례입니다.
+
+   원문: https://news.google.com/rss/articles/CBMib0FVX3lxTE8taXhnNm5pcHVnX3ZhLUlZb2ZKT2RYV3lUTTdhREtKbTI1azZFWWM5QWJ4MWFSVE1BZ1h3Y19FVXZ4bGpIMG5HQzEzSjFodFU5MG1WUW04RmpUMWMxTnF0T0RCY0g2ajZKUnJ3QUZoaw?oc=5
+---
+
+④ [똑똑한쇼핑] 이마트 트레이더스, 롯데마트, 컬리, 이베이재팬, 신세계백화점, 요기요, 슬로우베드, 에이블리, 무신사, LF 닥스, 윌비랩
+   출처: KR-컬리
+
+   - 이마트 트레이더스가 경기 동북부에 의정부점을 출점하며 새로운 거점을 마련했습니다. 매출 5조 원 시대를 정조준하며 외형 성장에 속도를 내고 있습니다.
+
+   👉 창고형 할인점 트레이더스가 수도권 신규 상권으로 출점을 이어가는 것은 대형마트 업태 가운데 성장 여력이 있는 포맷에 투자가 집중되는 흐름을 보여줍니다. 코스트코와 경쟁하는 창고형 채널의 점포망이 넓어지면서, 대용량 상품을 취급하는 브랜드에는 오프라인 접점이 늘어나는 기회가 됩니다.
+
+   원문: https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zN042bGwwYW9lZHJsVlItMk5UelR1aHcyeWdpeGhYcS1YY1pleFQwYzA0MWE0eGFMSVlkajZFRThoWjRsb0J4SkItUUVUa2gxT3d2djRQWFVjUDA?oc=5
+---
+
+⑤ 올리브영 쇼핑백 들고 무신사 뷰티로…홍대 ‘분홍빛 격전지’ 가보니 [룩앤씬]
+   출처: KR-무신사
+
+   - 서울 홍대에서 올리브영과 무신사 뷰티가 나란히 매장을 열고 오프라인 뷰티 시장 경쟁에 나섰습니다.
+   - 두 매장의 상품 구성과 체험 전략, 방문객 변화를 현장에서 비교한 내용입니다.
+
+   👉 패션 플랫폼 무신사가 뷰티 오프라인 매장으로 올리브영의 안방인 홍대 상권에 진입하면서, 뷰티 유통 경쟁이 온라인을 넘어 매장 체험 단위로 번지고 있습니다. 올리브영 중심의 오프라인 뷰티 구조에 대안 채널이 추가되는 만큼, 입점 브랜드는 두 채널의 고객층과 체험 방식 차이에 맞춘 전략을 따로 짤 필요가 생깁니다.
+
+   원문: https://news.google.com/rss/articles/CBMidkFVX3lxTE9jMG9xY3prMnVDUDU0T2lRVVlaLWFuLVVrLWdfSmxaNGNldzhGeXJwUlBTWXRiSzY1ZTFWV3h1TXVJTUlXdEVab0NzWHR2RE5jYTN5UzlIcWt4VHlnTWRZNWFFT2hRX01HdTA2NzVTS3FpdmJwWXfSAWZBVV95cUxPLVJjOEFsUi1mOW03WFUwOUw1dm54bmFPc25LUE5KWmlCM0lwSW1Cc29BY3ZlWm5PQ3BEVnEtVUhzOVpjUlRmc2pvQUNXQzF1MVhWS1JMZFJfUFZSYjh4WGJ1YWNGNHc?oc=5
+---
+
+⑥ [김용석의 브랜드씬] 성수동 젠트리피케이션과 무신사·올리브영
+   출처: KR-무신사
+
+   - 서울 지하철 2호선 성수역에서는 "이번 역은 성수, 무신사역입니다"라는 안내방송이 나옵니다. 무신사가 서울교통공사 입찰에서 3억 2,929만 원에 낙찰받은 역명으로, 방송은 지난해 12월 10일 시작돼 이달 10일로 꼭 1년이 됐습니다.
+   - 성수동의 젠트리피케이션을 무신사와 올리브영의 행보와 함께 짚은 칼럼입니다.
+
+   👉 무신사는 성수역 역명 낙찰과 같은 공간 마케팅으로 오프라인 브랜드 인지도를 쌓고 있습니다. 성수동이 무신사와 올리브영이 맞붙는 패션·뷰티 유통의 거점이 되면서, 상권 임대료와 입점 브랜드 구성이 두 플랫폼의 경쟁 구도에 점점 더 크게 좌우되고 있습니다.
+
+   원문: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mRVIxa2k2cGp1MVpWLU1NSWlsajY2N19aZGhsQ3drcV9kNmxEZFNTTkl2MUt4bkZnclF4TnZlZ19BN1pmVldJZ01OQlJGXzRpbHRJWW92QVpuVUo1?oc=5
+---
+
+⑦ 코딩은 AI가, 그럼 개발자의 일은? 올리브영 CTO의 답
+   출처: KR-올리브영
+
+   - 올리브영 CTO가 AI가 코딩을 맡는 환경에서 개발자의 역할이 무엇인지에 대한 답을 내놓았습니다.
+
+   👉 올리브영이 기술 조직의 AI 활용과 개발자 역할 재정의를 공개적으로 이야기한다는 것은, 오프라인 매장 중심이던 뷰티 유통사가 기술 경쟁력을 플랫폼 경쟁의 축으로 키우고 있음을 시사합니다. 무신사 등 경쟁 플랫폼과의 서비스 개선 속도 경쟁에서 개발 생산성이 변수가 될 수 있습니다.
+
+   원문: https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vMzItQXQyeDVxU0ZXX3YtMGpxbFJnTWdNQ3lHaUR1b1ctSjhTMVlFcTBvbkZJS21uNEI5NTJVWDZ5VGNTV1dmbEgwcy1ISmpjWGtlMVZSLTJzdw?oc=5
+---
+
+⑧ CJ올리브영, 쇼핑·체험·휴식 결합한 제주연북로점 개점
+   출처: KR-올리브영
+
+   - CJ올리브영이 제주도민과 국내외 관광객을 겨냥해 쇼핑과 체험, 휴식 기능을 결합한 신규 매장 제주연북로점을 선보입니다.
+   - 매장은 제주시 주요 주거 지역에 들어섭니다.
+
+   👉 올리브영이 단순 판매를 넘어 체험과 휴식을 결합한 대형 매장 형태를 지역 상권으로 넓히고 있습니다. 주거 수요와 관광 수요를 함께 겨냥한 출점이어서, 무신사 뷰티 등이 오프라인에 진출하는 가운데 지방 거점 선점 경쟁도 본격화될 가능성이 있습니다.
+
+   원문: https://news.google.com/rss/articles/CBMiaEFVX3lxTE13R3hPSzBuVUp5TjVDMkRCazVtbE1Xb2hNY2dpTU5VU0k3MHhETm9rUk9OYktVVFJXbC1HbFNPRjVFazcxRjFHRnJoRXFLQ1ppQ3hTcnZnZFdhc25tU0NqUWFDNmY5TDVM?oc=5
+---
+
+[ 마케팅 ]
+
+⑨ 연말 쇼핑 수요 겨냥 ‘에이블리 홀리데이’ 실시
+   출처: KR-에이블리
+
+   - 에이블리코퍼레이션(대표 강석훈)이 운영하는 스타일 커머스 플랫폼 에이블리가 전 카테고리를 아우르는 '에이블리 홀리데이' 프로모션을 7일부터 15일까지 진행합니다.
+   - 프로모션에는 총 3,800여 개 마켓이 참여합니다.
+
+   👉 에이블리가 패션을 넘어 전 카테고리 프로모션으로 연말 수요를 공략하고 있습니다. 3,800여 개 마켓이 동참하는 규모여서, 무신사·W컨셉 등 패션 플랫폼 사이에서 연말 소비 선점 경쟁이 이어지고 있음을 보여줍니다.
+
+   원문: https://news.google.com/rss/articles/CBMia0FVX3lxTFBXaVdSM2tKOV9kS1RhU2ktNkQ5bS1BRHJYVmZUdkg1Q2poeXhaUHg2RWkwdEh3T2hYY0hrOWNUYnBiTmJhbXZBZlVQZFFYNHpuRUZSSkszZnR5VV84QXhnOF84VXFjM1RhNDJJ?oc=5
+---
+
+⑩ 연말 홈파티 준비하시나요?[주말e커머스]
+   출처: KR-W컨셉
+
+   - 연말 홈파티가 늘어날 것으로 예상되면서 이커머스 다수가 관련 제품 수요를 겨냥한 기획전을 열고 있습니다.
+   - 패션 플랫폼 W컨셉은 23일까지 라이프스타일 상품을 모은 '홈패브릭' 기획전을 진행합니다. 공간 연출부터 손님맞이까지 한 번에 준비할 수 있는 상품으로 구성했습니다.
+
+   👉 패션 플랫폼인 W컨셉까지 홈패브릭 기획전을 여는 것은 연말 시즌 수요를 잡기 위해 카테고리 경계를 넘는 상품 구성이 일반화되고 있음을 보여줍니다. 패션 플랫폼이 라이프스타일 영역으로 취급 상품을 넓히면서 종합몰과의 경쟁 영역도 겹치고 있습니다.
+
+   원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ial8yY0N5andZQWdEb290YXlHWUphdkgwUk9FdFdXQWJJMzVKTE1lczlpeU50Z25kVFF3emkwMjZhNjJuQ1RGb1h5bTdSVi1xNVkxSUdkZ2Rna0lMWHdqYtIBeEFVX3lxTE15RXJacGo1cWp3T0Vrd3hIalFwYkRQeFlybmU3V2tpdW0tN3dyZ2d1ck1uY3hQa1lVWmJiT2VaWW9SaUpQN2hIczFFajhvc1ZzOW1IM0VILWtfeGNSaWVtMU5VNjA1ZWdsSzJMb0htcU1BV3k2T2phbw?oc=5
+---
+
+[ 기타 ]
+
+⑪ 오가니브, 카카오톡 선물하기 공식 입점
+   출처: KR-카카오쇼핑
+
+   - 비건 웰니스 뷰티 브랜드 오가니브(ORGANIVE)가 카카오톡 선물하기에 공식 입점했다고 10일 밝혔습니다.
+   - 오가니브는 네이버 브랜드스토어에 이어 카카오톡 선물하기까지 판매 채널을 넓혔습니다.
+
+   👉 중소 뷰티 브랜드가 네이버 브랜드스토어에 이어 카카오톡 선물하기로 채널을 넓히는 것은, 연말 선물 수요를 겨냥해 메신저 기반 선물 시장을 공략하는 흐름과 맞닿아 있습니다. 자체 몰이나 오프라인 유통 없이도 네이버와 카카오 두 축으로 판매망을 짜는 D2C 브랜드가 늘어나는 모습입니다.
+
+   원문: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xX0U2UWRTLWs2aEdPYmx4S0Y4QXR6amRER0NRdHhqWE4xSUo5X3dxUjRWVC1wRWhrUkw1MUVPU3RqUi1PSFF2UTZzd1lCWTFiQ29VT1BrQi1WN21XQ2NvNVBmeUtmMEnSAWtBVV95cUxPakY0cW04QUhaYWZRZ19nVmRHd0hYWXFoLUdodFBjME5qNy1FQTNUQ0t1SEpxYTBCT3ZlZ3pMcTZzUGdDSVBFTUg3THVKTFc0SzctVklTdFAtOWVxRmw2QnQ4MXZvVVljanNaSQ?oc=5
+---
+
+⑫ 우리카드, 배민 품고 PLCC 라인업 강화…일상 결제 수요 '공략'
+   출처: KR-배민
+
+   - 우리카드가 상업자표시신용카드(PLCC) 시장의 우량 브랜드로 꼽히는 배달의민족을 새 파트너로 확보했습니다. 과거 특정 카드사가 독점하던 PLCC 시장이 다중 제휴로 전환되는 흐름에 맞춰 포트폴리오를 넓히는 행보입니다.
+   - 우리카드는 생활 밀착형 업종의 결제 수요를 흡수해 본업 성장성을 높일 것으로 기대됩니다.
+
+   👉 배민이 카드사 한 곳에 묶이지 않고 복수의 제휴 파트너를 두는 구조로 바뀌면서, 플랫폼의 결제·멤버십 혜택 경쟁이 카드사 간 제휴 경쟁으로 확장되고 있습니다. 배달 이용 빈도가 높은 플랫폼의 결제 접점이 카드사에게는 핵심 자산이 된다는 점이 확인됩니다.
+
+   원문: https://news.google.com/rss/articles/CBMiRkFVX3lxTE5MQk1KNzVRZnV1OXhQaVhYZTVrZGxXOEwzeU5sM2RqMk1Zb1d6aElySWY0WGNHZ1V0dUJJQjcwR2g4Tm9hRVE?oc=5
+---
+
+---
+🌎 글로벌 뉴스
+---
+
+[ 플랫폼 ]
+
+⑬ Amazon과 미국 주요 유통사 비교 벤치마크: 2026년 4분기
+   출처: GL-Amazon
+
+   - eMarketer가 2026년 4분기 기준으로 미국 Amazon과 다른 유통사의 벤치마크를 비교한 자료를 내놓았습니다.
+
+   👉 Amazon과 타 유통사의 성과를 같은 지표로 비교하는 자료는 연말 쇼핑 시즌 미국 이커머스의 점유 구도를 가늠하는 기준점이 됩니다. 입점 브랜드와 유통사는 채널별 성과 격차를 보며 광고비와 재고 배분 전략을 조정할 수 있습니다.
+
+   원문: https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeW04WTAzU1NPZFhscUdqazdBWmh3ZmhfUkhLQlBOaUoteFZxa2MzQi16QTN6Wm5LUk5tdWFkZVpVaTUyaHl0a0hzZTlHVlhza1BTMDFLRHQzUF9PVmk3Yml1ZG10UDVGX0F3N2NuNXo5eWRyRlQzaFhWRkFNY3VGeV9XMFViNUxv?oc=5
+---
+
+⑭ TikTok Shop, 블랙프라이데이 캠페인서 크리에이터 매출 10억 달러 달성
+   출처: EN-RetailDive
+
+   - 블랙프라이데이 캠페인 기간 TikTok Shop에서 크리에이터들이 10억 달러의 매출을 이끌었습니다.
+   - 올해 Sephora, Birkenstock, Stanley 1913 등 여러 신규 브랜드와 유통사가 앱에 대거 입점했습니다.
+
+   👉 Sephora 같은 대형 뷰티 유통사와 Birkenstock 등 글로벌 브랜드가 입점하면서 TikTok Shop은 틱톡 안에서 소비자가 구매까지 하는 커머스 채널로 자리 잡고 있습니다. 크리에이터가 매출을 이끈 구조여서, 브랜드의 마케팅 예산이 검색·광고 중심에서 크리에이터 중심으로 옮겨가는 흐름이 뚜렷해지고 있습니다.
+
+   원문: https://www.retaildive.com/news/creators-drive-sales-tiktok-shop-black-friday-campaign/877053/
+---
+
+⑮ Harris Teeter, 남동부 6개 신규 점포로 입지 강화
+   출처: EN-GroceryDive
+
+   - Kroger 산하 브랜드인 Harris Teeter가 4개 주에 신규 점포 6곳을 열며 남동부 지역 입지를 넓힙니다.
+   - 회사는 이번 출점이 해당 지역을 겨냥한 "전략적 성장" 계획의 일부라고 밝혔습니다.
+
+   👉 Kroger가 여러 지역 브랜드를 운영하는 구조에서 Harris Teeter의 출점은 남동부 거점 점포망을 촘촘히 하려는 시도로 읽힙니다. 4개 주에 걸쳐 신규 점포를 나누어 여는 만큼 특정 도시 한 곳이 아니라 권역 단위로 점포 밀집도를 높이는 전략이며, 이 지역에서 입점 브랜드와 협력사가 확보할 수 있는 오프라인 접점도 함께 늘어납니다.
+
+   원문: https://www.grocerydive.com/news/harris-teeter-kroger-store-expansion-southeast-florida-georgia-carolinas/877069/
+---
+
+[ 마케팅 ]
+
+⑯ Ulta Beauty, 왜 '휴먼 AI' 전략을 앞세울까
+   출처: GL-TikTokShop
+
+   - ADWEEK이 Kelly Mahoney가 출연한 콘텐츠에서 Ulta Beauty가 사람 중심의 AI 전략을 앞세우는 이유를 다뤘습니다.
+   - Ulta가 TikTok Shop을 유통 채널로 대하는 것을 멈추자 오히려 의미가 커졌다는 이야기도 담겼습니다.
+
+   👉 Ulta Beauty는 TikTok Shop을 단순 판매 채널이 아닌 소비자와 만나는 접점으로 재정의하며 효과를 봤다는 입장입니다. 뷰티 유통사가 AI를 효율화 수단에 그치지 않고 고객 경험과 결합하려는 방향이 확인됩니다.
+
+   원문: https://news.google.com/rss/articles/CBMirAFBVV95cUxPZTE5OWJLSU1Cdi1XYmZyb0pieUVwR0dnd3pkNUtBSko4c3Z3OWlBdHdNaElZS3N6YkZoMFlfbEhDYzYyRUExOEFhcjRpdDJwSzZOS3FrazlzX19xQXl3dG04ZlRCZnVlSHAwNkVlOElRdWwyUnc3YmJlajRSS3VsbTFfNkVGcld4TUdqdzZ3bU14MUlZb2Q0dW04ZHBOLWlnQzc1MnNKdkhTcVVP?oc=5
+---
+
+⑰ 뷰티·의류, 막바지 홀리데이 쇼핑객 수요 확보 전망
+   출처: EN-RetailDive
+
+   - 새 보고서에 따르면 경제적 압박을 느끼는 소비자들이 시즌 마지막 몇 주 동안 뷰티와 의류 카테고리를 끌어올릴 수 있습니다.
+
+   👉 경기 부담을 느끼는 소비자가 막판 구매에서 상대적으로 부담이 적은 뷰티·의류를 선택한다면, 이 두 카테고리의 유통사와 브랜드는 시즌 후반 프로모션과 재고 운영에 힘을 실을 이유가 커집니다. 연말 매출이 시즌 초반보다 막판에 집중될 수 있는 만큼 배송 마감 안내와 가격 전략이 성과를 좌우합니다.
+
+   원문: https://www.retaildive.com/news/beauty-apparel-set-to-win-with-last-minute-holiday-shoppers/876897/
+---
+
+⑱ Trader Joe's, 식료품 넘어 홀리데이 토트백·뷰티로 매장 트래픽 확대
+   출처: EN-GroceryDive
+
+   - Trader Joe's의 홀리데이 토트백과 새롭게 단장한 뷰티 제품이 연중 핵심 시기에 매장 방문을 이끌고 있습니다.
+
+   👉 Trader Joe's는 식료품 중심 매장에서 시즌 한정 굿즈와 뷰티 카테고리로 방문 동기를 만들고 있습니다. 가격 경쟁이 치열한 식료품 유통에서 차별화된 자체 브랜드 상품과 한정 상품이 트래픽을 만드는 수단이 될 수 있음을 보여줍니다.
+
+   원문: https://www.grocerydive.com/news/the-friday-checkout-trader-joes-magic-extends-beyond-groceries/877039/
+---
+
+[ 기타 ]
+
+⑲ Ohio 상원의원, Kroger 감원 비판
+   출처: EN-GroceryDive
+
+   - Ohio 주 Bernie Moreno 상원의원이 Kroger CEO에게 보낸 서한에서 감원 결정을 비판했습니다. Kroger가 수천 개의 본사 직무를 줄이면서 인도에서는 일자리를 늘리는 것이 "미국 노동자의 얼굴에 뺨을 때리는 일"이라고 말했습니다.
+
+   👉 Kroger의 본사 인력 구조조정이 일자리의 해외 이전 논란으로 번지며 정치권의 압박을 받고 있습니다. 대형 유통사가 비용 효율화를 위해 인력 구조를 바꾸는 과정에서 평판 리스크가 따른다는 점을 보여줍니다.
+
+   원문: https://www.grocerydive.com/news/kroger-bernie-moreno-letter-layoffs-grocery-supermarkets/877075/
+---
+
+⑳ AI 사기 마케팅의 부상
+   출처: EN-ModernRetail
+
+   - AI가 사기범이 마케터처럼 생각하도록 돕고 있으며, 이는 사기성 콘텐츠의 클릭률을 높이고 있습니다.
+   - 이로 인해 쇼핑객과 유통사 모두 위험에 노출되고 있습니다.
+
+   👉 사기범이 AI로 마케팅 기법을 정교하게 따라 하면서 소비자가 정식 광고와 사기성 광고를 구분하기 어려워지고, 피해가 유통사의 브랜드 신뢰 훼손으로 이어질 위험도 커지고 있습니다. 광고·프로모션이 몰리는 연말 쇼핑 시즌에는 이런 위협이 더욱 두드러집니다.
+
+   원문: https://www.modernretail.co/technology/the-rise-of-ai-scam-marketing/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss
+---
+
+㉑ Flipkart 공동창업자 Sachin Bansal, 인도 집행국 새 소명 통지에 카르나타카 고등법원 제소
+   출처: GL-Flipkart
+
+   - Flipkart 공동창업자 Sachin Bansal이 인도 집행국(ED)으로부터 새로운 소명 통지서를 받고 카르나타카 고등법원에 제소했습니다.
+   - 통지는 2014년 Flipkart 인수와 관련된 1,160.15크로어 루피 규모의 외국인 투자 위반 의혹에 관한 것입니다.
+
+   👉 2014년 Flipkart 인수 거래를 둘러싼 외국인 투자 규제 문제가 오랜 시간이 지난 뒤에도 이어지고 있습니다. 인도 이커머스 시장에서 해외 자본이 연루된 대형 거래는 사후에도 규제 리스크를 안을 수 있다는 점을 보여줍니다.
+
+   원문: https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kMEF2N1NCOG9vMFBkZzJmVXo5ZTA4UlNRSWJxOTF2anc2N25uMGNYQ2VteHpUXzRYZTh1M3AwbktWQklLWTQ4N0dKZGV2RlU5cWc?oc=5
+---
+
+㉒ RH, 실적 부진 원인으로 주택시장 지목…애널리스트는 회의적
+   출처: EN-RetailDive
+
+   - 럭셔리 홈퍼니싱 기업 RH가 3분기 실적이 예상을 밑돌았고, 업계 전문가 예상보다 가이던스를 더 크게 낮췄습니다.
+   - RH는 수요 부진의 원인으로 주택시장을 꼽았지만 애널리스트들은 이 설명에 회의적입니다.
+
+   👉 RH가 실적 부진을 외부 환경인 주택시장 탓으로 돌렸으나 애널리스트들이 이를 그대로 받아들이지 않는다는 점은, 부진의 원인이 시장 요인뿐 아니라 개별 기업의 경쟁력일 수 있다는 의문을 남깁니다. 고가 홈퍼니싱 카테고리의 수요 회복 시점에 대한 시장의 시각도 보수적으로 바뀔 수 있습니다.
+
+   원문: https://www.retaildive.com/news/rh-blames-low-demand-on-housing-market-analysts-are-skeptical/877091/
+---
+
+생성: 2026-12-12 19:33:15
