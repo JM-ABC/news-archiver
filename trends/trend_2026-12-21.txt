@@ -1,0 +1,271 @@
+커머스 뉴스 트렌드 | 2026-12-21
+---
+
+🔑 오늘의 핵심 트렌드
+
+▶ 국내 배송 경쟁이 새벽배송 중심에서 즉시배송과 요일·시간대 확장으로 넓어지고 있습니다.
+
+쿠팡이 선점한 새벽배송에 슈퍼·편의점이 주문 직후 도착하는 즉시배송으로 맞서고, 네이버는 N배송의 새벽배송과 일요배송을 확대하고 있습니다. 배송 경쟁의 기준이 다음 날 도착 하나에서 도착 속도와 배송 가능 시간대 전반으로 다변화되고 있습니다. 오프라인 기반 유통사와 플랫폼이 서로 다른 방식으로 같은 영역에 진입하면서 경쟁 주체가 늘어나고 있습니다.
+▶ 네이버가 N배송을 스마트스토어 밖으로 넓히며 물류 인프라 사업자로 확장하고 있습니다.
+
+네이버는 FBN을 도입하고 N배송을 판매자 자사몰 등 외부 이커머스 채널 주문까지 처리하는 구조로 확대하는 방안을 검토하고 있으며, 물류 자회사 네이버로직스도 설립했습니다. 이는 플랫폼 내부 거래를 지원하던 물류가 채널과 무관하게 판매자 주문을 처리하는 서비스로 바뀌는 변화입니다. 쿠팡 중심의 풀필먼트 경쟁 구도에 네이버가 개방형 물류망으로 맞서는 양상입니다.
+▶ AI 쇼핑 에이전트가 국내외 이커머스의 새로운 판매 접점으로 부상하고 있습니다.
+
+국내에서는 오픈AI의 '닷츠'에 지마켓과 무신사가 연동되어 대화형 요청으로 상품을 추천받는 경험이 국내 플랫폼과 맞물리기 시작했습니다. 해외에서는 Walmart, Newegg, Gap이 AI 쇼핑 에이전트 시대에 맞춰 이커머스 운영 방식을 조정하고 있습니다. 소비자의 탐색 경로가 자사 앱·웹 밖의 AI 인터페이스로 옮겨가면서 리테일러의 AI 대응 전략이 경쟁 변수가 되고 있습니다.
+▶ 뉴욕시를 중심으로 대형 리테일·물류 사업자의 운영 방식에 대한 규제가 강화되고 있습니다.
+
+뉴욕시는 Amazon 배송 모델에 대한 감독을 강화하는 법안을 통과시켰고, Amazon은 법 확정 시 라스트마일 운영을 시 밖으로 옮기겠다고 경고해 왔습니다. 같은 시에서 감시 가격 책정 금지법도 시행되어 위반 의심 업체에 대한 조사와 과태료 부과가 가능해졌으며, 실제 할인·멤버십 프로그램 등은 예외로 두었습니다. 배송 운영과 가격 책정이라는 이커머스의 핵심 영역이 동시에 규제 대상이 되면서, 플랫폼이 지자체 규제에 직접 대응해야 하는 환경이 만들어지고 있습니다.
+▶ 국내 플랫폼이 본업 밖의 새로운 성장동력으로 사업 영역을 넓히고 있습니다.
+
+컬리는 새벽배송 기반으로 7개 분기 연속 영업흑자를 기록한 뒤 첫 상설매장을 준비하며 온라인 중심 구조에서 오프라인으로 접점을 넓히고 있습니다. 크림과 무신사는 리셀을 넘어 중고거래로 취급 범위를 확대하며 성장 시장을 선점하려 하고 있습니다. 수익성을 확보한 플랫폼이 신규 채널과 카테고리로 영역을 넓히면서 업종 간 경계가 낮아지고 있습니다.
+
+---
+🇰🇷 국내 뉴스
+---
+
+[ 플랫폼 ]
+
+① 쿠팡, '경기 동반성장 페어'서 소상공인 온라인 판로 확대 지원
+   출처: KR-쿠팡
+
+   - 쿠팡은 18일 경기 수원 아주대 체육관에서 열린 '경기 동반성장 비즈니스 페어'에 참여했습니다.
+   - 현장에서 지역 중소상공인의 온라인 판로 확대를 지원했습니다.
+
+   👉 지자체 행사를 통해 입점 접점을 넓히는 행보는 지역 중소 판매자를 쿠팡 생태계로 끌어들이는 효과가 있습니다. 네이버·G마켓 등 다른 플랫폼과 판매자 확보 경쟁이 이어지는 가운데, 지역 기반 판매자 유치가 또 하나의 경쟁 영역이 되고 있습니다.
+
+   원문: https://news.google.com/rss/articles/CBMiW0FVX3lxTE01UFVzYlhXWHU0XzJEQmpFeWMyLWVoNDRlY2ttbWtta3VwX0xSOVIxX2IzLWFweENnNldZalhjbGlpMzA3Um1hbDF5Uzd1Rk5ic3ZVTEhUMFp6ajjSAWBBVV95cUxNZ0JZLTI2ZWlpQ0NjUHExUUpDb3BqamdCOThCc2p6Q0JYN1c4ZkhpRFJjeGY0VnphQ1gxMk1tYURBMzVERzRjVWtuaExpd0ZuUFhRRlJJbXUyYlA2MlVTbDI?oc=5
+---
+
+② 네이버, N배송 새벽·일요배송 확대…FBN 도입
+   출처: KR-네이버쇼핑
+
+   - 네이버가 N배송의 새벽배송과 일요배송을 확대하고, FBN을 도입합니다.
+   - 배송 가능 시간대를 넓혀 스마트스토어 중심의 배송 경쟁력을 끌어올리려는 행보입니다.
+
+   👉 새벽·일요배송 확대는 쿠팡 로켓배송이 앞서온 배송 경험의 격차를 좁히려는 시도입니다. 스마트스토어 판매자는 네이버 물류망을 활용할 수 있는 범위가 넓어지는 만큼, 자체 물류와 네이버 풀필먼트 사이에서 운영 방식을 다시 따져보게 됩니다.
+
+   원문: https://news.google.com/rss/articles/CBMiUkFVX3lxTE5HeWhqZ3hnRGdIenoxNVdBNjd4LXFUeHZPT0VXMUxMWjl2cE9CVG9rUFFRRXRvX0tNSmU0UDlweTF1OXF0bzhLbTQ1bF9MTXRvVUE?oc=5
+---
+
+③ [네이버 물류전략] 스마트스토어 넘어 자사몰까지…N배송 영역 넓힌다
+   출처: KR-네이버쇼핑
+
+   - 네이버가 스마트스토어 중심으로 제공해 온 N배송을 판매자 자사몰 등 외부 이커머스 채널로 확대하는 방안을 검토하고 있습니다.
+   - 판매자가 상품을 물류센터에 입고하면 외부 판매 채널에서 발생한 주문도 처리하는 구조이며, 네이버는 물류 자회사 네이버로직스를 설립했습니다.
+
+   👉 네이버가 물류 인프라를 자사 쇼핑 채널 밖으로 개방하면 물류 서비스 자체가 별도의 사업 축이 됩니다. 자사몰 비중이 높은 D2C 브랜드는 재고를 한 곳에 두고 여러 채널 주문을 소화할 수 있어, 쿠팡 등 다른 물류 대행 서비스와 비교할 선택지가 늘어납니다.
+
+   원문: https://news.google.com/rss/articles/CBMiaEFVX3lxTE54THRLSjlsMFA2Qm5vb0JYTHFMNmY1OHIzX1hkZDZoTllOc3FKZkNuQ3VpLWtIR2FQUkRYdUwzVmRqVHFRdUgzOUlMb0k0VlFMR08xM1RWcVNMRW83WXZqRHBjdTh4cHlu0gFsQVVfeXFMTzh1ZUtUMnhnTHlEdHFwWUpFMjByVDJGempib2lhZnFwVnN1OU1PNzhMQ3hCT2w1RmlzTDQxek5pdm15RFBYcGVGeWNUUm1WdEdCT3hUNHpKRmMtZFJrcjF6Y19hcERsRFlNMldY?oc=5
+---
+
+④ 컬리, 흑자 안착에 사업 확장 채비…첫 상설매장 준비
+   출처: KR-컬리
+
+   - 새벽배송으로 성장한 컬리가 식품 판매 증가에 힘입어 7개 분기 연속 영업흑자를 기록했습니다.
+   - 컬리는 상품 경쟁력을 중심으로 사업 영역을 넓히고 있으며, 첫 상설매장을 준비하고 있습니다.
+
+   👉 온라인 중심이던 컬리가 상설매장이라는 오프라인 접점을 시험하는 것은 흑자 기반 위에서 성장 방식을 다변화하려는 신호입니다. 상품력 위주의 전략이 오프라인에서도 통하는지에 따라, 프리미엄 식품 브랜드의 채널 전략에도 영향을 줄 수 있습니다.
+
+   원문: https://news.google.com/rss/articles/CBMiY0FVX3lxTE14VEhhdmk4UGM3eV9WRkFDY3VOd09jUjR4RC1vWXlUUFhmSHhpN2VYN056Tlp1Wkpha01abWFFNkkxamFJX1ZITkVickZrN29MYldYdlUwQWhadHhfR1I3LUpTSdIBZ0FVX3lxTFBSQWtaS0FGdXItbV9qeGI5NmtaekpLQTVFMGpNajlwQnBBVTd3ck91UTlrODhNbVRrczhjZTJ3N3hrNk9nZ1NuZ1FmODUwNWR3YUVOTXVzUnNpMzRwVTVMRXhmMGwwUWs?oc=5
+---
+
+⑤ "오늘 춥네, 패딩 좀 골라줘"…지마켓·무신사 품은 오픈AI '닷츠' 써보니
+   출처: KR-무신사
+
+   - 오픈AI의 '닷츠'에 지마켓과 무신사가 연동돼 있으며, 지디넷코리아가 "오늘 춥네, 패딩 좀 골라줘"와 같은 대화형 요청으로 이를 직접 써봤습니다.
+   - 대화로 상품을 추천받는 AI 쇼핑 경험이 국내 이커머스 플랫폼과 맞물리기 시작했습니다.
+
+   👉 소비자가 앱을 열지 않고 AI와의 대화에서 상품을 고르는 구조가 자리 잡으면, 플랫폼의 경쟁력은 AI 안에서 얼마나 잘 노출되는가로도 갈립니다. 지마켓과 무신사처럼 AI 채널에 먼저 들어간 플랫폼은 신규 유입 경로를 선점하는 셈이어서, 자체 앱 트래픽에 의존해 온 다른 플랫폼에는 부담이 됩니다.
+
+   원문: https://news.google.com/rss/articles/CBMiVkFVX3lxTE00U0NnY0VmTzZpeUxSREdDcjZqRmhJR0g4dU9abWs5ZlZZT1RtaW1aT0RNNnJCbUlQdXZzUzJSSTJ6TGVnbU9vVDExNEp5T3p2SW54S1hn?oc=5
+---
+
+⑥ ‘리셀’ 넘어 ‘중고거래’ 확대…크림·무신사, 새 성장동력 확보 경쟁
+   출처: KR-무신사
+
+   - 중고거래 시장 규모가 커지면서 크림과 무신사 두 패션 플랫폼 간 경쟁이 뜨거워지고 있습니다.
+   - 두 플랫폼은 중고 상품 취급 범위를 넓히거나 중고 카테고리 중심의 프로모션을 여는 등 관련 움직임을 이어가고 있습니다.
+
+   👉 한정판 리셀 위주였던 패션 플랫폼이 일반 중고 상품으로 영역을 넓히면 당근마켓 등 기존 중고 플랫폼과 경쟁 구도가 겹치기 시작합니다. 패션 브랜드 입장에서는 신상품 판매 채널과 중고 유통이 같은 플랫폼 안에서 맞붙는 만큼 가격 관리와 브랜드 이미지 관리의 중요성이 커집니다.
+
+   원문: https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kQXhhUjRSQ3ZTOVNhb19fVW90SllFVGN5OEU2Y2Zmb3F3bktIQUh5QzZLZzNwSlc0U1V0b0RHaXhQN1l3M3dPcTgwanhTekhNQnJMLWtCSlJTb2s?oc=5
+---
+
+⑦ 에이블리, 앱 다운 수 1,000만 돌파!
+   출처: KR-에이블리
+
+   - 패션 쇼핑앱 에이블리가 누적 앱 다운로드 수 1,000만을 돌파했습니다.
+   - 동종 업계 최단 기록입니다.
+
+   👉 최단 기간에 1,000만 다운로드를 달성한 것은 에이블리가 패션 플랫폼 경쟁에서 사용자 기반을 빠르게 키웠다는 의미입니다. 무신사·W컨셉·29CM 등과 경쟁하는 패션 플랫폼 시장에서 신규 브랜드의 입점 선택지가 넓어지는 효과가 있습니다.
+
+   원문: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hLWtHRndiRkJLbXdTUlMtYk95MWU4Q1JkZWpwMWhRQTBmRmp5bmdFeE1MZmVxY0YxVzB6YUFBTk9TbXBmQng2VDF1bENKbmJwV1dNdUZ6NThpQzdDdG9xTnl4bVFId28?oc=5
+---
+
+⑧ W컨셉, ‘W Only’로 디자이너 브랜드 키웠다
+   출처: KR-W컨셉
+
+   - W컨셉이 'W Only'를 통해 디자이너 브랜드를 성장시켰습니다.
+
+   👉 W컨셉은 플랫폼 단독 상품으로 브랜드를 키우는 방식을 택했습니다. 가격 경쟁이 치열한 패션 플랫폼 시장에서 단독 상품은 입점 브랜드와 플랫폼 모두에 차별화 수단이 됩니다.
+
+   원문: https://news.google.com/rss/articles/CBMiekFVX3lxTFBpOEFMNGxWVHNzOVoxT2txOHg5Yi05dTN3aWdYa29FaWhhLTZsVUF0cmwzYXlvNGZZbWxLTUk3dEVRSXMzTi0xc1pPVWIxR3Y1T2FZck1yVmdyUlpEcW54aWY2akdsU2h0TUxIc3FXdWNDU3B2T0otZzln?oc=5
+---
+
+⑨ 29CM, 여성 패션 성장 공식 키즈에도 통했다…
+   출처: KR-29CM
+
+   - 29CM가 여성 패션에서 성장한 방식을 키즈 카테고리에도 적용해 성과를 냈습니다.
+
+   👉 29CM가 여성 패션에서 검증한 성장 방식을 다른 카테고리로 옮겨 성과를 낸 만큼, 카테고리 확장 전략이 일정 부분 재현 가능하다는 점을 보여줍니다. 키즈 영역에 진출한 패션 브랜드에는 새로운 판매 채널이 열린 셈입니다.
+
+   원문: https://news.google.com/rss/articles/CBMidkFVX3lxTE5FLVlmbHA3SUt3dEZ1OGZ6RjVRUThXS3Rvemk3RE9GWkNGblU4MmZJaXFma2cyVnJ1aWpNVEZYS0Vma3R2XzlHcURfdVNscTF4YUFmdTNsU2lJYnZSZk00dU9kNHhnekVjYTZLZmdCMFdlZ00zVXc?oc=5
+---
+
+[ 배송/물류 ]
+
+⑩ ‘새벽’ 선점 쿠팡에 ‘즉시배송’으로 맞서는 슈퍼·편의점 [똑똑! 스마슈머]
+   출처: KR-쿠팡
+
+   - 새벽배송 시장을 선점한 쿠팡에 맞서 슈퍼와 편의점이 즉시배송을 앞세워 대응하고 있습니다.
+   - 배송 경쟁의 무게중심이 '다음 날 새벽 도착'에서 '주문 직후 도착'으로 넓어지는 양상입니다.
+
+   👉 슈퍼·편의점은 전국에 깔린 점포를 배송 거점으로 쓸 수 있어, 쿠팡과는 다른 축에서 속도 경쟁을 벌일 수 있습니다. 즉시 소비 성격이 강한 식품·생활 카테고리 브랜드는 쿠팡 한 곳에 집중하기보다 근거리 배송 채널을 함께 운영해야 할 유인이 커집니다.
+
+   원문: https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oSERFS3VXdGpTLVVhT3kzVFhqa2FsTHRGTEstemc1UmpSSVZ4YjZPbl90RjNucXRMQVE4dE9SejhidzcyLWhVWEg0U0I0VWNuS2fSAVNBVV95cUxPeWZRQ0V2YU5uUEhDcHNabVJxMlI2ZWlQTjItOGxsalFJdnVpeldRZ296b1dkUk9SQm41NGxYTnhDRERSS3VyNVRiUGt0YmVZaVZraw?oc=5
+---
+
+[ 마케팅 ]
+
+⑪ 세포라 글로벌 뷰티 축제에 K뷰티 모인다…올리브영·조선미녀 첫 참가
+   출처: KR-올리브영
+
+   - 세포라가 내년 3월 19~20일 미국 로스앤젤레스(LA)에서 여는 글로벌 뷰티 행사에 K뷰티 브랜드들이 참가합니다.
+   - 스킨케어 중심이던 참여 브랜드가 헤어케어와 향수 등으로 넓어졌으며, 올리브영은 처음으로 참가 명단에 올랐습니다.
+
+   👉 국내 뷰티 유통 1위 올리브영이 글로벌 유통 공룡 세포라가 주최하는 행사에 나서는 것은 K뷰티의 해외 접점을 직접 확보하려는 행보입니다. 참여 카테고리가 헤어케어·향수로 넓어지면서 K뷰티 수출 품목도 스킨케어 밖으로 확장되는 흐름입니다.
+
+   원문: https://news.google.com/rss/articles/CBMiTkFVX3lxTE5pWExxQ3JfRTJRSC10ckFYQkJ4c0xOLWIwMzRlNVFxN3daVUEyaE1lMU5oUHdoUnVIVXY1Q1M0SS1DazNOTkJDbll5Z2dJUQ?oc=5
+---
+
+⑫ “선물은 넓어지고, 취향은 깊어지다” 카카오톡 선물하기, 2026년 선물 트렌드 공개
+   출처: KR-카카오쇼핑
+
+   - 카카오톡 선물하기가 2026년 선물 트렌드를 공개했습니다.
+   - 트렌드 키워드는 선물 대상과 품목은 넓어지고 취향은 깊어진다는 방향입니다.
+
+   👉 선물하기 플랫폼이 직접 트렌드를 발표하는 것은 자사 거래 데이터를 브랜드 마케팅의 기준점으로 제시하는 행보입니다. 선물 수요를 겨냥한 브랜드는 취향 중심으로 세분화된 상품 구성과 프로모션 설계가 중요해집니다.
+
+   원문: https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aOHBTalZPQXlySkNUbzQxUWJsVFg5d0ZUMUFKYm1kSVNiemJ5TlNCelJfc2V4MTg4dThfdlljemdIa29WYUxRT24yYS1FSEFJMVVoLWx3?oc=5
+---
+
+---
+🌎 글로벌 뉴스
+---
+
+[ 플랫폼 ]
+
+⑬ Walmart·Newegg·Gap, AI 쇼핑 에이전트에 맞춰 이커머스 전략 조정
+   출처: GL-Walmart
+
+   - Walmart, Newegg, Gap이 AI 쇼핑 에이전트 시대에 맞춰 이커머스 운영 방식을 조정하고 있다고 Digital Commerce 360이 보도했습니다.
+
+   👉 업종이 다른 세 기업이 함께 거론된 것은 AI 에이전트 대응이 대형 유통사뿐 아니라 전문몰과 패션 브랜드까지 번지는 과제임을 보여줍니다. 소비자 대신 AI가 상품을 탐색하고 고르는 구조에서는 상품 정보와 구매 과정이 AI에 읽히도록 설계되어 있는지가 경쟁력이 됩니다.
+
+   원문: https://news.google.com/rss/articles/CBMiuwFBVV95cUxORmVITUowYjdfblpMa2tKZ2tSc2dydjJ6WEpWZzJWNkgzbG9Ud3JPM0RnMXhzWUVtbVFnWVpGRmFUYlJ0dXB5Z0g2MC1IQUpBUGhPRGNPWGF4N21kcnEyUTlyem9BMUNmal9rcFFoWGlsc2xPcjhRUV85N3A1R0JCYmdLNlpGa3FwX2J4NjRQN2F6bTl3Qll1VzdjOW1DcUJmVFoxV2lVMzdWZ1g3WnMyV0dqVXZjdkJzc0RN0gHAAUFVX3lxTE85Z1V6QkF1bEtVLW5LX25KYkU4T0puMEJFTEFBMW1ndFE4eGFIam5fdkJHZ3lCczd3ZzQ0Wm40eFV2U1ZVTlhvVzBKVzZ6aU1wUGRCMmNUbDY1ZDg3anNOM05lZ1J3VmQ5VHdxenBIYXp0Y2VEX29uc1NzNHAtNjM3cWdIRU45aE1QaDkyUXJVckY1eWc2UnRrQU94ZXNmeno3cTFqSnhQekdGT2FmV3pyMWZyRXp4Y1dmRzNfQmd1eg?oc=5
+---
+
+[ 배송/물류 ]
+
+⑭ 뉴욕시, Amazon 배송 모델 감독 강화 법안 통과
+   출처: EN-RetailDive
+
+   - 뉴욕시가 Amazon 배송 모델에 대한 감독을 강화하는 법안을 통과시켰습니다.
+   - Amazon은 '배송 보호법(Delivery Protection Act)'이 통과되면 라스트마일 운영을 시 밖으로 옮기겠다고 경고해 왔으며, 법안은 법으로 확정되기까지 한 단계만 남았습니다.
+
+   👉 Amazon이 사업 철수를 거론하며 맞선 규제가 입법 마지막 단계에 이른 것은 대도시 단위의 배송 규제가 현실화하고 있음을 보여줍니다. 최종 확정 시 Amazon의 뉴욕 라스트마일 운영 방식이 바뀔 수 있으며, 다른 도시의 유사 입법 논의에도 선례가 됩니다.
+
+   원문: https://www.retaildive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886254/
+---
+
+[ 마케팅 ]
+
+⑮ Nike, 매출 부진에도 '그랜드 테프트 오토' 굿즈에서 성과
+   출처: EN-ModernRetail
+
+   - Nike가 최근 출시된 '그랜드 테프트 오토 VI'와 연계한 저지와 스니커즈 판매 호조를 반기고 있습니다.
+   - 다만 Nike는 매출이 예상에 못 미쳤다고 발표했습니다.
+
+   👉 게임 IP와 손잡은 한정 상품이 브랜드 화제성을 높이는 수단임을 보여줍니다. 다만 전체 매출 부진을 만회하기에는 한계가 있어, 협업 상품이 실적 반등으로 이어질지는 별개의 과제입니다.
+
+   원문: https://www.modernretail.co/operations/nike-finds-a-win-in-grand-theft-auto-merch-even-as-it-reports-revenue-miss/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss
+---
+
+[ 기타 ]
+
+⑯ Nike, 반등 전략에 난관 더 커지나
+   출처: EN-RetailDive
+
+   - Nike의 회계연도 2분기에도 부진 영역이 계속 어려움을 겪었습니다.
+   - 그동안 밝은 부문이던 퍼포먼스 사업마저 정체됐습니다.
+
+   👉 Nike의 회복 전략은 부진 영역 개선과 함께 퍼포먼스 부문의 성장 동력 유지에 달려 있었는데, 후자마저 흔들리면서 회복 시점이 불투명해졌습니다. Nike의 부진은 Adidas 등 경쟁 브랜드와 Nike 제품을 취급하는 유통 채널의 재고·프로모션 전략에도 영향을 줍니다.
+
+   원문: https://www.retaildive.com/news/nike-turnaround-running-into-trouble-q2-earnings-sales-declines/886265/
+---
+
+⑰ Kroger, 감원 비판 속 매장 투자·일자리 창출 강조
+   출처: EN-GroceryDive
+
+   - Kroger는 내년 매장 관련 프로젝트에 투입할 설비투자가 총 20억 달러에 이를 것으로 예상한다고 밝혔습니다.
+   - 올해 약 6,800개의 신규 일자리를 창출했다고 강조했으며, 감원을 둘러싼 반발에 직면해 있습니다.
+
+   👉 Kroger가 매장 투자 규모와 고용 실적을 수치로 내세운 것은 감원 논란에 따른 이미지 부담을 덜려는 대응입니다. 식료품 유통업에서 매장 투자는 여전히 경쟁력의 핵심이라는 점도 함께 드러납니다.
+
+   원문: https://www.grocerydive.com/news/kroger-store-investments-employment-growth-grocery-supermarkets/886275/
+---
+
+⑱ Friday Checkout: Kroger의 재정비 계획, 난기류 만났다
+   출처: EN-GroceryDive
+
+   - Kroger가 매장 직원과 지역사회를 지원하는 노력으로 관심을 돌리려 하고 있습니다.
+   - Grocery Dive는 이 전략이 통할지 짚었습니다.
+
+   👉 Kroger가 재정비 과정에서 직원·지역사회와의 관계를 앞세우는 것은 구조조정 이후 내부와 지역의 신뢰 회복이 사업 추진의 변수가 됐음을 보여줍니다. 17번 기사의 감원 반발과 맞물려, Kroger의 변화 방향이 어떻게 평가받는지가 식료품 유통업계의 관심사입니다.
+
+   원문: https://www.grocerydive.com/news/the-friday-checkout-krogers-reinvention-plan-has-hit-turbulence/886264/
+---
+
+⑲ 홀리데이 시즌 쇼핑몰 방문객은 어디로 갔나
+   출처: EN-RetailDive
+
+   - 올해는 시즌 중 토요일이 하루 적었고 블랙프라이데이가 방문객을 끌어올렸지만, 많은 쇼핑몰 매장에서 방문객 감소는 그보다 일찍 시작됐습니다.
+
+   👉 블랙프라이데이 효과가 지나간 뒤 방문객이 빠르게 줄었다는 것은 오프라인 매장의 홀리데이 수요가 특정 행사일에 집중되는 경향이 더 강해졌음을 뜻합니다. 쇼핑몰 입점 브랜드는 피크 기간 이후의 방문 유도책과 온라인 채널 병행이 시즌 실적을 좌우하게 됩니다.
+
+   원문: https://www.retaildive.com/news/where-are-the-holiday-mall-shoppers/886284/
+---
+
+⑳ 뉴욕시 감시 가격 책정 금지법 시행
+   출처: EN-GroceryDive
+
+   - 뉴욕시의 감시 가격 책정(surveillance pricing) 금지법이 시행됐습니다.
+   - 시는 위반 의심 업체를 조사하고 과태료를 부과할 수 있으며, 실제 할인·멤버십 프로그램 등은 예외로 두었습니다.
+
+   👉 소비자 데이터를 활용한 개인별 가격 책정이 법적 규제 대상이 되면서, 뉴욕에서 영업하는 유통사는 맞춤형 가격 전략의 설계 범위를 다시 점검해야 하는 상황입니다. 멤버십 프로그램이 예외로 남은 만큼, 로열티 프로그램 기반 혜택 설계의 중요성은 오히려 커집니다.
+
+   원문: https://www.grocerydive.com/news/nycs-surveillance-pricing-ban-takes-effect/886299/
+---
+
+㉑ Puma 성장 둔화, Kourtney Kardashian Barker 브랜드 인수 계약 체결
+   출처: EN-RetailDive
+
+   - Puma의 라이선스 파트너가 수수료를 지급하지 못했습니다.
+   - The Quality Group은 Kourtney Kardashian Barker의 브랜드 Lemme 인수 계약을 맺고 유통 채널과 제품 라인업을 확대할 계획입니다.
+
+   👉 Puma는 라이선스 파트너의 수수료 미지급으로 라이선스 기반 수익 구조의 불안 요소가 드러났습니다. 셀럽 브랜드 Lemme는 인수 이후 유통망 확대 단계에 들어가, 인플루언서 기반 D2C 브랜드가 규모를 키우는 방식 중 하나로 주목받습니다.
+
+   원문: https://www.retaildive.com/news/puma-slows-down-kourtney-kardashian-barkers-brand-inks-acquisition-deal/886255/
+---
+
+생성: 2026-12-20 22:21:27
