@@ -1,0 +1,278 @@
+커머스 뉴스 트렌드 | 2026-12-23
+---
+
+🔑 오늘의 핵심 트렌드
+
+▶ 온라인 플랫폼의 오프라인 거점 확대가 고객 확보 경쟁의 핵심 축으로 자리 잡고 있습니다.
+
+무신사가 명동에 두 번째 대형 매장을 열어 외국인 고객을 공략하고, 홍대에서는 올리브영 매장 옆에서 올리브영 고객을 겨냥한 마케팅으로 점유율 확대에 나서고 있습니다. 컬리도 오프라인 식품 박람회에 2만 3,000여 명을 모은 뒤 온라인 기획전으로 연결하는 구조를 만들었습니다. 오프라인이 단순 판매 채널을 넘어 경쟁사 고객 유입과 온라인 전환을 함께 노리는 접점으로 쓰이면서, 기존 오프라인 강자와 온라인 플랫폼의 영역 경계가 흐려지고 있습니다.
+▶ 국내외 커머스에서 AI 에이전트가 쇼핑, 판매자 운영, 콘텐츠 제작 전반으로 확산되고 있습니다.
+
+Amazon은 외부 AI 에이전트 플랫폼 Instinct에 접근을 열면서도 결제는 Alexa for Shopping으로만 가능하게 해 거래 단계의 통제권을 유지하고 있습니다. Shopify는 판매자가 AI 에이전트 팀으로 맞춤형 운영 소프트웨어를 만드는 'Shell'을 공개했고, 에이블리는 AI 모델 착용샷으로 홍보 콘텐츠를 만드는 크리에이터 지원에 나섰습니다. AI가 소비자 접점부터 판매자 업무 도구, 마케팅 제작까지 파고들면서 플랫폼들이 에이전트 생태계의 개방 범위와 주도권을 두고 경쟁하는 구도가 형성되고 있습니다.
+▶ 국내 빠른 배송 경쟁이 혜택 결합과 카테고리 확장 단계로 넘어가고 있습니다.
+
+네이버는 새벽·당일배송에 포인트 적립 혜택을 더해 쿠팡 중심의 새벽배송 시장에 반격에 나섰고, 검색 데이터 기반 판매량 예측도 함께 활용하고 있습니다. 배달의민족은 패션 브랜드 제너럴아이디어를 입점시키며 패션 퀵커머스를 넓히고 있습니다. 배송 속도만으로는 차별화가 어려워지면서 멤버십·적립 혜택과 취급 카테고리 확대를 앞세운 경쟁이 확대되고 있습니다.
+▶ 글로벌 시장에서 소셜·라이브 기반 커머스가 독립적인 판매 채널로 자리 잡고 있습니다.
+
+TikTok Shop은 브랜드 지원과 소비자 행동 변화를 바탕으로 뷰티 이커머스 매출 20억 달러 규모에 도달하며 뷰티 유통 판도를 바꾸고 있습니다. 라이브커머스 플랫폼 Whatnot은 기업가치 200억 달러를 인정받은 직후 기프트카드를 출시해 점유율 확대에 나섰습니다. 콘텐츠와 구매가 결합된 채널이 기존 이커머스 검색·장바구니 중심 구조를 보완하는 성장 경로로 부상하고 있습니다.
+
+---
+🇰🇷 국내 뉴스
+---
+
+[ 플랫폼 ]
+
+① "새벽배송 포기 못해" 쿠팡 고집했는데…네이버의 반격
+   출처: KR-쿠팡
+
+   - 네이버가 '새벽·당일배송' 등 빠른 배송에 포인트 적립 혜택까지 얹으며 쿠팡 중심의 새벽배송 시장에 반격을 시작했습니다.
+   - 기존 이용자 이탈을 막는 데 총력을 기울이는 한편, 검색 데이터로 판매량을 예측하는 방식도 함께 활용합니다.
+
+   👉 배송 속도에 포인트 혜택을 결합하면서 쿠팡이 쌓아온 배송 중심의 고객 락인 구조에 네이버가 정면으로 맞서는 구도가 만들어졌습니다. 검색 데이터 기반 수요 예측이 재고 운영 효율로 이어지면, 입점 브랜드는 빠른 배송 상품의 노출과 판촉 전략을 네이버 채널에서 다시 짜야 하는 압박을 받게 됩니다.
+
+   원문: https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WUm8yaXhUd0NLLS1oNDFTc3dwOGZZNzlXV1kyejRHc1IycUVtVmpqU2ZVOWkzT0w3WjlSMU5OSW51a2xEVWhtS1UzdEVlcTJXcUNJSGpoQnNGQQ?oc=5
+---
+
+② 미닉스, 네이버 '넾다세일' 우수브랜드 선정…3100대 판매
+   출처: KR-네이버쇼핑
+
+   - 앳홈의 가전 브랜드 미닉스가 네이버플러스 스토어 하반기 '넾다세일'에서 우수 브랜드로 선정됐습니다.
+   - 행사 기간 거래액이 직전 대비 2배 이상 늘었고, 가전 부문 상위 브랜드에 올랐으며 3,100대를 판매했습니다.
+
+   👉 네이버플러스 스토어의 대형 쇼핑행사가 가전 브랜드의 단기 거래액을 2배 이상 끌어올리는 판매 채널로 작동하고 있습니다. 쿠팡 의존도를 낮추려는 중소·중견 가전 브랜드에게는 네이버 행사 참여가 채널 다변화의 현실적인 수단이 됩니다.
+
+   원문: https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2UFY2ZWh2aDBuaDE1ZDBkZU4xRDRnVTg4amwyTTA4bXl6TmFuNTZib2lybm8xUVZVbVZNTDczLXQ0bVFrZUtBZXp6Y0RGVmhFMGg5SGxB?oc=5
+---
+
+③ 무신사 스탠다드, 명동에 두 번째 대형 매장…외국인 공략 강화
+   출처: KR-무신사
+
+   - 무신사 스탠다드가 명동에 두 번째 대형 매장을 열었습니다.
+   - 외국인 고객 공략을 강화하는 행보입니다.
+
+   👉 무신사가 온라인에서 키운 자체 브랜드를 외국인 관광객이 몰리는 명동 상권의 오프라인 거점으로 확장하고 있습니다. 인바운드 수요를 겨냥한 대형 매장이 늘면서 패션 플랫폼 간 오프라인 경쟁의 무대가 관광 상권으로 넓어지고 있습니다.
+
+   원문: https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ORzBTdUVZXzR2dDl5bldQc0FubmV0MFkxNzdDZDVYSEVDOGJvS0hnbDZaVWJYTmtEX19QY2ZjSlg3RzZaYjJ4MWVSQmpCRGpzcWc?oc=5
+---
+
+④ 홍대 앞에 나란히 선 올리브영·무신사... 뷰티 전쟁 가열!
+   출처: KR-무신사
+
+   - 국내 뷰티 시장의 강자 올리브영과 오프라인 확장에 나선 무신사가 홍대에서 매장을 나란히 운영하며 경쟁하고 있습니다.
+   - 무신사는 올리브영 고객을 겨냥한 저격 마케팅으로 점유율 확대에 힘쓰고 있습니다.
+
+   👉 무신사가 올리브영의 핵심 상권에서 직접 맞붙으면서 오프라인 뷰티 유통의 독점 구도가 흔들리기 시작했습니다. 입점 뷰티 브랜드에게는 협상 가능한 채널이 늘어나는 기회이고, 올리브영에게는 가격·서비스 경쟁이 심해지는 부담입니다.
+
+   원문: https://news.google.com/rss/articles/CBMilAFBVV95cUxQMFJ1Z2JtR2FyVVN4LUJ6MEZJamhiSWVKVEpqTUs3ZlRxUHBESkwxMHJYMDA4bWtrSDR4R21UWjhNeEhLelhkVG4ybmZxaVhLUkFRNnlITWV0Nlp2alB1QjlQUEJ6ZTVNY20zNnVJWnJ6RjYtNTRWMnQzMkdjTG5CcWF4T2JCUVl3b19kQVFJYktqSHFo?oc=5
+---
+
+⑤ 950평 올리브영 vs 180평 이케아…'엇갈린 행보' 이유 있었다 [트렌드+]
+   출처: KR-올리브영
+
+   - 950평 규모의 올리브영과 180평 규모의 이케아가 서로 엇갈린 행보를 보이고 있습니다.
+
+   👉 950평과 180평이라는 공간 규모의 차이는 두 업체가 오프라인 매장을 활용하는 전략이 갈리고 있음을 보여줍니다. 매장 규모와 역할을 어떻게 설계하느냐가 오프라인 유통의 성패를 가르는 변수로 떠오르고 있습니다.
+
+   원문: https://news.google.com/rss/articles/CBMiWkFVX3lxTE11WlIzOUprWHhGMlNlZjZaX3ZOM2ppT2dSdEJGUzNlcFlhWXFRNm5nN2c3LVR5UTlOb1JweXJMaTlmSVhKSFZyYVdBWUQtMGt3SElfZzB5anZwdw?oc=5
+---
+
+⑥ W컨셉 판매 1위 티셔츠…"긴 여름에 패션 계절 경계 허물어져"
+   출처: KR-W컨셉
+
+   - 패션 플랫폼 W컨셉에서는 올해 이례적으로 긴 여름과 늦가을 이상고온으로 계절을 넘나들며 입을 수 있는 티셔츠가 판매 1위에 올랐습니다.
+
+   👉 기후 변화로 패션의 계절 경계가 흐려지면서 플랫폼 상품 구성과 판매 순위도 영향을 받고 있습니다. 계절 구분이 약해진 만큼 패션 브랜드의 기획과 재고 운영에서 시즌 중심 접근의 효용이 줄어드는 흐름입니다.
+
+   원문: https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ybWhwam9xUzhKMHYyaXFHemFFbVlaZ3JlRExBa19nUk9ScmNzeHBGYXVtVmhGcDROOGFXdE50RkhvRWE5WFlyT0hzRG5jdFU3MDlGMmg5aEVuckXSAWBBVV95cUxNNF9PRE5QOE11WkdNUnpLUk5ZZk01RHp6dHZWTWt0RkE5bC1iem9vSHdfNThqMVpIVjVzRy1sTzR5aF8zM09FTGdLZnl0SDUyQ3BxTy1xaWI2R1pfSWZPOTA?oc=5
+---
+
+[ 배송/물류 ]
+
+⑦ 배민, '제너럴아이디어' 입점…패션 퀵커머스 확대
+   출처: KR-배민
+
+   - 배달의민족에 패션 브랜드 제너럴아이디어가 입점했습니다.
+   - 배민이 패션 퀵커머스를 확대하는 행보입니다.
+
+   👉 배달 플랫폼이 음식과 생필품을 넘어 패션까지 즉시배송 영역을 넓히면서, 패션 플랫폼이 쥐고 있던 배송 속도 경쟁에 새로운 도전자가 등장했습니다. 브랜드 입장에서는 무신사·에이블리 같은 패션 전문 채널 외에 배민이라는 즉시배송 접점이 하나 더 생깁니다.
+
+   원문: https://news.google.com/rss/articles/CBMiTkFVX3lxTE04UGI5MzlJNVA3a2ZrNXBJSGNNQkZwb21GSF8yc1FHZnZmWGRhZVBQTFVlMUM4cXBHRWIxTTVhRnkzZmdXbXdfLVNBSVRHZw?oc=5
+---
+
+[ 마케팅 ]
+
+⑧ 컬리푸드페스타에 2만3000여 명 방문…식품사 신제품 공개의 장으로
+   출처: KR-컬리
+
+   - 컬리가 오프라인 식품 박람회 컬리푸드페스타를 열어 협력사의 신제품 출시와 소비자 접점 확대를 지원했고, 2만3,000여 명이 방문했습니다.
+   - 행사 이후에는 온라인 기획전으로 이어가는 구조입니다.
+
+   👉 컬리가 오프라인 박람회와 온라인 기획전을 연결해 식품사에게 신제품 테스트와 판매를 한 번에 제공하는 모델을 키우고 있습니다. 이는 단순 입점 수수료 모델을 넘어 협력사와의 관계를 강화하는 차별화 수단입니다.
+
+   원문: https://news.google.com/rss/articles/CBMickFVX3lxTFBnMDZtVWZzNWxNZGZMb1N1UjFxWFJzcHJBWVhSYXNFaWJSR19YX1BQY0VlQktwZFExdDVteG5NdEF5d0tuM0RDREpaVHJ5bHJ6dWU1dEljQ09aZlN6eFVzUnNqMlc1aVpfSUhqSmlyWHFnZw?oc=5
+---
+
+⑨ 비에이티, '2026 올리브영 어워즈' 5개 부문 1위
+   출처: KR-올리브영
+
+   - 비에이티가 마케팅을 맡은 파트너 브랜드들이 '2026 올리브영 어워즈'에서 5개 부문 1위를 포함해 총 7개 부문에서 9개 제품을 톱3에 올렸습니다.
+   - 정샘물·유시몰과 대기업 리테일 PB 브랜드 4곳 등이 메이크업·맨즈케어·구강케어·식품 등 여러 카테고리에서 고르게 입상했습니다.
+
+   👉 올리브영 어워즈 수상이 마케팅 대행사의 성과 지표로 활용될 만큼 올리브영 내 순위가 브랜드 영향력을 가늠하는 기준이 되고 있습니다. 메이크업을 넘어 구강케어·식품까지 입상 범위가 넓어진 점은 올리브영이 뷰티 전문 채널에서 건강·라이프스타일 채널로 영역을 키우고 있음을 보여줍니다.
+
+   원문: https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XWmdwNHMxLXByWHV4SEtIazlxRG01N2pQLW92ZUdqU2liWGYwTGZJR0JxVlIzR2N5WnFicEFfOHNCbjg2VjFMc3NpbnhCUXRranZJRUF3?oc=5
+---
+
+⑩ 라포즈 '하트 핸드크림', 카카오톡 선물하기서 만난다
+   출처: KR-카카오쇼핑
+
+   - 프래그런스 브랜드 라포즈가 자사몰과 카카오톡 선물하기를 통해 핸드크림 판매망을 넓힙니다.
+
+   👉 자사몰 중심의 신생 브랜드가 선물 수요가 집중되는 카카오톡 선물하기로 채널을 확장하고 있습니다. 연말 선물 시즌에 맞춘 판매망 확대는 D2C 브랜드가 제3자 플랫폼을 고객 확보 통로로 활용하는 전형적인 방식입니다.
+
+   원문: https://news.google.com/rss/articles/CBMifEFVX3lxTE8tY2p3M2FnMm1KaHBmTklPY0k0Q21MNWFTdGdwVkg5eUtuWmtmQUlUVS03T0JZLUtobVhRSHRTdVVPWjNESkFoTktNYTNHZk96YUozRnY3ZmJ1a0pNSHRtOXlyaHZQUWM5djMwRGtxdHUtRHFRVTFsLTJzWEM?oc=5
+---
+
+⑪ 옷 안 입어보고도 착용샷 만든다…에이블리, AI 콘텐츠 실험
+   출처: KR-에이블리
+
+   - 에이블리가 AI 패션 크리에이터 육성에 나서, 사람이 옷을 입지 않아도 AI 모델에 상품을 입혀 이미지와 영상 등 홍보 콘텐츠를 제작하고 수익까지 낼 수 있도록 지원합니다.
+   - 자사 어필리에이트 프로그램에 참여하는 크리에이터를 대상으로 'AI 콘텐츠 스튜디오'를 운영합니다.
+
+   👉 에이블리가 촬영 비용과 시간이라는 콘텐츠 제작의 진입장벽을 AI로 낮춰 어필리에이트 크리에이터 풀을 넓히려 하고 있습니다. 상품 노출을 외부 크리에이터의 콘텐츠량에 의존하는 패션 플랫폼에게 AI 착용샷은 마케팅 생산성을 좌우할 핵심 도구가 됩니다.
+
+   원문: https://news.google.com/rss/articles/CBMiowJBVV95cUxNNFVZOVNpU2dncWh6aG9FWWYyZGw0MkFTX1FUdG5XR1lCUlpNdDViRllQa1RXaUh6ZVJCd3lMYTJCbktDZTFRQ3RyMEJQRTM4Rk1TVUxjNkY5a3lBZ2xneGZlY3U1RFdXTWlnbERvUmNaeFRJdlhvVUtSUXZXcjJLS1hhNTVOcjJQQVBLaXRNLXh1dzJMb0RoN1ZCamtXZ04xS0NkRGFoU2J0Yk5UZ3hxZ0dpSXJjM19YR0ZYWngtZHd0VktYM2VweDd3Q3lzUTNsTWc2M1YxbV8xVVJmLXFuMW5BYzNGTFJhUGYzLTd5STFhYUVZX1lLTnR5WWx3OElSbHZVckdDY1JCQTllOUJjeUUtMUJUMHR6N0VMTkRsdUJXWFE?oc=5
+---
+
+[ 기타 ]
+
+⑫ 쿠팡, 지역 밀착형 사회공헌 확대…의료·문화 지원사업 추진
+   출처: KR-쿠팡
+
+   - 쿠팡이 내년 지역 밀착형 사회공헌 활동을 확대한다고 22일 밝혔습니다.
+   - 확대 방향으로는 의료·문화 지원사업 추진이 제시됐습니다.
+
+   👉 쿠팡이 의료·문화 등 지역사회와 직접 맞닿는 영역으로 사회공헌의 폭을 넓히고 있습니다. 대형 플랫폼 기업에게 지역사회와의 관계 관리가 사업 운영의 한 축으로 자리 잡고 있음을 보여줍니다.
+
+   원문: https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHM29tOXlTUnQza2ZSUk4yUEhYQXZnMl9naVVQWmlhX1BwSEN3aUdHbzIxRDRHbWtkQmV2S2tFajV6eW1LdHFWVFppWTRhMUUyLS1rVXNyTVBwWVXSAWBBVV95cUxPVzN6cVZINTRBeDE1M0xxZEROSk5MWDdxWDYwN2swaWc5UDRQc2xlWlJ3N2VMWklkRi1MY2FVQ2U3YXNEaFZKdjlCTlJ5OW9XRjJMbElheENBenhiZkhlNGE?oc=5
+---
+
+---
+🌎 글로벌 뉴스
+---
+
+[ 플랫폼 ]
+
+⑬ Amazon, AI 에이전트 플랫폼 Instinct에 접근 권한 개방
+   출처: GL-Amazon
+
+   - Amazon이 Instinct에 AI 에이전트 접근을 열었다고 Digital Commerce 360이 보도했습니다.
+
+   👉 자사 쇼핑 환경을 외부 AI 에이전트에 열었다는 점에서 Amazon의 에이전트 커머스 대응이 한 단계 진전되었습니다. 에이전트가 소비자의 구매 탐색 창구로 부상하는 가운데, 대형 플랫폼이 이를 직접 통제하며 수용하는 방식이 하나의 선례가 됩니다.
+
+   원문: https://news.google.com/rss/articles/CBMie0FVX3lxTE0zRHYtWTQtOVpUTVJSQk0tREVtb01pSVIySUF6WXlHVnpBc2w5THI4NjNpX29WMmFDQ0V0YU0zbXlrdGpaOFFJbEwwMWRMMlNERUZLd1FTcVVzc3gwa1BTZlhMSFhrZ3BFMENOVzFnQ3ZVUkVpVV9jNWM2VdIBgAFBVV95cUxPTWtMaU5YRWkwTFNqWEtKVkZhZlV0amxpeUxRemN4cG44QXprWndKX3JmY2VSSzAwMmVocXBPRlUxb1J0U2dOaXlPaTlGZGR4VGpKZzg5b09xVm96bVM5M0ZpLTh1cG1nVUtQY1pIVXZRZmhzTEpQbW1WYThCY2d4VA?oc=5
+---
+
+⑭ Costco, 홀리데이 쇼핑 성수기 앞두고 어떻게 준비했나
+   출처: GL-Costco
+
+   - Costco는 1분기 실적 발표에서 쇼핑 성수기 직전에 취한 여러 조치가 성공적인 시즌의 토대가 됐다고 밝혔습니다.
+
+   👉 Costco가 실적 발표에서 성수기 사전 준비를 성과의 배경으로 직접 언급한 만큼, 연말 대목 운영의 완성도가 회원제 창고형 유통의 핵심 경쟁력으로 부각됩니다. 성수기 준비 역량이 곧 실적으로 이어지는 구조여서 경쟁 대형 유통사와의 격차도 이 시기에 벌어집니다.
+
+   원문: https://news.google.com/rss/articles/CBMijgFBVV95cUxNazEwVjhyMWhRSUN0NXhIbVVuRGRseG9ieWh5U2lSWmg3RE12RDctdGZLNzI5c1REazd1MFFvRmFQbEZGdG84MHhsOUx6ekNnc2lWaWR0d2pzejRSd3NTV0lJUmVhb2VpOWhNalRrbnVlb216RGI5R25OTE5oeEtyY3JWaF90Ym1XOGhMOXJn?oc=5
+---
+
+⑮ TikTok Shop 뷰티, 매출 20억 달러 돌파…브랜드 성장 견인
+   출처: GL-TikTokShop
+
+   - TikTok Shop이 브랜드 지원과 소비자 행동 변화를 바탕으로 뷰티 이커머스 판도를 바꾸고 있으며, 매출은 20억 달러 규모입니다.
+   - WWD는 이러한 흐름이 글로벌 뷰티 산업 성장을 이끌고 있다고 전했습니다.
+
+   👉 TikTok Shop이 20억 달러 규모의 뷰티 매출을 확보하면서 콘텐츠 기반 발견과 구매가 결합된 채널이 뷰티 유통의 주요 축으로 자리 잡고 있습니다. 전통적인 뷰티 리테일러와 이커머스 플랫폼은 브랜드 마케팅 예산과 신제품 론칭 채널을 두고 경쟁 압박을 받게 됩니다.
+
+   원문: https://news.google.com/rss/articles/CBMirAFBVV95cUxQMmZlWWZMWlZwSEw5V1picjFWYm5ndG13OW1QT0UzS1ZIczYzc1FjX1lqcUtINldtX29SR3BpNXMzd05WeEhta2FkeGtSZVA2MVFSMkYwTVJXaFNJeHdTOXUzSVFCYktaTzdXMlQ3TGtKUGVDdV9NRTRjZ1ZQZlNlbDUtSE1ETmd3bzBNREdiR2FHcTVQQVBCQmdnU3hzSFd4NGxDNHdmS1hHYWY1?oc=5
+---
+
+⑯ Amazon, 외부 쇼핑 AI 에이전트 Instinct와 제휴…결제는 Alexa for Shopping으로
+   출처: EN-RetailDive
+
+   - Amazon이 AI 에이전트 플랫폼 Instinct와 예상 밖의 제휴를 맺었습니다.
+   - 다만 고객은 Alexa for Shopping을 통해서만 결제할 수 있습니다.
+
+   👉 Amazon이 외부 AI 에이전트의 유입은 허용하되 결제 단계를 자사 Alexa for Shopping에 묶어 고객 접점과 거래 데이터를 지키려는 구조입니다. 에이전트 커머스 시대에 플랫폼이 어느 구간까지 개방하고 어느 구간을 통제할지 보여주는 기준점이 됩니다.
+
+   원문: https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546/
+---
+
+⑰ Shopify, 판매자용 맞춤형 소프트웨어 개발하는 AI 에이전트 공개
+   출처: EN-PYMNTS
+
+   - Shopify가 판매자가 AI 에이전트 팀을 배치해 사업 운영에 필요한 맞춤형 소프트웨어를 만들 수 있는 새 앱 'Shell'을 21일 보도자료로 공개했습니다.
+   - Shell은 Shopify 인큐베이터의 첫 번째 출시작입니다.
+
+   👉 Shopify가 판매자에게 템플릿형 기능을 제공하는 단계를 넘어, AI 에이전트로 각자의 업무에 맞는 소프트웨어를 직접 만들게 하는 방향으로 나아갔습니다. 개발 인력이 부족한 중소 판매자도 자체 운영 도구를 갖출 수 있게 되면서, 커머스 인프라 플랫폼 간 경쟁이 AI 에이전트 기능으로 옮겨가고 있습니다.
+
+   원문: https://www.pymnts.com/news/retail/2026/shopify-gives-merchants-ai-agents-to-build-custom-software/
+---
+
+⑱ Whatnot, 기프트카드 출시로 라이브커머스 점유율 확대 시동
+   출처: EN-ModernRetail
+
+   - Whatnot이 기프트카드를 출시하며 라이브커머스 시장 점유율 확대에 나섰습니다.
+   - 이번 출시는 기업가치 200억 달러를 인정받은 직후에 이뤄졌습니다.
+
+   👉 기프트카드는 선물 수령자를 신규 이용자로 끌어들이고 충전 잔액을 플랫폼 안에 묶어두는 장치라서, 대형 투자 직후 Whatnot이 이용자 기반 확대에 속도를 내고 있음을 보여줍니다. 라이브커머스가 판매자 중심 경쟁에서 구매자 확보 경쟁으로 넘어가는 흐름에서, 결제 수단과 선물 수요까지 선점하려는 시도입니다.
+
+   원문: https://www.modernretail.co/technology/whatnot-launches-gift-cards-as-it-makes-a-bigger-play-for-live-commerce-sales/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss
+---
+
+[ 마케팅 ]
+
+⑲ Nike, 케빈 듀란트와 결별…평생 계약 3년 만에 종료
+   출처: EN-RetailDive
+
+   - Nike가 NBA 스타 케빈 듀란트와 평생 계약을 맺은 지 3년 만에 파트너십을 종료했습니다.
+   - 듀란트는 청소년 농구 리그 투자를 이유로 들었고, Nike는 종료의 구체적인 사유를 논의하지 않겠다고 밝혔습니다.
+
+   👉 평생 계약이라는 형태의 장기 스타 마케팅도 3년 만에 끝날 수 있다는 점이 확인됐습니다. 선수가 자체 사업이나 투자에 나서는 사례가 늘어날수록 스포츠 브랜드는 후원 구조와 계약 기간의 설계를 다시 짜야 하는 부담을 안게 됩니다.
+
+   원문: https://www.retaildive.com/news/nike-kevin-durant-end-partnership-lifetime-deal/886572/
+---
+
+[ 기타 ]
+
+⑳ Unpacked: 뷰티 창업자가 제품 출시 전 알아야 할 것
+   출처: EN-ModernRetail
+
+   - Cosmoprof가 후원한 이 가이드는 뷰티 브랜드 뒤에 있는 생태계의 전략적 역할과, 이 관계가 브랜드의 혁신·확장·해외 경쟁을 어떻게 돕는지 다룹니다.
+   - 올해 글로벌 뷰티·퍼스널케어 매출은 6,698억 달러에 이를 전망입니다.
+
+   👉 6,698억 달러 규모의 시장에서 신규 뷰티 브랜드는 제품 자체뿐 아니라 제조·유통 등 생태계 파트너를 어떻게 구성하느냐가 확장 속도를 좌우하는 변수가 됩니다. D2C 뷰티 브랜드의 해외 진출 경쟁이 심해질수록 이런 파트너 네트워크의 중요성은 더 커집니다.
+
+   원문: https://www.modernretail.co/sponsored/unpacked-what-beauty-founders-need-to-know-before-bringing-products-to-market/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss
+---
+
+㉑ 2026년 그로서리 전망 결산: Grocery Dive의 연초 예측 돌아보기
+   출처: EN-GroceryDive
+
+   - Grocery Dive는 연초에 GLP-1이 식품 소비를 바꾸고, 다문화 음식에 대한 쇼핑객 관심이 커지며, 디지털 혁신은 제한적일 것이라고 예측했습니다.
+   - 이번 글은 이 예측들이 실제로 얼마나 맞았는지 돌아봅니다.
+
+   👉 GLP-1 확산에 따른 식품 소비 변화와 다문화 식품 수요 증가는 식료품 유통사의 상품 구성과 PB 전략을 가르는 핵심 변수로 꼽혀 왔습니다. 디지털 혁신이 제한적일 것이라는 전망은 그로서리 업계가 온라인보다 상품 기획과 매장 운영에서 경쟁하는 비중이 크다는 점을 시사합니다.
+
+   원문: https://www.grocerydive.com/news/grading-2026-top-grocery-trends/886263/
+---
+
+㉒ Hy-Vee, 가족 경영 식료품 체인 매장 11곳 인수
+   출처: EN-GroceryDive
+
+   - 미국 중서부 식료품 체인 Hy-Vee가 가족 경영 식료품 업체 McKeever's의 매장 11곳을 인수할 계획입니다.
+   - 인수 대상은 McKeever's가 운영하는 Price Chopper 10개 매장과 McKeever's Market & Eatery입니다.
+
+   👉 신규 출점 대신 기존 운영 매장을 인수하는 방식은 상권 안착 기간을 줄이고 점포망을 한 번에 늘릴 수 있는 방법입니다. 이번 인수는 중서부 식료품 시장에서 지역 체인 중심의 점포 재편이 이어지고 있음을 보여줍니다.
+
+   원문: https://www.grocerydive.com/news/hy-vee-expansion-acquisition-mkeevers-price-chopper-kansas-city/886527/
+---
+
+생성: 2026-12-22 23:50:58
