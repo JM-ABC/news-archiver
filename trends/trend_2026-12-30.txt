@@ -1,0 +1,266 @@
+커머스 뉴스 트렌드 | 2026-12-30
+---
+
+🔑 오늘의 핵심 트렌드
+
+▶ 국내외에서 AI 에이전트가 쇼핑의 새로운 진입 접점으로 부상하며 플랫폼 경쟁이 확대되고 있습니다.
+
+Shopify는 입점 판매자들이 AI 쇼핑 에이전트로 매출을 확보하면서 주가가 11월 말 이후 45% 올랐고, Walmart는 AI 어시스턴트가 손글씨 선물 목록을 읽도록 학습시켰습니다. 국내에서는 카카오가 카카오톡 연동 AI 비서 '하츠'를 내놓으며 메신저 기반 AI 에이전트 시장에 뛰어들었습니다. 탐색과 구매 결정 단계가 AI로 옮겨가면서 소비자의 다음 구매 접점을 누가 선점하느냐가 플랫폼 경쟁의 핵심 축이 되고 있습니다.
+▶ 국내외 온라인 플랫폼과 리테일러가 오프라인 접점을 넓히면서 채널 간 경계가 흐려지고 있습니다.
+
+쿠팡 로켓페이는 편의점에서 QR코드 오프라인 결제를 시범 운영하기 시작했고, 무신사 스탠다드는 내년 말까지 90개 이상 매장을 목표로 신규 출점을 2배 이상 늘립니다. 이 중 해외 출점은 아시아 중심 23곳으로, 국내 PB 브랜드의 해외 진출도 오프라인을 통해 이뤄지고 있습니다. IKEA 운영사 Ingka도 소도시와 교외를 겨냥한 소형 매장 'IKEA Shops'를 최대 300개까지 늘릴 계획이어서, 온라인 사업자와 오프라인 사업자 모두 근접 접점을 확보하는 방향으로 움직이고 있습니다.
+▶ 국내 뷰티 유통 경쟁이 오프라인 상권과 라이브커머스 양쪽으로 확대되고 있습니다.
+
+CJ올리브영과 무신사 뷰티가 홍대 상권에서 각각 매장을 운영하며 맞붙고 있어, 패션 플랫폼이 뷰티 오프라인 유통의 직접 경쟁자로 올라섰습니다. 올리브영은 라이브커머스 '올영라이브' 매출이 최근 3년간 연평균 87% 성장하면서 온라인 판매 채널도 강화하고 있습니다. 뷰티 시장의 경쟁 무대가 매장 입지에서 온라인 판매 방식까지 넓어지고 있습니다.
+▶ 배달의민족이 음식 배달망을 비식품 즉시배송으로 넓히며 퀵커머스를 새 성장 축으로 키우고 있습니다.
+
+배민은 화장품·의류·신발까지 주문 후 1시간 안팎에 배송하는 즉시배송을 확대하고 있으며, B마트 주문은 42% 늘었습니다. 음식 배달에서 쌓은 배송 인프라가 상품 유통 인프라로 전용되는 사례로, 배달 플랫폼이 즉시배송 유통 사업자로 영역을 넓히고 있습니다.
+
+---
+🇰🇷 국내 뉴스
+---
+
+[ 플랫폼 ]
+
+① 쿠팡 로켓페이, 편의점서 첫 오프라인 결제… QR코드로 시범 운영
+   출처: KR-쿠팡
+
+   - 쿠팡 로켓페이가 편의점에서 처음으로 오프라인 결제를 시작했습니다.
+   - 결제는 QR코드 방식이며 현재는 시범 운영 단계입니다.
+
+   👉 로켓페이가 쿠팡 앱 안의 결제수단에서 오프라인 일상 소비로 접점을 넓히기 시작했습니다. 편의점은 결제 빈도가 높은 채널이어서, 기존 간편결제 사업자와 오프라인 결제 접점을 두고 경쟁하는 구도로 이어질 수 있습니다.
+
+   원문: https://news.google.com/rss/articles/CBMiigFBVV95cUxQNWV6a2dNOGd1cEt1NWo2VHNPdkF0eE1PeEpuNUVsdm1BaHhWV05vRkg5LTNhLUxyaWFJYm9WcUdqbXcxQ3pFNUYzSFdBYlhsNWhNMnJFNGFwbzJ2YXlUUWNKVzZUUmktbkZ0MXFyOEVmU1AzOXBWY252TVVWQjhSaXlLMFZzQWN0dVHSAZ4BQVVfeXFMTXg2MFdzdlpNUUltUG1HVUs3TFY2dnRZN1k3REZqT2R2cVVTc2RNTm5RR1J4N0lHUk1RbVh0ZnpCX1o1VkxtWkFQeUVJM29ZZUVYSmxCdXlwOUJrUVBkTUNoRzRBdjFkU1JuWVFTMlp5M0ZBZFpvdVhraUIybjgxcFUzWjBNYURUbUxnamxlVFJnVm5PbWNHRmQ0QW45ZUE?oc=5
+---
+
+② 마켓컬리, “건강한 음식 재료로 잘 먹고 잘 살고 싶은 이를 위해 만들었다”
+   출처: KR-컬리
+
+   - 마켓컬리가 "건강한 음식 재료로 잘 먹고 잘 살고 싶은 이를 위해 만들었다"는 메시지로 서비스의 출발점을 내세웠다고 beSUCCESS가 전했습니다.
+
+   👉 컬리는 가격과 배송 속도 대신 식재료의 품질과 건강이라는 가치를 전면에 세우고 있습니다. 쿠팡 등 대형 플랫폼과의 경쟁에서 프리미엄 식품 큐레이션 정체성을 지키려는 포지셔닝입니다.
+
+   원문: https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ydHhUd0hkYkVHLXdweHRaOF9aY0psQ0xyeVlSYzVKY2M1dEFITTlZTFZSRFBkLWR3MGtjeGEwa1Y4a1dBSU9tMTdR?oc=5
+---
+
+③ 무신사 스탠다드, 내년 신규 출점 2배 이상 확대…해외에만 23곳
+   출처: KR-무신사
+
+   - 무신사가 자체 브랜드(PB)인 무신사 스탠다드의 오프라인 사업 확장에 속도를 내며, 내년 신규 출점을 2배 이상 늘리고 그중 해외에만 23곳을 엽니다.
+   - 국내에서는 지방 주요 도시를 중심으로, 해외에서는 아시아를 중심으로 유통망을 넓혀 내년 말까지 90개 이상의 매장을 운영하는 것이 목표입니다.
+
+   👉 온라인 패션 플랫폼이 PB를 앞세워 오프라인 거점 확보에 본격적으로 나서고 있습니다. 해외 출점 비중이 큰 만큼 무신사의 성장 축이 국내 온라인에서 아시아 오프라인 유통으로 넓어지고 있습니다.
+
+   원문: https://news.google.com/rss/articles/CBMidkFVX3lxTE5hUmtjd3JPaXpyaV95bWt0UTV2TEp6VXVlNm1XWXdILVFYT0tmaE9HdUwxX0N0ODFEdjJjYkhMSmxzdUhWMzU2Rm1XVURkSlJCVTVGTjBKYzZFTXZzRnpYbTlncFlpYV9abUtfb2pFcFhEaFp6MkHSAWZBVV95cUxPUVJ2YjRPSmRtdXZwajJtYV9Na0o2MlZjcVo3eHoxYTQ3cDVCdU12eEtVb3F5dlJfSEIxazh1SXIzb1N6TEFDX295SmpleHg2dHQ2Yll3aUs5eG1fblVmc3ZCalZlNlE?oc=5
+---
+
+④ ‘닮은 꼴 전략’ 올리브영-무신사 ‘K뷰티 신경전’
+   출처: KR-무신사
+
+   - CJ올리브영과 무신사 뷰티의 경쟁이 본격화하고 있습니다.
+   - 두 회사는 홍대 상권에 각각 올리브영 홍대점과 무신사 뷰티 홍대점을 운영하며 맞붙고 있습니다.
+
+   👉 패션 플랫폼 무신사가 뷰티로 영역을 넓히면서, 올리브영이 주도해 온 K뷰티 유통 구도에 직접적인 경쟁자가 생겼습니다. 같은 상권에 매장을 내는 방식이어서 뷰티 브랜드의 입점 협상력과 오프라인 채널 선택지도 달라질 수 있습니다.
+
+   원문: https://news.google.com/rss/articles/CBMidEFVX3lxTE1JeGQ5R3hwMU5YR1JnN3UtY0RyTEszTEJ6cW41N28xeUtGTEZKLUFQSzBFUlhKUVhZUV90SXlGZzJHVE1hZGFVMmhkY1RLUlBWXzQycC1LUFFjQnhBM094SnE3bXRHdTVIZklmcUxmOExFV2lR?oc=5
+---
+
+⑤ CJ올리브영, '올영라이브' 매출 3년간 연평균 87% 성장
+   출처: KR-올리브영
+
+   - CJ올리브영의 라이브커머스 '올영라이브' 매출이 최근 3년간 연평균 87% 성장했습니다.
+
+   👉 오프라인 매장 중심이던 올리브영이 라이브커머스를 고성장 온라인 채널로 키워냈습니다. 뷰티 브랜드 입장에서는 올영라이브가 신제품 론칭과 판촉을 함께 할 수 있는 핵심 채널이 되고 있습니다.
+
+   원문: https://news.google.com/rss/articles/CBMic0FVX3lxTFBqaVVTekp6OHQ2RFktY1ZCVkhydHE1Wm1tclo2UVJYQUFfQWUtbmZtWW5Sb1RtRWw5YjZIV2FOSmZUVWFYajZ2Xzl6Wjk2TG9wQkxYNjJldW1rbWpBaWN0S05LLUVOTlpMaEh4YXBoZkRGdnPSAXdBVV95cUxNbjQ4T1poQlFjeXdBbDlsUmYtS0RCblJoTUlWVF9icExxVEFnX3FpZFBDZ083QkVPSzFxS2w1anRhMk9lNTNYOUlTaXY4SFJpLTNMRGlxcXk5VENQM0l1NFlNam50REUwS24tMVFfbG9MeHlEQU12cw?oc=5
+---
+
+⑥ 방어 1500마리 10개월간 키웠다…이마트, 역대 최대 대방어 행사
+   출처: KR-이마트
+
+   - 이마트가 31일부터 내년 1월 3일까지 나흘간 역대 최대 규모의 대방어 할인 행사를 진행합니다.
+   - 겨울철 방어 수요가 급증하는 가운데 마리당 9~10㎏급 대방어 4000마리 이상을 확보했습니다.
+
+   👉 이마트가 제철 수산물을 대량 확보해 가격과 물량으로 승부하는 신선식품 경쟁력을 연말 대목에 부각하고 있습니다. 직접 키운 물량을 확보했다는 점에서 단순 할인보다 산지 연계 기반의 상품 차별화에 무게가 실려 있습니다.
+
+   원문: https://news.google.com/rss/articles/CBMiTkFVX3lxTE1EQVFtYzJlZldaeUMteUE2QUxGTVhFcnJLcVFEVnM0VzBScXlJS3ctVHdsY0tBZXFxVHNtQkhWRHI0a0F3d0VIZkQzdTVNZw?oc=5
+---
+
+⑦ 공소청, '홈플러스 사태' MBK 김병주 불기소‥부회장 등 불구속 기소
+   출처: KR-홈플러스
+
+   - 서울중앙지방공소청은 '홈플러스 사태'와 관련해 "혐의를 인정할 뚜렷한 증거가 없다"며 MBK파트너스 김병주 회장을 재판에 넘기지 않기로 했습니다.
+   - MBK 부회장 등은 불구속 기소됐습니다.
+
+   👉 홈플러스 사태의 법적 책임이 오너 대신 경영진 일부에게 향하면서, MBK의 책임 공방은 재판 단계로 넘어갔습니다. 홈플러스 협력사와 입점 브랜드는 재판 과정에서 나올 경영 정상화와 매각 방향을 지켜보며 거래 리스크를 가늠하게 됩니다.
+
+   원문: https://news.google.com/rss/articles/CBMieEFVX3lxTE82T2wzbW9Pbkg0RVFLcGxQcDREcE9obVFGYnJQS25NMHRXVlpSdndDMnp1ZkZDajlOTEhfS0pOdzd4M0VRLVhfSG5kbnhVYXZKUlNwTWFCUGJKMEtIb2dyVnZTWkptQkhmeGlwRlNVTWQtdUdKVkx2RNIBeEFVX3lxTE9nYklpNk11ZUROSDNUUVdpOTdXelpSV3JuanBJeG5xT21ZNG9KNU9JVmllMUQ2VDdPaFpaZENON3U1NnJWQ3YydldUZFpqc3NVaUVkLWMyX1ZweW9iaHhvZ1BvZzNNa2xNLVNJVGhhbFVaWDJTMWpyaw?oc=5
+---
+
+⑧ '톡톡박사' 이어 '하츠'까지…카카오, 카톡 AI 생태계 띄운다
+   출처: KR-카카오쇼핑
+
+   - 카카오가 연말 국내 AI 에이전트 시장의 승부수로 카카오톡 연동 AI 비서 '하츠'를 내놓았습니다.
+   - 별도 앱 설치 없이 카카오톡에서 바로 쓸 수 있으며, '톡톡박사'에 이은 두 번째 AI 서비스입니다.
+
+   👉 카카오는 국민 메신저를 AI 에이전트의 진입로로 삼아 사용자 접근성을 무기로 내세우고 있습니다. 대화창에서 정보 탐색과 구매 의사결정이 이어지는 구조가 자리 잡으면, 카카오쇼핑을 포함한 커머스 유입 경로에도 변화가 생길 수 있습니다.
+
+   원문: https://news.google.com/rss/articles/CBMibEFVX3lxTE00RXJqMjQ1VjM5MnB1T0tiY1lHcDd4MTFEbnJnRWJPNnVjZ1BaNW9IWllwcURIM3ZKWVF3NU4ycGo1RzB0T2Z1U0p5em1IeGxkbDdmUFdjNDUxb2t4U1Z1am9ReXFXZzF4Yk5vdA?oc=5
+---
+
+⑨ 강석훈 에이블리 대표 - 취향을 사업으로 만드는 플랫폼
+   출처: KR-에이블리
+
+   - 에이블리는 유행과 랭킹 대신 '개인의 취향'을 파고들어 국내 패션 플랫폼의 지형을 바꿨다는 평가를 받습니다.
+   - 이제 뷰티와 오프라인 예약, 글로벌 시장까지 사업을 연결하고 있다고 포브스코리아가 보도했습니다.
+
+   👉 에이블리는 랭킹 중심의 기존 패션 플랫폼 문법에서 벗어나 취향 기반 추천으로 차별화해 왔습니다. 뷰티·오프라인 예약·해외로 사업을 넓히며 패션 앱에서 라이프스타일 플랫폼으로 영역을 키우고 있습니다.
+
+   원문: https://news.google.com/rss/articles/CBMickFVX3lxTE5aTlc3Q3BKdXMtRUdGeWlKcmF0dURiYWRLUnIzWk1FbjE5aFN2Q2dZaXo1dk4xekxOMWt0dG1sekdDcUJxbmtWTW8tT0hGMDF1MlBXQWNFNl85VTFqU2luWXF1Q0stMEUyRzhha1VxTXUwdw?oc=5
+---
+
+[ 배송/물류 ]
+
+⑩ 배민 화장품 1시간 배송…B마트 주문 42%↑
+   출처: KR-배민
+
+   - 배달의민족이 음식 배달에서 쌓은 배송망으로 화장품과 옷, 신발까지 주문 후 1시간 안팎에 배송하는 즉시배송을 확대하고 있습니다.
+   - 배민은 퀵커머스를 새 성장 축으로 삼고 있으며, B마트 주문은 42% 늘었습니다.
+
+   👉 배민이 음식 배달 인프라를 뷰티·패션 등 비식품 카테고리로 넓히면서 퀵커머스 경쟁이 식품에서 전 카테고리로 번지고 있습니다. 즉시 수령 수요가 큰 상품군을 가진 브랜드에는 로켓배송 외에 새로운 배송 채널 선택지가 생깁니다.
+
+   원문: https://news.google.com/rss/articles/CBMib0FVX3lxTE9FTmEwb3NSTUp4Q0pKZ216clBudTB4OVhpbnlzczEyQWRVTUoyaUtYWGp2ZHNtRHR5Z0tKNUg2dDhlSEFfc1hCU193d0RWb0ZkQ3hkUm9VM0IweFZMVUFZMWMxY2FGUXFYOHpXNHdfVQ?oc=5
+---
+
+[ 마케팅 ]
+
+⑪ “호그와트로 떠나는 K-뷰티” CJ올리브영, ‘해리포터’ 협업 전개
+   출처: KR-올리브영
+
+   - CJ올리브영이 새해를 맞아 내년 1월 31일까지 ‘해리포터’ 협업을 진행합니다.
+   - 테마는 ‘새로운 해, 마법 같은 초대’이며, ‘새로운 시작’이라는 주제에 해리포터의 ‘성장과 모험’ 서사를 접목했습니다.
+
+   👉 올리브영이 IP 협업으로 연초 방문 수요와 체험형 소비를 끌어내는 전략입니다. 뷰티 유통에서 상품 구색만으로는 차별화가 어려워지는 만큼, 콘텐츠 기반 기획이 오프라인 매장의 집객 수단으로 쓰이고 있습니다.
+
+   원문: https://news.google.com/rss/articles/CBMic0FVX3lxTFBua2p4eFBrRzJzb0prUlRqYlh6SUVSVU5ON2cwN3d5Q1ljTVJSc0lvbEJHV05fZ3FEb0Q3cmF2bng0N0R4QnBWX21kWW5rSkQ4VG1kZVBxc0c3a0Z4TmJfMmtKRG1iTVAtUmRGMWRHSDBGZTQ?oc=5
+---
+
+⑫ W컨셉, '붉은 양의 해' 신년 기획전…패션부터 출산용품까지
+   출처: KR-W컨셉
+
+   - 패션 플랫폼 W컨셉이 내년 1월 1일부터 17일까지 '뉴이어위크(NEW YEAR WEEK)' 기획전을 진행합니다.
+   - 양을 소재로 한 패션·키즈·라이프스타일 상품을 선보이고 신규 입점 브랜드를 소개합니다.
+
+   👉 연초 띠 마케팅은 유통업계의 정례 프로모션이 됐고, W컨셉은 이를 신규 입점 브랜드 소개와 묶어 활용합니다. 패션 플랫폼이 키즈·라이프스타일로 카테고리를 넓히는 흐름도 함께 확인됩니다.
+
+   원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE82T2JnWkFycV9pNF90ZUZmd21Mb29HamgwMGRWNTduZFNwUjIwbnk0Z1JkZmNxWmZsYU5IV1ZJd1R4SDk1SkJJZ2R4S08yaWRtd3piRGZrdVpzLTh1Wnh0Z9IBeEFVX3lxTE8xb2VFUERKLWRHejdVQXFyekdwYlozQ0dBVDFfZlZOMmNpeHdOR01aWlZOdkZNY01GaHpwallKSXVNZXhGTTc5bWhCS3plcUhZeWpzR3NrUkZtQlhpNm9HWUYwTjFyVE5sbmVyUEtxLURJMXNBQnFseQ?oc=5
+---
+
+---
+🌎 글로벌 뉴스
+---
+
+[ 플랫폼 ]
+
+⑬ Amazon·Walmart, 소비자의 다음 구매 결정 놓고 경쟁
+   출처: EN-PYMNTS
+
+   - 올해 홀리데이 시즌에 Amazon은 풋볼 중계를 쇼핑 경험으로 연결했습니다.
+   - Walmart는 AI 어시스턴트가 아이들이 손글씨로 쓴 크리스마스 선물 목록을 읽도록 학습시켰습니다.
+
+   👉 두 회사는 소비자가 무엇을 살지 정하는 단계, 즉 구매 이전의 탐색 지점을 선점하려는 경쟁에 나섰습니다. Amazon은 콘텐츠로, Walmart는 AI로 접근해 수요를 만들어내는 방식이 다릅니다.
+
+   원문: https://www.pymnts.com/news/retail/2026/amazon-and-walmart-prepare-for-a-world-where-shopping-starts-somewhere-else/
+---
+
+⑭ IKEA 운영사 Ingka, 교외 중심 소형 매장 최대 300개 출점 추진
+   출처: EN-PYMNTS
+
+   - 최대 IKEA 프랜차이즈 운영사인 Ingka Group이 12월 17일 보도자료에서 소도시·교외·동네를 겨냥한 소형 매장 'IKEA Shops'를 낸다고 밝혔습니다.
+   - 1년 안에 100개를 열고, 이후 총 200~300개까지 확대할 계획입니다.
+
+   👉 대형 매장 중심이던 IKEA가 소형 매장으로 도심 밖 소비자 접점을 촘촘히 넓히는 방향으로 전략을 바꾸고 있습니다. 가구처럼 구매 주기가 긴 카테고리에서도 근접성과 접근성이 유통 경쟁력의 핵심이 되고 있습니다.
+
+   원문: https://www.pymnts.com/news/retail/2026/ikea-targets-suburbs-with-as-many-as-300-smaller-stores/
+---
+
+⑮ Shopify, AI 쇼핑 기대감에 사상 최고가 경신
+   출처: GL-Shopify
+
+   - Shopify 주가가 AI 쇼핑에 대한 낙관론에 힘입어 반등하며 사상 최고가를 새로 썼다고 Bloomberg가 보도했습니다.
+
+   👉 시장이 Shopify를 AI 쇼핑 확산의 수혜 플랫폼으로 평가하고 있다는 뜻입니다. AI 쇼핑 에이전트가 늘어날수록 이를 연결하는 커머스 인프라 사업자의 가치가 커진다는 기대가 투영돼 있습니다.
+
+   원문: https://news.google.com/rss/articles/CBMisgFBVV95cUxNa09OYUUzM09OZkRZX3k4bnB2N2J4UElEa21raVBnVTQzWVE4V0xHMVlQNS1kLUs5Q2R4N04wUF9SOVpyOGlzZk1QQXYzLWstS0FJcXRnaEk4SHVyNTBKT0hTQTRGdXBxUmFMR3ZuVDhWYXJSUW16N2RMc0MwSjVkTnJLYXlMSXhIOU1JckdISGt0cG9UdFVsT2k1VmlPRzljRHNkbzV2cDlvckI3dEZQSVJR?oc=5
+---
+
+⑯ Flipkart의 2026년 트렌드, 중소도시 이커머스가 대도시 앞질러
+   출처: GL-Flipkart
+
+   - Flipkart의 2026년 트렌드 분석에서 이커머스는 중소도시가 대도시보다 앞서고 있는 것으로 나타났습니다.
+
+   👉 인도 이커머스의 성장 동력이 대도시에서 중소도시로 옮겨가고 있다는 신호입니다. 인도 시장의 플랫폼들은 중소도시 소비자를 겨냥한 물류망과 상품 구색을 확충하는 것이 성장의 관건이 됩니다.
+
+   원문: https://news.google.com/rss/articles/CBMirgFBVV95cUxOd1U0YkRpbldBc3Y2Qk9iNm1uN0lzZWRHWFNidVNVaGZYU0UyOWZ2UFZNNUk0d0hXR2Y2M3BhUDVGNm04ODJaV2lGLW51VTk4ZV85bHdQQ3BtZ3VoNnYzZy1WTHJ5Zl93aTI0RGdMLUtJZGYwSThTakRoRHNvNy13S3Q1TG1HYkVXSkFWcGdiTFREM1Fuc2x0SFdqTTV4aDkxUjJCSllZUE1YVGo1Wnc?oc=5
+---
+
+⑰ Shopify 주가 한 달 새 45% 급등, 입점 판매자들 AI 쇼핑 에이전트 매출 확보
+   출처: GL-Shopify
+
+   - Shopify 주가는 11월 말 이후 45% 올랐고 12월 중 사상 최고가를 기록했습니다.
+   - 상승 배경에는 입점 판매자들이 AI 쇼핑 에이전트를 통해 매출을 올리고 있다는 점이 일부 작용했다고 PYMNTS가 전했습니다.
+
+   👉 AI 쇼핑 에이전트가 실제 판매로 이어지기 시작했고, 그 경로를 판매자에게 열어준 플랫폼이 시장의 보상을 받았습니다. 판매자가 자체 채널과 AI 에이전트 채널을 함께 운영할 수 있는 인프라를 갖췄는지가 커머스 플랫폼의 경쟁력을 가르는 기준이 되고 있습니다.
+
+   원문: https://news.google.com/rss/articles/CBMiyAFBVV95cUxPd05LSGVXbjVFWHVkekZOTmJINkVwem0wVkVUSThUaGNYVzUwZkh4WUJrSU1qVi1MU1FzNi03aWU0V1ROUXk5aExxUlBHWGwwbnBzWVh1YmVnTDRtNzgyc2h2UW4wZnl0Szl0QzA2V0RmT1lNQW5QZ0hzZVJpbjdZZFRub0tLV0tzejkyMzd6WlF4S01zdGNhdjVleEFXU1RKWHFXLTdibDkzNFJkeDRZUnJaNVFYeVFFUDB1bEliT1dSS0RlUXlsdQ?oc=5
+---
+
+[ 마케팅 ]
+
+⑱ 소비자는 AI 광고를 싫어한다, 구분하지 못한다면?
+   출처: EN-ModernRetail
+
+   - 패션 테크 스타트업 여러 곳이 AI로 만든 이미지를 전면적으로 도입했습니다.
+   - 이들은 AI 이미지가 여러 면에서 높은 성과를 낼 수 있음을 보여줬다고 Modern Retail이 전했습니다.
+
+   👉 AI 이미지의 품질이 올라가 소비자가 사람이 만든 광고와 구분하기 어려워지면, 광고 제작비 구조가 달라질 수 있습니다. 패션·뷰티처럼 비주얼 의존도가 높은 카테고리는 AI 제작물 사용을 밝힐지가 브랜드 신뢰와 연결되는 쟁점이 됩니다.
+
+   원문: https://www.modernretail.co/operations/consumers-hate-ai-ads-what-if-they-cant-tell/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss
+---
+
+[ 기타 ]
+
+⑲ 2026년, 정크푸드가 덜 정크해진 해
+   출처: EN-ModernRetail
+
+   - 2026년 건강을 앞세운 간식과 디저트가 틈새 유통에서 Target·Walmart 같은 대형 체인으로 진입했습니다.
+   - 소비자가 더 깨끗하고 당이 낮은 제품을 찾은 영향입니다.
+
+   👉 건강 간식 브랜드가 Target·Walmart 같은 대형 체인에 들어가면서 시장이 틈새에서 주류로 이동했습니다. 대형 유통사 입점은 신흥 D2C 식품 브랜드에 규모 확대 기회를 주지만, 기존 스낵 업체에는 제품 개선 압박을 키웁니다.
+
+   원문: https://www.modernretail.co/operations/2026-was-the-year-junk-food-got-less-junky/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss
+---
+
+⑳ 미국 소매업체, 소비자 반품 제한 강화
+   출처: EN-PYMNTS
+
+   - 12월 26일 CNN 보도에 따르면 미국 소비자들이 제품을 반품할 때 예상치 못한 수수료와 복잡한 반품 정책에 직면하고 있습니다.
+   - 소매업체들이 반품에 대한 제한을 늘리기 시작했다는 내용입니다.
+
+   👉 선물 반품이 몰리는 연말에 소매업체가 반품 비용 관리를 위해 정책을 조이고 있습니다. 무료 반품을 구매 유인으로 삼아 온 이커머스 업계에서 반품 정책이 경쟁 요소에서 비용 통제 수단으로 바뀌고 있습니다.
+
+   원문: https://www.pymnts.com/news/retail/2026/retailers-placing-more-restrictions-on-consumer-returns/
+---
+
+㉑ Grüns 창업자 Chad Janis의 변화의 한 해
+   출처: EN-ModernRetail
+
+   - 보충제 브랜드 Grüns의 창업자 겸 CEO Chad Janis가 Unilever 매각 이후 브랜드를 이끌 계획을 갖고 있습니다.
+   - 이 과정에서 개인적으로도 몇 가지 변화를 겪었다고 Modern Retail이 전했습니다.
+
+   👉 Grüns의 Unilever 매각은 D2C 보충제 브랜드가 대형 소비재 기업의 포트폴리오로 편입되는 출구 전략을 보여줍니다. 창업자가 매각 이후에도 브랜드 운영을 이어가는 구조여서, 대기업의 유통망과 D2C 브랜드의 속도를 어떻게 결합하는지가 성패를 가릅니다.
+
+   원문: https://www.modernretail.co/operations/inside-gruns-founder-chad-janis-transformative-year/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss
+---
+
+생성: 2026-12-30 00:32:29
